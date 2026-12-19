@@ -420,6 +420,7 @@
 @s5@:(+2) TC:85 [Crafting]	@s5@:(+2) Complexité technologique:85 [Fabrication]
 @s5@:+2 for 27 min.	@s5@:+2 pendant 27 min.
 @s7@:(+3) @s3@:(+3) @k11@:(+3/20) @k9@:(+3/20) MC:60	@s7@:(+3) @s3@:(+3) @k11@:(+3/20) @k9@:(+3/20) Complexité magique:60
+ARCANUM_UI_LANGUAGE controls the language.	ARCANUM_UI_LANGUAGE définit la langue.
 Add favorite	Ajouter aux favoris
 Additional native expressions	Expressions natives supplémentaires
 Adjust values freely within engine limits. The selected background's rules remain active.	Ajustez librement les valeurs dans les limites du moteur. Les règles de l’antécédent sélectionné restent actives.
@@ -454,6 +455,7 @@ By coordinates	Par coordonnées
 Camera mode	Mode de caméra
 Can be repaired and reused if not destroyed [Crafting]	Réparable et réutilisable tant qu'il n'est pas détruit. [Fabrication]
 Cancel	Annuler
+Cancelling language change…	Annulation…
 Casts a bolt of raw lightning on target.	Frappe la cible d'un éclair.
 Casts a light that lowers light penalty around the target.	Crée une lumière qui réduit la pénalité d'obscurité autour de la cible.
 Casts any random spell:30% chance you will be the target	Lance un sort aléatoire ; 30% de chances de vous prendre pour cible.
@@ -543,6 +545,8 @@ Display	Affichage
 Display mode	Mode d’affichage
 Don’t ask again	Ne plus proposer
 Doubles the target creature's base speed.	Double la vitesse de base de la créature ciblée.
+Download & select	Télécharger et choisir
+Downloading language…	Téléchargement de la langue…
 Drag the image to frame the face. Use the wheel or buttons to zoom.	Glissez l’image pour cadrer le visage. Utilisez la molette ou les boutons pour zoomer.
 Dug ancient burial ground and file cabinets for this.	Il a fallu fouiller un ancien tombeau et des archives pour le trouver.
 Each campaign keeps its saves in a separate subdirectory. You can choose to move existing saves.	Chaque campagne conserve ses sauvegardes dans un sous-dossier séparé. Vous pourrez choisir de déplacer les sauvegardes existantes.
@@ -552,6 +556,7 @@ Enable Expert	Activer Expert
 Enemies and automatic allies consider light, obstacles and hazards. They plan their turn or reassess the situation between actions in real time.	Ennemis et alliés automatiques tiennent compte de la lumière, des obstacles et des dangers. Ils planifient leur tour ou réévaluent la situation entre les actions en temps réel.
 Enemy AI	IA des ennemis
 Enter: new line	Entrée : nouvelle ligne
+Environment override	Variable d’environnement
 Equip or remove a weapon or armour. You can then restore your preferred equipment.	Équipez ou retirez une arme ou une armure. Vous pouvez ensuite remettre votre équipement préféré.
 Error code: %d (0x%08X)	Code d’erreur : %d (0x%08X)
 Escape cancels. Backspace clears the binding.	Échap annule. Retour arrière efface le raccourci.
@@ -567,6 +572,7 @@ Follows you and sheds light around itself.	Vous suit en éclairant les environs.
 Free	Libre
 Game difficulty stays the same. You can adjust enemy and ally AI separately in %s, under %s.	La difficulté générale reste inchangée. Réglez séparément l’IA des ennemis et des alliés dans %s, onglet %s.
 Game folder	Dossier du jeu
+Game language	Langue du jeu
 Game rules	Règles de jeu
 Gamepad	Manette
 Gamepad support	Support manette
@@ -620,6 +626,9 @@ Keyboard / mouse	Clavier / souris
 Known to have died	Décès constaté
 LB: quick slots · RB: menus · LT / RT: zoom · Start: pause	LB : raccourcis · RB : menus · LT / RT : zoom · Start : pause
 LT: Alt bar	LT : barre Alt
+Language change cancelled	Téléchargement annulé
+Language change failed	Échec
+Language selected	Langue sélectionnée
 Last active shortcut	Dernier raccourci actif
 Last known location	Dernier lieu connu
 Last known locations. Some earlier separations cannot be recovered.	Derniers lieux connus. Certaines séparations anciennes restent inconnues.
@@ -640,6 +649,7 @@ Makes living targets flee	Fait fuir les cibles vivantes.
 Makes living targets flee [Crafting]	Fait fuir les cibles vivantes. [Fabrication]
 Makes living targets flee [Quest]	Fait fuir les cibles vivantes. [Quête]
 Makes the target invisible to undead unless provoked.	Rend la cible invisible aux morts-vivants, sauf si elle les provoque.
+Manage languages…	Gérer les langues…
 Manual allies	Alliés manuels
 Maps are generated from your installed game files.	Les cartes sont créées à partir de votre installation du jeu.
 Menu wheel (hold)	Roue des menus (maintenir)
@@ -742,6 +752,7 @@ Return to your inventory. Highlight the potion, open the quick slots [X] and con
 Revert	Rétablir
 Right stick	Stick droit
 Save directory	Dossier des sauvegardes
+Saved language unavailable	Langue enregistrée indisponible
 Saves with the same names already exist in this directory. None were replaced. Choose another directory or change directories without moving saves.	Des sauvegardes portent déjà les mêmes noms dans ce dossier. Aucune n’a été remplacée. Choisissez un autre dossier ou changez de dossier sans déplacement.
 Search items…	Rechercher un objet…
 Search this section...	Rechercher dans cette rubrique...
@@ -1034,4 +1045,5 @@ Zoom out / in	Dézoomer / zoomer
 en	fr
 entries	entrées
 entry	entrée
+fallback	secours
 unknown	inconnues
