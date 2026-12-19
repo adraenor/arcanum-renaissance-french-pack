@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "locale": "fr",
+  "name": "Français",
+  "author": "Arcanum French localization and Arcanum Renaissance contributors",
+  "license": "See notices/credits.txt",
+  "version": "1.0.0",
+  "minimum": "2.6.1",
+  "maximum": "2.99.99",
+  "editions": [
+    "en"
+  ],
+  "uap": "2.0.2",
+  "hotfix": "1.2.0",
+  "modules": [
+    "Arcanum"
+  ],
+  "encoding": "windows-1252"
+}

@@ -1,0 +1,29 @@
+Arcanum — Engrenages et Sortilèges
+
+Version française du jeu de Troika Games, édité par Sierra
+
+Philippe Tessier a participé à la traduction française.
+Merci aux traductrices et traducteurs, aux comédiennes et comédiens,
+à la direction artistique et à l’équipe d’enregistrement de cette édition.
+La liste nominative de l’équipe française reste à compléter.
+
+Arcanum Renaissance
+
+Les contributeurs d’Arcanum Renaissance ont adapté les textes français
+pour l’Unofficial Arcanum Patch 2.0.2 de Drog Black Tooth et les correctifs
+1.2.0 de Dergash. Ils ont aussi traduit l’interface, le tutoriel et les logements.
+Les descriptions AID sont de SCARaw. Voir AID.txt.
+
+Sources
+
+Philippe Tessier, entretien avec SciFi-Universe, 19 juillet 2021
+https://www.scifi-universe.com/actualites/16939/plongez-dans-les-secrets-de-polaris-jusqu-au-point-nemo
+
+Générique du jeu et manuel français, pages 177 à 180.
+Les voix qui y figurent sont celles de la version originale anglaise.
+https://ramenos.net/docs/arcanum/manuel_arcanum.pdf#page=177
+
+Pour proposer un crédit supplémentaire avec sa source
+https://github.com/adraenor/arcanum-renaissance-french-pack/issues
+
+Les droits sur les textes et enregistrements restent à leurs titulaires respectifs.

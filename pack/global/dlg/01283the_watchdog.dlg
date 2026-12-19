@@ -1,0 +1,22 @@
+{1}{Je crois qu'il y a erreur sur la maison, monsieur. Vous devriez partir.}{Je crois qu'il y a erreur sur la maison, madame. Vous devriez partir.}{}{}{}{}
+{2}{On m'a donné une note portant cette adresse...}{}{5}{gf2112 1}{10}{}
+{3}{Je suis ici pour le tableau...}{}{5}{ru2148}{20}{}
+{4}{Je suis ici pour le tableau...}{}{5}{ru-2148, ru2197}{20}{}
+{5}{Veuillez m'excuser. Je ne vous dérangerai plus. Bonne journée.}{}{5}{}{0}{}
+{6}{Euh... Moi avoir mot...}{}{-4}{gf2112 1}{10}{}
+{7}{E:}{}{-4}{}{0}{}
+{10}{[Le demi-ogre vous lance un regard menaçant.] Ouais ? Et qu'est-ce qui vous amène ici ?}{[Le demi-ogre vous lance un regard menaçant.] Ouais ? Et qu'est-ce qui vous amène ici ?}{}{}{}{}
+{11}{Euh... Je ne sais pas exactement. Peut-être pourriez-vous me le dire ?}{}{5}{}{}{co, fl 16}
+{12}{Je suis ici pour le tableau...}{}{5}{ru2148}{20}{}
+{13}{Je suis ici pour le tableau...}{}{5}{ru-2148, ru2197}{20}{}
+{14}{Je suis ici pour le tableau...}{}{5}{ru-2148, ru-2197, gf2111 1}{20}{}
+{15}{Euh... Sais pas... Vous dire !}{}{-4}{}{}{co, fl 16}
+{16}{Mauvaise réponse. Vous allez mourir...}{Mauvaise réponse. Vous allez mourir...}{}{}{}{}
+{20}{[Le demi-ogre semble avoir des doutes. Il balbutie...] Que... Quoi... ? Je veux dire, je croyais... Qui êtes-vous ? Comment savez-vous pour le tableau ?}{[Le demi-ogre semble avoir des doutes. Il balbutie...] Que... Quoi... ? Je veux dire, je croyais... Qui êtes-vous ? Comment savez-vous pour le tableau ?}{}{}{}{}
+{21}{Détendez-vous, camarade. C'est Roger Limes qui m'envoie...}{}{5}{ru2148}{25}{}
+{22}{Détendez-vous, camarade. C'est Roger Limes qui m'envoie...}{}{5}{ru-2148, gf2111 1, gf2112 1}{25}{}
+{23}{Je l'ai lu dans le journal. J'ai pensé faire un petit tour en passant...}{}{5}{gf2110 1}{}{co, fl 16}
+{24}{E:}{}{5}{}{}{co, fl 16}
+{25}{[Il paraît soulagé.] D'accord. Alors tout va bien. Roger vous envoie. Là... Tenez. [Il vous tend une clé.] Il se trouve dans la pièce du fond...}{[Il paraît soulagé.] D'accord. Alors tout va bien. Roger vous envoie. Là... Tenez. [Il vous tend une clé.] Il se trouve dans la pièce du fond...}{}{}{}{in -4408, lf1 1}
+{26}{Bien entendu. Merci beaucoup...}{}{5}{}{0}{}
+{27}{Transmettez mes salutations à Roger...}{Transmettez mes salutations à Roger...}{}{}{}{}
