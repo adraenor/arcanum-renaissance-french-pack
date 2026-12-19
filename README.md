@@ -9,9 +9,10 @@ restent dans leur langue d’origine.
 
 1. Installez [Arcanum Renaissance 2.6.1 ou ultérieur](https://github.com/adraenor/arcanum-modern/releases/latest) sur le jeu anglais.
 2. Dans le lanceur, installez l’UAP 2.0.2 (Base + Race Mod) et les correctifs 1.2.0.
-3. Ouvrez **Languages**, sélectionnez **Français** puis **Install**. Lancez le jeu.
+3. Si votre système est en français, acceptez le pack proposé. Vous pouvez aussi
+   ouvrir **Game language** et choisir **Français · Download & select**.
 
-Pour revenir à l’anglais, choisissez **Désactivé** dans **Langues**.
+Pour revenir à l’anglais, choisissez **Désactivé** dans **Langue du jeu**.
 Le jeu français d’origine fonctionne directement, sans ce pack.
 
 ## Crédits
