@@ -1065,3 +1065,13 @@ Originals only	Originaux uniquement
 Replacement media	Médias de remplacement
 Save loaded. Level cap reset to uncapped and XP gain to 100%. Change them in Options > Game.	Sauvegarde chargée. Niveau sans limite, gains d'XP à 100 %. Réglages : Options > Jeu.
 When available	Si disponibles
+%s: quick slot. %s: use or transfer. L3: take all, end turn or switch member. R3: next target. Inventory: LT/RT filter. Map: left stick. %s / %s / Start: skip a movie.	%s : raccourci. %s : utiliser ou transférer. L3 : tout prendre, finir le tour ou changer de perso. R3 : cible suivante. Inventaire : LT/RT filtre. Carte : stick gauche. %s / %s / Start : passer une vidéo.
+Assign quick slot · LB/RB: member · LT/RT: filter	Raccourci · LB/RB : perso · LT/RT : filtre
+Assign quick slot · LB/RB: scroll · LT/RT: filter	Raccourci · LB/RB : défiler · LT/RT : filtre
+Assign quick slot · LT/RT: filter	Raccourci · LT/RT : filtre
+Click to control	Cliquer pour contrôler
+Click your hero’s portrait at the top left to take control again.	Cliquez sur le portrait de votre héros en haut à gauche pour en reprendre le contrôle.
+Controlled	Contrôlé
+LB: quick slots · RB: menus · LT / RT: zoom · L3: switch member · Start: pause	LB : raccourcis · RB : menus · LT / RT : zoom · L3 : perso · Start : pause
+Press L3 to switch back to your hero.	Appuyez sur L3 pour reprendre le contrôle de votre héros.
+Press L3 to switch to the guard, then move him towards the fireplace with the left stick.	Appuyez sur L3 pour contrôler le garde, puis déplacez-le vers la cheminée avec le stick gauche.
