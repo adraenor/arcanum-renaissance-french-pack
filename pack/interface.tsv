@@ -1076,3 +1076,50 @@ Controlled	Contrôlé
 LB: quick slots · RB: menus · LT / RT: zoom · L3: switch member · Start: pause	LB : raccourcis · RB : menus · LT / RT : zoom · L3 : perso · Start : pause
 Press L3 to switch back to your hero.	Appuyez sur L3 pour reprendre le contrôle de votre héros.
 Press L3 to switch to the guard, then move him towards the fireplace with the left stick.	Appuyez sur L3 pour contrôler le garde, puis déplacez-le vers la cheminée avec le stick gauche.
+AP	PA
+Action in progress	Action en cours
+After approach	Après approche
+Combat log	Journal de combat
+Could not display this image.	Impossible d’afficher cette image.
+Could not open the file picker.	Impossible d’ouvrir le sélecteur de fichier.
+Could not prepare the portrait.	Impossible de préparer le portrait.
+Critical failure chance	Chance d’échec critique
+Critical failure severity	Effet des échecs critiques
+Critical hit chance	Chance de coup critique
+Critical hit severity	Effet des coups critiques
+Electrical resistance	Résistance électrique
+End turn	Fin du tour
+Enemy turn	Tour adverse
+Experience gain	Gain d’expérience
+Fatigue	Fatigue
+Fire resistance	Résistance au feu
+General reaction	Réaction générale
+Import failed. Check that the data/portrait folder is writable.	Import impossible. Vérifiez que le dossier data/portrait est accessible en écriture.
+Magic resistance	Résistance magique
+Maintained spells	Sorts maintenus
+Maximum fatigue	Fatigue maximale
+Maximum health	Vie maximale
+Move	Déplacement
+Move down	Déplacement vers le bas
+Move left	Déplacement à gauche
+Move right	Déplacement à droite
+Move up	Déplacement vers le haut
+Negative reactions	Réactions négatives
+No path / blocked	Chemin bloqué
+Out of range	Hors de portée
+Physical resistance	Résistance physique
+Poison resistance	Résistance au poison
+Positive reactions	Réactions positives
+Round	Tour
+The catalogue already contains 999 custom portraits.	Le catalogue contient déjà 999 portraits personnalisés.
+The catalogue changed or has gaps in its numbering. Check userport.mes and restart the game.	Le catalogue a changé ou ses numéros ne se suivent pas. Vérifiez userport.mes et redémarrez le jeu.
+Unreadable or oversized image. PNG, JPEG or BMP; up to 8,192 pixels per side, 24 megapixels and 64 MB.	Image illisible ou trop grande. PNG, JPEG ou BMP ; 8 192 pixels par côté, 24 mégapixels et 64 Mo maximum.
+attribute not supported for a background	Cet attribut ne convient pas à un antécédent.
+expected +, -, *, /, min or max	Opérateur attendu : +, -, *, /, min ou max.
+invalid multiplier or divisor (0..10; divisor cannot be zero)	Facteur de 0 à 10 ; le diviseur doit être non nul.
+invalid number (-10000 to 10000)	Nombre attendu entre -10000 et 10000.
+percentage must be between -99 and 1000	Pourcentage attendu entre -99 et 1000.
+text too long	Texte trop long.
+too many effects	Trop d’effets.
+unexpected text after number	Texte inattendu après le nombre.
+unknown attribute	Attribut inconnu.
