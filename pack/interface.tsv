@@ -464,6 +464,7 @@ Causes physical damage to the target.	Inflige des dégâts physiques à la cible
 Change portrait	Changer de portrait
 Change without moving	Changer sans déplacer
 Change…	Modifier…
+Character sheet	Fiche de personnage
 Checking and changing the save directory…	Vérification et changement du dossier en cours…
 Checking and preparing…	Vérification et préparation…
 Choose Note, then By click. Mark the house [A]. Use the on-screen keyboard to name the note and save it.	Choisissez Note puis Par clic. Marquez la maison [A]. Nommez la note au clavier virtuel et enregistrez-la.
@@ -558,6 +559,7 @@ Enemy AI	IA des ennemis
 Enter: new line	Entrée : nouvelle ligne
 Environment override	Variable d’environnement
 Equip or remove a weapon or armour. You can then restore your preferred equipment.	Équipez ou retirez une arme ou une armure. Vous pouvez ensuite remettre votre équipement préféré.
+Equipment	Équipement
 Error code: %d (0x%08X)	Code d’erreur : %d (0x%08X)
 Escape cancels. Backspace clears the binding.	Échap annule. Retour arrière efface le raccourci.
 Example: reaction -20, alignment max -200	Exemple : reaction -20, alignment max -200
