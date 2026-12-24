@@ -23,12 +23,12 @@
 {117}{suivez}
 
 
-{500}{allez là}
-{501}{attaquez}
-{502}{restez près de moi}
-{503}{déployez-vous}
-{504}{repliez-vous}
-{505}{déplacez-vous}
+{500}{#allez là}
+{501}{#attaquez}
+{502}{#restez près de moi}
+{503}{#déployez-vous}
+{504}{#repliez-vous}
+{505}{#déplacez-vous}
 
 
 {1000}{Baah} // The sound a sheep makes
