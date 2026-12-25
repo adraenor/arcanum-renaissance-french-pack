@@ -6,185 +6,185 @@
 // for when the NPC race is the same as the PC race)
 
 
-{1000}{Espèce de vermine insolente ! Comment osez-vous ?}
-{1001}{Hors de ma vue, espèce de brute minable !}
+{1000}{EspÃ¨ce de vermine insolente ! Comment osez-vous ?}
+{1001}{Hors de ma vue, espÃ¨ce de brute minable !}
 {1002}{Je ne souffrirai pas cela plus longtemps !}
-{1003}{Vous n'êtes qu'une créature grossière !}
-{1004}{Allez-vous-en, imbécile !}
-{1005}{Flûte ! Avez-vous perdu la tête ?}
-{1006}{Dégagez, sale vipère !}
-{1007}{De l'air, espèce d'ignoble sac à puces !}
-{1008}{Fichez-moi la paix, bougre d'imbécile !}
-{1009}{Je ne souffrirai aucune de vos idioties, imbécile !}
-{1010}{Allez-vous-en, bougre d'imbécile !}
-{1011}{Vous n'êtes qu'une innommable fripouille !}
-{1012}{Espèce de sale parasite ! Vipère ! Je déteste les gens comme vous !}
+{1003}{Vous n'Ãªtes qu'une crÃ©ature grossiÃ¨re !}
+{1004}{Allez-vous-en, imbÃ©cile !}
+{1005}{FlÃ»te ! Avez-vous perdu la tÃªte ?}
+{1006}{DÃ©gagez, sale vipÃ¨re !}
+{1007}{De l'air, espÃ¨ce d'ignoble sac Ã  puces !}
+{1008}{Fichez-moi la paix, bougre d'imbÃ©cile !}
+{1009}{Je ne souffrirai aucune de vos idioties, imbÃ©cile !}
+{1010}{Allez-vous-en, bougre d'imbÃ©cile !}
+{1011}{Vous n'Ãªtes qu'une innommable fripouille !}
+{1012}{EspÃ¨ce de sale parasite ! VipÃ¨re ! Je dÃ©teste les gens comme vous !}
 {1013}{Que regardez-vous, minable sans cerveau ?}
-{1014}{Quel monceau sordide de médiocrité vous faites !}
-{1015}{Je dis que vous avez complètement perdu l'esprit.}
-{1016}{Que vous et les vôtres soyez maudits !}
+{1014}{Quel monceau sordide de mÃ©diocritÃ© vous faites !}
+{1015}{Je dis que vous avez complÃ¨tement perdu l'esprit.}
+{1016}{Que vous et les vÃ´tres soyez maudits !}
 {1017}{Que vous et votre maison soyez maudites !}
-{1018}{Que vous et tout ce que vous représentez soyez maudits !}
-{1019}{Votre espèce n'est qu'une race de pestiférés !}
-{1020}{Quel ennui ! Vous n'êtes qu'une fripouille sans espoir.}
-{1021}{Fichez-moi le camp ! Vous êtes irrécupérable.}
-{1022}{Dégagez ! Vous n'êtes qu'une brute incorrigible et sans considération.}
-{1023}{Vous êtes une créature perverse, pour sûr.}
-{1024}{Vous êtes une imposture ambulante !}
-{1025}{Balivernes ! Vous n'êtes qu'une créature indolente et paresseuse.}
-{1026}{Vous n'êtes qu'une bête de somme, une simple domestique. Laissez-moi en paix !}
-{1027}{Vous n'êtes qu'une canaille sans foi ni loi !}
+{1018}{Que vous et tout ce que vous reprÃ©sentez soyez maudits !}
+{1019}{Votre espÃ¨ce n'est qu'une race de pestifÃ©rÃ©s !}
+{1020}{Quel ennui ! Vous n'Ãªtes qu'une fripouille sans espoir.}
+{1021}{Fichez-moi le camp ! Vous Ãªtes irrÃ©cupÃ©rable.}
+{1022}{DÃ©gagez ! Vous n'Ãªtes qu'une brute incorrigible et sans considÃ©ration.}
+{1023}{Vous Ãªtes une crÃ©ature perverse, pour sÃ»r.}
+{1024}{Vous Ãªtes une imposture ambulante !}
+{1025}{Balivernes ! Vous n'Ãªtes qu'une crÃ©ature indolente et paresseuse.}
+{1026}{Vous n'Ãªtes qu'une bÃªte de somme, une simple domestique. Laissez-moi en paix !}
+{1027}{Vous n'Ãªtes qu'une canaille sans foi ni loi !}
 
-{1050}{Que regardez-vous, déchet humain ?}
+{1050}{Que regardez-vous, dÃ©chet humain ?}
 {1051}{Vous voyez ce que je vois ? Une humaine imbue de sa personne et pleine d'insolence !}
-{1052}{Vous, les humains, n'êtes que des tas de fumier ambulants !}
-{1053}{Déchet humain ! Les gens comme vous ne sont pas les bienvenus ici !}
-{1054}{Je ne souffrirai aucune de vos idioties humaines, vipère !}
-{1055}{Sales humains ! Partez, espèce de lâche !}
-{1056}{Regardez-moi ça : une humaine gauche et maladroite !}
-{1057}{Espèce de déchet humain stupide ! Partez d'ici !}
-{1058}{Vous, les humains, êtes des êtres décérébrés et ennuyeux.}
-{1059}{Vous, les humains, êtes trop faibles et couards pour mériter de vivre.} 
-{1060}{Déchet humain ! Je vous souhaite de pourrir dans votre imbécillité.}
-{1061}{Vous les humains, vous êtes au-dessous de tout !} 
-{1062}{Votre espèce n'est qu'un fléau maléfique pour le monde !} 
+{1052}{Vous, les humains, n'Ãªtes que des tas de fumier ambulants !}
+{1053}{DÃ©chet humain ! Les gens comme vous ne sont pas les bienvenus ici !}
+{1054}{Je ne souffrirai aucune de vos idioties humaines, vipÃ¨re !}
+{1055}{Sales humains ! Partez, espÃ¨ce de lÃ¢che !}
+{1056}{Regardez-moi Ã§a : une humaine gauche et maladroite !}
+{1057}{EspÃ¨ce de dÃ©chet humain stupide ! Partez d'ici !}
+{1058}{Vous, les humains, Ãªtes des Ãªtres dÃ©cÃ©rÃ©brÃ©s et ennuyeux.}
+{1059}{Vous, les humains, Ãªtes trop faibles et couards pour mÃ©riter de vivre.} 
+{1060}{DÃ©chet humain ! Je vous souhaite de pourrir dans votre imbÃ©cillitÃ©.}
+{1061}{Vous les humains, vous Ãªtes au-dessous de tout !} 
+{1062}{Votre espÃ¨ce n'est qu'un flÃ©au malÃ©fique pour le monde !} 
 
 
-{1100}{Dégagez, espèce de barbu loufoque !}
-{1101}{Que faites-vous ici, vieux barbu dégoûtant ?}
-{1102}{Vous n'avez rien à faire ici, sale barbu !}
-{1103}{Dégagez, espèce de naine maladroite et minable !}
+{1100}{DÃ©gagez, espÃ¨ce de barbu loufoque !}
+{1101}{Que faites-vous ici, vieux barbu dÃ©goÃ»tant ?}
+{1102}{Vous n'avez rien Ã  faire ici, sale barbu !}
+{1103}{DÃ©gagez, espÃ¨ce de naine maladroite et minable !}
 {1104}{Je ne vous aime pas, sale naine puante de pourriture !}
-{1105}{Fichez-moi le camp ! Partez ou je vous taillade votre barbe dégoûtante !}
-{1106}{Vous, nains paresseux et indolents, n'êtes qu'une plaie pour le monde !}
-{1107}{Vous, les nains, n'êtes que des tas de fumier barbus !}
-{1108}{Oh vous, espèce de barbe à noeuds irascible !}
+{1105}{Fichez-moi le camp ! Partez ou je vous taillade votre barbe dÃ©goÃ»tante !}
+{1106}{Vous, nains paresseux et indolents, n'Ãªtes qu'une plaie pour le monde !}
+{1107}{Vous, les nains, n'Ãªtes que des tas de fumier barbus !}
+{1108}{Oh vous, espÃ¨ce de barbe Ã  noeuds irascible !}
 {1109}{Allez-vous-en ou je vous tonds votre barbe puante !}
-{1110}{De l'air, vipère ! Je vous déteste, espèce de barbe à pattes !}
+{1110}{De l'air, vipÃ¨re ! Je vous dÃ©teste, espÃ¨ce de barbe Ã  pattes !}
 
 {1150}{Sale elfe pleine d'arrogance !}
-{1151}{Imbécile aux oreilles en pointe !}
-{1152}{Vous, elfes paresseux et indolents, n'êtes qu'une plaie pour le monde !}
-{1153}{Vous, les elfes, n'êtes que des tas de fumier parfumés !}
-{1154}{Dégagez, créatures féeriques nauséabondes !}
-{1155}{Dégagez ! Je ne peux plus supporter votre arrogance !}
-{1156}{Espèce d'être débile aux oreilles en pointe !}
-{1157}{Dégagez, cousine d'orque aux oreilles pointues !}
-{1158}{De l'air, vipère ! Je vous déteste, elfes aux oreilles en pointe !}
+{1151}{ImbÃ©cile aux oreilles en pointe !}
+{1152}{Vous, elfes paresseux et indolents, n'Ãªtes qu'une plaie pour le monde !}
+{1153}{Vous, les elfes, n'Ãªtes que des tas de fumier parfumÃ©s !}
+{1154}{DÃ©gagez, crÃ©atures fÃ©eriques nausÃ©abondes !}
+{1155}{DÃ©gagez ! Je ne peux plus supporter votre arrogance !}
+{1156}{EspÃ¨ce d'Ãªtre dÃ©bile aux oreilles en pointe !}
+{1157}{DÃ©gagez, cousine d'orque aux oreilles pointues !}
+{1158}{De l'air, vipÃ¨re ! Je vous dÃ©teste, elfes aux oreilles en pointe !}
 {1159}{Vous, elfes suffisants, ne valez pas mieux que les orques !}
 
 {1200}{Qu'est-ce qui justifie votre arrogance, demi-elfe ?}
-{1201}{Vous, les demi-elfes, n'êtes que des fous !}
-{1202}{Vous, les demi-elfes aux oreilles pointues, vous n'êtes que des imbéciles ringards !}
-{1203}{Espèce de demi-portion ! Je vous étriperais avec joie !}
-{1204}{Vous, demi-elfes paresseux et indolents, n'êtes qu'une plaie pour le monde !}
-{1205}{Vous, les demi-elfes, n'êtes que des tas de fumier parfumés !}
-{1206}{Espèce de créature ignorante et sans cervelle !}
-{1207}{Dégagez, imbécile de demi-elfe.}
-{1208}{De l'air, vipère ! Je vous déteste, demi-elfes !} 
-{1209}{Vous, les demi-elfes, n'êtes que des sous-créatures lubriques et néfastes.}
-{1210}{Bah ! Des demi-elfes ! Vous n'êtes que des hybrides sans courage aucun.}
+{1201}{Vous, les demi-elfes, n'Ãªtes que des fous !}
+{1202}{Vous, les demi-elfes aux oreilles pointues, vous n'Ãªtes que des imbÃ©ciles ringards !}
+{1203}{EspÃ¨ce de demi-portion ! Je vous Ã©triperais avec joie !}
+{1204}{Vous, demi-elfes paresseux et indolents, n'Ãªtes qu'une plaie pour le monde !}
+{1205}{Vous, les demi-elfes, n'Ãªtes que des tas de fumier parfumÃ©s !}
+{1206}{EspÃ¨ce de crÃ©ature ignorante et sans cervelle !}
+{1207}{DÃ©gagez, imbÃ©cile de demi-elfe.}
+{1208}{De l'air, vipÃ¨re ! Je vous dÃ©teste, demi-elfes !} 
+{1209}{Vous, les demi-elfes, n'Ãªtes que des sous-crÃ©atures lubriques et nÃ©fastes.}
+{1210}{Bah ! Des demi-elfes ! Vous n'Ãªtes que des hybrides sans courage aucun.}
  
-{1250}{Dégagez, capitaliste arriviste !}
-{1251}{Laissez libre cours à votre insolence, gnome, et je vous promets de m'occuper de vous !}
-{1252}{Vous tous, escrocs, méritez la mort !}
-{1253}{Sale gnome ! Qu'est-ce qui vous amène par ici ?}
+{1250}{DÃ©gagez, capitaliste arriviste !}
+{1251}{Laissez libre cours Ã  votre insolence, gnome, et je vous promets de m'occuper de vous !}
+{1252}{Vous tous, escrocs, mÃ©ritez la mort !}
+{1253}{Sale gnome ! Qu'est-ce qui vous amÃ¨ne par ici ?}
 {1254}{Tenez votre langue, sale gnome !}
-{1255}{Vous, les gnomes, n'êtes que des tas de fumier endimanchés !}
-{1256}{Dégagez, gnome ridicule et ringarde !}
-{1257}{Dégagez, vieille baderne sénile et malpropre !}
-{1258}{De l'air, vipère ! Je vous déteste, horribles gnomes !}
-{1259}{Vous tous, gnomes belliqueux, n'êtes que des imbéciles sauvages !}
+{1255}{Vous, les gnomes, n'Ãªtes que des tas de fumier endimanchÃ©s !}
+{1256}{DÃ©gagez, gnome ridicule et ringarde !}
+{1257}{DÃ©gagez, vieille baderne sÃ©nile et malpropre !}
+{1258}{De l'air, vipÃ¨re ! Je vous dÃ©teste, horribles gnomes !}
+{1259}{Vous tous, gnomes belliqueux, n'Ãªtes que des imbÃ©ciles sauvages !}
 
-{1300}{Retournez dans votre tanière boueuse, halfeline !}
+{1300}{Retournez dans votre taniÃ¨re boueuse, halfeline !}
 {1301}{De l'air, sale roquet !}
 {1302}{Allez-vous-en, petite fripouille !}
-{1303}{Vous, espèce de demi-portions, n'êtes que des imbéciles pas plus hauts que trois pommes !}
-{1304}{Vous, pieds poilus pleurnicheurs, n'êtes qu'une bande de crétins insensés !}
-{1305}{Vous, halfelins paresseux, n'êtes qu'une plaie pour le monde !}
-{1306}{Espèce d'halfeline inculte et sans cervelle !}
-{1307}{De l'air, sale vipère ! Je vous déteste, halfelins obèses !}
-{1308}{Vous tous, lâches aux pieds poilus, n'êtes que des crapauds !}
-{1309}{Vous, les halfelins, n'êtes qu'un tas de crétins aux pieds poilus !}
-{1310}{Vous n'êtes qu'une gourde aux grands pieds !}
+{1303}{Vous, espÃ¨ce de demi-portions, n'Ãªtes que des imbÃ©ciles pas plus hauts que trois pommes !}
+{1304}{Vous, pieds poilus pleurnicheurs, n'Ãªtes qu'une bande de crÃ©tins insensÃ©s !}
+{1305}{Vous, halfelins paresseux, n'Ãªtes qu'une plaie pour le monde !}
+{1306}{EspÃ¨ce d'halfeline inculte et sans cervelle !}
+{1307}{De l'air, sale vipÃ¨re ! Je vous dÃ©teste, halfelins obÃ¨ses !}
+{1308}{Vous tous, lÃ¢ches aux pieds poilus, n'Ãªtes que des crapauds !}
+{1309}{Vous, les halfelins, n'Ãªtes qu'un tas de crÃ©tins aux pieds poilus !}
+{1310}{Vous n'Ãªtes qu'une gourde aux grands pieds !}
 {1311}{De l'air, petite crapule !}
 
 
-{1350}{Demi-orque ? Vous sentez l'orque à plein nez !}
-{1351}{Dégagez ! Vous, les demi-orques, n'êtes que des tas de crasse nauséabonds !}
-{1352}{Allez-vous-en, demi-orque ! Ou je me ferai un plaisir de vous étriper !}
-{1353}{De l'air, hybride ! Espèce de pourriture malhonnête, vous me dégoûtez !}
-{1354}{Quittez ces lieux, créature infâme !}
-{1355}{Espèce de demi-orque difforme et incapable !}
-{1356}{De l'air, vipère ! Je vous déteste, horribles demi-orques !}
-{1357}{Vous, demi-orques paresseux et indolents, n'êtes qu'une plaie pour le monde !}
-{1358}{Vous, les demi-orques, n'êtes que des tas de fumier sans courage !}
-{1359}{Espèce de demi-orque ignare et sans cervelle !}
-{1360}{Vous, stupides demi-orques, n'êtes que des sauvages et des barbares.}
+{1350}{Demi-orque ? Vous sentez l'orque Ã  plein nez !}
+{1351}{DÃ©gagez ! Vous, les demi-orques, n'Ãªtes que des tas de crasse nausÃ©abonds !}
+{1352}{Allez-vous-en, demi-orque ! Ou je me ferai un plaisir de vous Ã©triper !}
+{1353}{De l'air, hybride ! EspÃ¨ce de pourriture malhonnÃªte, vous me dÃ©goÃ»tez !}
+{1354}{Quittez ces lieux, crÃ©ature infÃ¢me !}
+{1355}{EspÃ¨ce de demi-orque difforme et incapable !}
+{1356}{De l'air, vipÃ¨re ! Je vous dÃ©teste, horribles demi-orques !}
+{1357}{Vous, demi-orques paresseux et indolents, n'Ãªtes qu'une plaie pour le monde !}
+{1358}{Vous, les demi-orques, n'Ãªtes que des tas de fumier sans courage !}
+{1359}{EspÃ¨ce de demi-orque ignare et sans cervelle !}
+{1360}{Vous, stupides demi-orques, n'Ãªtes que des sauvages et des barbares.}
 {1361}{Les demi-orques ne peuvent pas s'associer aux gens normaux.}
-{1362}{Vous, demi-orques répugnants, faites insulte à la lumière du jour.}
+{1362}{Vous, demi-orques rÃ©pugnants, faites insulte Ã  la lumiÃ¨re du jour.}
 
  
-{1400}{Vous, les demi-ogres, n'êtes que stupidité, pas vrai ?}
-{1401}{Fichez-moi le camp ! Vous, les demi-ogres, êtes des brutes épaisses !}
-{1402}{Vous, les demi-ogres, n'êtes que des rustres ignorants, des gros pleins de soupe !}
-{1403}{Partez, espèce d'andouille au crâne évidé !}
+{1400}{Vous, les demi-ogres, n'Ãªtes que stupiditÃ©, pas vrai ?}
+{1401}{Fichez-moi le camp ! Vous, les demi-ogres, Ãªtes des brutes Ã©paisses !}
+{1402}{Vous, les demi-ogres, n'Ãªtes que des rustres ignorants, des gros pleins de soupe !}
+{1403}{Partez, espÃ¨ce d'andouille au crÃ¢ne Ã©vidÃ© !}
 {1404}{De l'air, montagne de graisse ambulante !}
-{1405}{Dégagez, espèce de demi-ogre incapable et ignare !}
-{1406}{Vous, les demi-ogres, n'êtes que des montagnes de fumier malodorant !}
-{1407}{Espèce de nullité ! Aucun d'entre vous ne peut se prévaloir d'avoir une moitié de cerveau !}
+{1405}{DÃ©gagez, espÃ¨ce de demi-ogre incapable et ignare !}
+{1406}{Vous, les demi-ogres, n'Ãªtes que des montagnes de fumier malodorant !}
+{1407}{EspÃ¨ce de nullitÃ© ! Aucun d'entre vous ne peut se prÃ©valoir d'avoir une moitiÃ© de cerveau !}
 {1408}{Stupide demi-ogre servile !}
-{1409}{Espèce de demi-ogre mal dégrossie !}
-{1410}{De l'air, vipère ! Je vous déteste tous autant que vous êtes, horribles demi-orques !} 
-{1411}{Vous, stupides demi-ogres, n'êtes que des sauvages et des barbares.}
-{1412}{Où est donc votre petit maître gnome, bougre d'imbécile ?}
-{1413}{Niaiseries ! Vous n'êtes rien, vous n'êtes que des larbins de gnomes.}
+{1409}{EspÃ¨ce de demi-ogre mal dÃ©grossie !}
+{1410}{De l'air, vipÃ¨re ! Je vous dÃ©teste tous autant que vous Ãªtes, horribles demi-orques !} 
+{1411}{Vous, stupides demi-ogres, n'Ãªtes que des sauvages et des barbares.}
+{1412}{OÃ¹ est donc votre petit maÃ®tre gnome, bougre d'imbÃ©cile ?}
+{1413}{Niaiseries ! Vous n'Ãªtes rien, vous n'Ãªtes que des larbins de gnomes.}
 
 
 //Dark Elf
 {1450}{Sale elfe pleine d'arrogance !}
-{1451}{Imbécile aux oreilles en pointe !}
-{1452}{Vous, elfes paresseux et indolents, n'êtes qu'une plaie pour le monde !}
-{1453}{Vous, les elfes, n'êtes que des tas de fumier parfumés !}
-{1454}{Dégagez, créatures féeriques nauséabondes !}
-{1455}{Dégagez ! Je ne peux plus supporter votre arrogance !}
-{1456}{Espèce d'être débile aux oreilles en pointe !}
-{1457}{Dégagez, cousine d'orque aux oreilles pointues !}
-{1458}{De l'air, vipère ! Je vous déteste, elfes aux oreilles en pointe !}
+{1451}{ImbÃ©cile aux oreilles en pointe !}
+{1452}{Vous, elfes paresseux et indolents, n'Ãªtes qu'une plaie pour le monde !}
+{1453}{Vous, les elfes, n'Ãªtes que des tas de fumier parfumÃ©s !}
+{1454}{DÃ©gagez, crÃ©atures fÃ©eriques nausÃ©abondes !}
+{1455}{DÃ©gagez ! Je ne peux plus supporter votre arrogance !}
+{1456}{EspÃ¨ce d'Ãªtre dÃ©bile aux oreilles en pointe !}
+{1457}{DÃ©gagez, cousine d'orque aux oreilles pointues !}
+{1458}{De l'air, vipÃ¨re ! Je vous dÃ©teste, elfes aux oreilles en pointe !}
 {1459}{Vous, elfes suffisants, ne valez pas mieux que les orques !}
 
 
 //Ogre
-{1500}{Vous, les ogres, vous n'êtes pas bien malins, hein ?}
-{1501}{Bon sang ! Vous, les ogres, vous avez tous le crâne aussi épais qu'un mur !}
+{1500}{Vous, les ogres, vous n'Ãªtes pas bien malins, hein ?}
+{1501}{Bon sang ! Vous, les ogres, vous avez tous le crÃ¢ne aussi Ã©pais qu'un mur !}
 {1502}{Les ogres ne sont que des abrutis ignorants tout en muscles !}
-{1503}{Partez, espèce d'andouille au crâne évidé !}
+{1503}{Partez, espÃ¨ce d'andouille au crÃ¢ne Ã©vidÃ© !}
 {1504}{De l'air, montagne de graisse ambulante !}
 {1505}{Fiche le camp, ogre paresseux et ignorant !}
 {1506}{Les ogres sont des montagnes ambulantes de fumier puant !}
 {1507}{Gros idiot ! Aucun ogre n'a un brin de cervelle !}
-{1508}{Espèce d'ogre ignorant !}
-{1509}{Sale ogre stupide et débile !}
-{1510}{Dégage, sale vermine ! Je déteste les ogres hideux !} 
+{1508}{EspÃ¨ce d'ogre ignorant !}
+{1509}{Sale ogre stupide et dÃ©bile !}
+{1510}{DÃ©gage, sale vermine ! Je dÃ©teste les ogres hideux !} 
 {1511}{Les ogres ne sont qu'une bande de barbares incultes !}
-{1512}{Où est ta tribu, abruti ?}
+{1512}{OÃ¹ est ta tribu, abruti ?}
 {1513}{Balivernes ! Tu n'es qu'un barbare.}
 
 
 //Orc
-{1550}{Un orque ? Quelle drôle d'odeur !}
+{1550}{Un orque ? Quelle drÃ´le d'odeur !}
 {1551}{Bon sang ! Les orques ne sont que de la vermine crasseuse !}
-{1552}{Dégage, orque, ou je te fais la peau !}
-{1553}{Va-t'en, orque ! Vous, les voleurs, vous me dégoûtez !}
-{1554}{Quittez ces lieux, créature infâme !}
-{1555}{Sale orque paresseux, laid et bon à rien !}
-{1556}{Dégage, sale vermine ! Je déteste les orques hideux !}
-{1557}{Vous, les orques fainéants, vous êtes une plaie pour ce monde !}
-{1558}{Les orques ne sont que des tas de fumier lâches et puants !}
+{1552}{DÃ©gage, orque, ou je te fais la peau !}
+{1553}{Va-t'en, orque ! Vous, les voleurs, vous me dÃ©goÃ»tez !}
+{1554}{Quittez ces lieux, crÃ©ature infÃ¢me !}
+{1555}{Sale orque paresseux, laid et bon Ã  rien !}
+{1556}{DÃ©gage, sale vermine ! Je dÃ©teste les orques hideux !}
+{1557}{Vous, les orques fainÃ©ants, vous Ãªtes une plaie pour ce monde !}
+{1558}{Les orques ne sont que des tas de fumier lÃ¢ches et puants !}
 {1559}{Sale orque ignorant et sans cervelle !}
 {1560}{Les orques ne sont qu'une bande de barbares incultes.}
-{1561}{Les orques ne sont pas dignes de fréquenter des gens civilisés.}
-{1562}{Vous êtes trop répugnants pour paraître au grand jour, les orques.}
+{1561}{Les orques ne sont pas dignes de frÃ©quenter des gens civilisÃ©s.}
+{1562}{Vous Ãªtes trop rÃ©pugnants pour paraÃ®tre au grand jour, les orques.}
 
 
 // Initial bad greeting messages start at 2000. Each PC race gets 50
@@ -196,401 +196,401 @@
 {2002}{Je ne souhaite pas vous parler.}
 {2003}{Pourquoi m'importunez-vous ?}
 {2004}{Pourquoi me harcelez-vous ?}
-{2005}{Quoi ? J'ai beaucoup à faire. Laissez-moi tranquille.}
+{2005}{Quoi ? J'ai beaucoup Ã  faire. Laissez-moi tranquille.}
 {2006}{Que me voulez-vous donc ?}
-{2007}{Qu'est-ce qui vous fait croire que je souhaite parler à quelqu'un de votre genre ?}
-{2008}{Allez-y, parlez. Je n'ai pas que ça à faire.}
+{2007}{Qu'est-ce qui vous fait croire que je souhaite parler Ã  quelqu'un de votre genre ?}
+{2008}{Allez-y, parlez. Je n'ai pas que Ã§a Ã  faire.}
 {2009}{Oui ? Allez-y, parlez.}
 {2010}{Je ne peux pas vous aider.}
 {2011}{Pourquoi m'adressez-vous la parole ?}
-{2012}{Je n'ai pas de temps à consacrer à des gens comme vous.}
+{2012}{Je n'ai pas de temps Ã  consacrer Ã  des gens comme vous.}
 {2013}{Qu'est-ce que tout cela signifie ?}
-{2014}{Vous avez dû vous égarer. Vous n'êtes pas d'ici.}
+{2014}{Vous avez dÃ» vous Ã©garer. Vous n'Ãªtes pas d'ici.}
 
 
 {2050}{Qu'est-ce qu'une humaine peut bien me vouloir ?}
 {2051}{Que me voulez-vous, humaine ?}
-{2052}{Je n'ai pas de temps à consacrer aux humains.}
+{2052}{Je n'ai pas de temps Ã  consacrer aux humains.}
 {2053}{Qu'est-ce qu'une humaine peut bien attendre de moi ?}
-{2054}{Allez-y, humaine, parlez. Je n'ai pas que ça à faire.}
-{2055}{Je n'ai pas de temps à vous consacrer, humaine.}
+{2054}{Allez-y, humaine, parlez. Je n'ai pas que Ã§a Ã  faire.}
+{2055}{Je n'ai pas de temps Ã  vous consacrer, humaine.}
 {2056}{Je ne peux pas vous aider, humaine.}
-{2057}{Je n'ai pas de temps pour les gens de votre espèce, humaine.}
-{2058}{Je ne m'associe pas à des humains.}
-{2059}{Parlez, humaine. Ou peut-être ne savez-vous pas comment faire ?}
-{2060}{Je ne vous connais pas, humaine, et je ne veux pas vous connaître.}
+{2057}{Je n'ai pas de temps pour les gens de votre espÃ¨ce, humaine.}
+{2058}{Je ne m'associe pas Ã  des humains.}
+{2059}{Parlez, humaine. Ou peut-Ãªtre ne savez-vous pas comment faire ?}
+{2060}{Je ne vous connais pas, humaine, et je ne veux pas vous connaÃ®tre.}
 {2061}{Que diable une humaine peut-elle bien me vouloir ?}
 {2062}{Allez-y, humaine, parlez.}
-{2063}{Quoi ? Demandez-vous la charité ? Qu'y a-t-il, humaine ?}
+{2063}{Quoi ? Demandez-vous la charitÃ© ? Qu'y a-t-il, humaine ?}
 {2064}{Parlez plus fort, humaine. Ne marmonnez pas.}
 
 
-{2100}{Je n'ai pas de temps à consacrer à des gens de votre race.}
+{2100}{Je n'ai pas de temps Ã  consacrer Ã  des gens de votre race.}
 {2101}{Qu'y a-t-il, naine ?}
-{2102}{Je n'ai pas de temps à consacrer à des nains.}
+{2102}{Je n'ai pas de temps Ã  consacrer Ã  des nains.}
 {2103}{Qu'est-ce qu'une naine peut bien me vouloir ?}
-{2104}{Allez-y, naine, parlez. Je n'ai pas que ça à faire.}
+{2104}{Allez-y, naine, parlez. Je n'ai pas que Ã§a Ã  faire.}
 {2105}{Je ne peux pas vous aider, naine.}
-{2106}{Je n'ai pas de temps à consacrer à des gens de votre espèce.}
-{2107}{Je ne m'associe pas à des nains.}
-{2108}{Parlez, naine. Ou peut-être ne savez-vous pas comment faire ?}
-{2109}{Je ne vous connais pas, naine, et je ne veux pas vous connaître.}
+{2106}{Je n'ai pas de temps Ã  consacrer Ã  des gens de votre espÃ¨ce.}
+{2107}{Je ne m'associe pas Ã  des nains.}
+{2108}{Parlez, naine. Ou peut-Ãªtre ne savez-vous pas comment faire ?}
+{2109}{Je ne vous connais pas, naine, et je ne veux pas vous connaÃ®tre.}
 {2110}{Que diable une naine peut-elle bien me vouloir ?}
 {2111}{Allez-y, naine, parlez.}
-{2112}{Vous avez dû vous égarer, naine. Vous n'êtes pas d'ici.}
-{2113}{Quoi ? Demandez-vous la charité ? Qu'y a-t-il, naine ?}
+{2112}{Vous avez dÃ» vous Ã©garer, naine. Vous n'Ãªtes pas d'ici.}
+{2113}{Quoi ? Demandez-vous la charitÃ© ? Qu'y a-t-il, naine ?}
 {2114}{Parlez plus fort, naine. Ne marmonnez pas.}
-{2115}{Vous n'êtes pas d'ici, naine.}
+{2115}{Vous n'Ãªtes pas d'ici, naine.}
 
 
 {2150}{Je n'ai aucune patience avec les gens de votre race, oreilles en pointe.}
-{2151}{Je n'ai pas de temps à vous consacrer, elfe.}
-{2152}{Je vous suggère de partir, oreilles en pointe.}
-{2153}{Je n'ai pas de temps à consacrer à des elfes.}
+{2151}{Je n'ai pas de temps Ã  vous consacrer, elfe.}
+{2152}{Je vous suggÃ¨re de partir, oreilles en pointe.}
+{2153}{Je n'ai pas de temps Ã  consacrer Ã  des elfes.}
 {2154}{Que me voulez-vous, elfe ?}
-{2155}{Allez-y, elfe, parlez. Je n'ai pas que ça à faire.}
+{2155}{Allez-y, elfe, parlez. Je n'ai pas que Ã§a Ã  faire.}
 {2156}{Je n'ai pas envie de m'entretenir avec vous, elfe.}
 {2157}{Je ne peux pas vous aider, elfe.}
-{2158}{Je n'ai pas de temps à consacrer à des gens de votre espèce, elfe.}
-{2159}{Je ne m'associe pas à des elfes.}
-{2160}{Parlez, elfe. Ou peut-être ne savez-vous pas comment faire ?}
-{2161}{Je ne vous connais pas, elfe, et je ne veux pas vous connaître.}
+{2158}{Je n'ai pas de temps Ã  consacrer Ã  des gens de votre espÃ¨ce, elfe.}
+{2159}{Je ne m'associe pas Ã  des elfes.}
+{2160}{Parlez, elfe. Ou peut-Ãªtre ne savez-vous pas comment faire ?}
+{2161}{Je ne vous connais pas, elfe, et je ne veux pas vous connaÃ®tre.}
 {2162}{Que diable me voulez-vous, elfe ?}
 {2163}{Allez-y, elfe, parlez.}
-{2164}{Quoi ? Demandez-vous la charité ? Qu'y a-t-il, elfe ?}
-{2165}{Vous n'êtes pas d'ici, elfe.}
+{2164}{Quoi ? Demandez-vous la charitÃ© ? Qu'y a-t-il, elfe ?}
+{2165}{Vous n'Ãªtes pas d'ici, elfe.}
 
 
 {2200}{Je n'ai aucune patience avec les hybrides.}
-{2201}{Je n'ai aucune estime pour votre espèce, demi-elfe.}
-{2202}{Que me voulez-vous, demi-elfe ? Rien de bon, ça je m'en doute.}
-{2203}{Je n'ai pas de temps à consacrer aux hybrides.}
+{2201}{Je n'ai aucune estime pour votre espÃ¨ce, demi-elfe.}
+{2202}{Que me voulez-vous, demi-elfe ? Rien de bon, Ã§a je m'en doute.}
+{2203}{Je n'ai pas de temps Ã  consacrer aux hybrides.}
 {2204}{Que me voulez-vous, demi-elfe ?}
-{2205}{Allez-y, parlez, demi-elfe. Je n'ai pas que ça à faire.}
+{2205}{Allez-y, parlez, demi-elfe. Je n'ai pas que Ã§a Ã  faire.}
 {2206}{Je ne souhaite pas m'entretenir avec vous, hybride.}
 {2207}{Je ne peux pas vous aider, demi-elfe.}
-{2208}{Je n'ai pas de temps à consacrer à votre espèce, demi-elfe.}
-{2209}{Je ne m'associe pas à des hybrides.}
-{2210}{Parlez, demi-elfe. Ou peut-être ne savez-vous pas comment faire ?}
-{2211}{Je ne vous connais pas, demi-elfe, et je ne veux pas vous connaître.}
+{2208}{Je n'ai pas de temps Ã  consacrer Ã  votre espÃ¨ce, demi-elfe.}
+{2209}{Je ne m'associe pas Ã  des hybrides.}
+{2210}{Parlez, demi-elfe. Ou peut-Ãªtre ne savez-vous pas comment faire ?}
+{2211}{Je ne vous connais pas, demi-elfe, et je ne veux pas vous connaÃ®tre.}
 {2212}{Que diable me voulez-vous, demi-elfe ?}
 {2213}{Allez-y, parlez, demi-elfe.}
-{2214}{Vous avez dû vous égarer, hybride. Vous n'êtes pas d'ici.}
-{2215}{Quoi ? Demandez-vous la charité ? Qu'y a-t-il, demi-elfe ?}
-{2216}{Vous n'êtes pas d'ici, hybride.}
-{2217}{Par ici, nous n'aimons pas nous associer à des hybrides.}
+{2214}{Vous avez dÃ» vous Ã©garer, hybride. Vous n'Ãªtes pas d'ici.}
+{2215}{Quoi ? Demandez-vous la charitÃ© ? Qu'y a-t-il, demi-elfe ?}
+{2216}{Vous n'Ãªtes pas d'ici, hybride.}
+{2217}{Par ici, nous n'aimons pas nous associer Ã  des hybrides.}
 
 
 
 {2250}{Vous daignez me parler, gnome ?}
-{2251}{Je n'ai aucune estime pour votre espèce, gnome.}
-{2252}{Que me voulez-vous, gnome? Rien de bon, ça je m'en doute.}
-{2253}{Je n'ai pas de temps à consacrer à des gnomes.}
+{2251}{Je n'ai aucune estime pour votre espÃ¨ce, gnome.}
+{2252}{Que me voulez-vous, gnome? Rien de bon, Ã§a je m'en doute.}
+{2253}{Je n'ai pas de temps Ã  consacrer Ã  des gnomes.}
 {2254}{Que me voulez-vous, gnome ?}
-{2255}{Allez-y, parlez, gnome. Je n'ai pas que ça à faire.}
-{2256}{Je n'ai aucune patience avec les gnomes, espèce d'imbécile.}
+{2255}{Allez-y, parlez, gnome. Je n'ai pas que Ã§a Ã  faire.}
+{2256}{Je n'ai aucune patience avec les gnomes, espÃ¨ce d'imbÃ©cile.}
 {2257}{Je ne peux pas vous aider, gnome.}
-{2258}{Je n'ai pas de temps à consacrer aux gens de votre espèce, gnome.}
-{2259}{Je ne m'associe pas à des gnomes.}
-{2260}{Parlez, gnome. Ou peut-être ne savez-vous pas comment faire ?}
-{2261}{Je ne vous connais pas, gnome, et je ne veux pas vous connaître.}
+{2258}{Je n'ai pas de temps Ã  consacrer aux gens de votre espÃ¨ce, gnome.}
+{2259}{Je ne m'associe pas Ã  des gnomes.}
+{2260}{Parlez, gnome. Ou peut-Ãªtre ne savez-vous pas comment faire ?}
+{2261}{Je ne vous connais pas, gnome, et je ne veux pas vous connaÃ®tre.}
 {2262}{Que diable me voulez-vous, gnome ?}
 {2263}{Allez-y, parlez, gnome.}
 {2264}{Qu'est-ce qui vous fait croire que je souhaite vous parler, gnome ?}
-{2265}{Vous avez dû vous égarer, gnome. Votre présence n'est pas la bienvenue ici.}
-{2266}{Quoi ? Demandez-vous la charité ? Qu'y a-t-il, gnome?}
+{2265}{Vous avez dÃ» vous Ã©garer, gnome. Votre prÃ©sence n'est pas la bienvenue ici.}
+{2266}{Quoi ? Demandez-vous la charitÃ© ? Qu'y a-t-il, gnome?}
 {2267}{Parlez plus fort, gnome. Ne marmonnez pas.}
-{2268}{Par ici, nous n'aimons pas nous associer avec des gens de votre espèce, gnome.}
+{2268}{Par ici, nous n'aimons pas nous associer avec des gens de votre espÃ¨ce, gnome.}
 
 
 
 {2300}{Vous daignez me parler, halfeline ?}
-{2301}{Je n'ai aucune estime pour votre espèce, halfeline.}
-{2302}{Que me voulez-vous, halfeline ? Rien de bon, ça je m'en doute.}
-{2303}{Je n'ai pas de temps à consacrer aux halfelins.}
+{2301}{Je n'ai aucune estime pour votre espÃ¨ce, halfeline.}
+{2302}{Que me voulez-vous, halfeline ? Rien de bon, Ã§a je m'en doute.}
+{2303}{Je n'ai pas de temps Ã  consacrer aux halfelins.}
 {2304}{Que me voulez-vous, halfeline ?}
-{2305}{Allez-y, parlez, halfeline. Je n'ai pas que ça à faire.}
-{2306}{Je n'ai aucune patience avec les halfelins, espèce d'imbécile.}
+{2305}{Allez-y, parlez, halfeline. Je n'ai pas que Ã§a Ã  faire.}
+{2306}{Je n'ai aucune patience avec les halfelins, espÃ¨ce d'imbÃ©cile.}
 {2307}{Je ne peux pas vous aider, halfeline.}
-{2308}{Je n'ai pas de temps à consacrer aux gens de votre espèce, halfeline.}
+{2308}{Je n'ai pas de temps Ã  consacrer aux gens de votre espÃ¨ce, halfeline.}
 {2309}{Je ne m'associe pas avec les halfelins.}
-{2310}{Parlez, halfeline. Ou peut-être ne savez-vous pas comment faire ?}
-{2311}{Je ne vous connais pas, halfeline, et je ne veux pas vous connaître.}
+{2310}{Parlez, halfeline. Ou peut-Ãªtre ne savez-vous pas comment faire ?}
+{2311}{Je ne vous connais pas, halfeline, et je ne veux pas vous connaÃ®tre.}
 {2312}{Que diable me voulez-vous, halfeline ?}
 {2313}{Allez-y, parlez, halfeline.}
 {2314}{Qu'est-ce qui vous fait croire que je souhaite vous parler, halfeline ?}
-{2315}{Vous avez dû vous égarer, halfeline. Votre présence n'est pas la bienvenue ici.}
-{2316}{Quoi ? Demandez-vous la charité ? Qu'y a-t-il, halfeline ?}
+{2315}{Vous avez dÃ» vous Ã©garer, halfeline. Votre prÃ©sence n'est pas la bienvenue ici.}
+{2316}{Quoi ? Demandez-vous la charitÃ© ? Qu'y a-t-il, halfeline ?}
 {2317}{Parlez plus fort, halfeline. Ne marmonnez pas.}
-{2318}{Par ici, nous n'aimons pas nous associer avec des gens de votre espèce, halfeline.}
+{2318}{Par ici, nous n'aimons pas nous associer avec des gens de votre espÃ¨ce, halfeline.}
 
 
 {2350}{Vous daignez me parler, demi-orque ?}
-{2351}{Je n'ai aucune estime pour votre espèce, demi-orque.}
-{2352}{Que me voulez-vous, demi-orque ? Rien de bon, ça je m'en doute.}
-{2353}{Je n'ai pas de temps à consacrer à des demi-orques.}
+{2351}{Je n'ai aucune estime pour votre espÃ¨ce, demi-orque.}
+{2352}{Que me voulez-vous, demi-orque ? Rien de bon, Ã§a je m'en doute.}
+{2353}{Je n'ai pas de temps Ã  consacrer Ã  des demi-orques.}
 {2354}{Que me voulez-vous, demi-orque ?}
-{2355}{Allez-y, parlez, demi-orque. Je n'ai pas que ça à faire.}
-{2356}{Je n'ai aucune patience avec les demi-orques, espèce d'imbécile.}
+{2355}{Allez-y, parlez, demi-orque. Je n'ai pas que Ã§a Ã  faire.}
+{2356}{Je n'ai aucune patience avec les demi-orques, espÃ¨ce d'imbÃ©cile.}
 {2357}{Je ne peux pas vous aider, demi-orque.}
-{2358}{Je n'ai pas de temps à consacrer à des gens de votre espèce, demi-orque.}
-{2359}{Je ne m'associe pas à des demi-orques.}
-{2360}{Parlez, demi-orque. Ou peut-être ne savez-vous pas comment faire ?}
-{2361}{Je ne vous connais pas, demi-orque, et je ne veux pas vous connaître.}
+{2358}{Je n'ai pas de temps Ã  consacrer Ã  des gens de votre espÃ¨ce, demi-orque.}
+{2359}{Je ne m'associe pas Ã  des demi-orques.}
+{2360}{Parlez, demi-orque. Ou peut-Ãªtre ne savez-vous pas comment faire ?}
+{2361}{Je ne vous connais pas, demi-orque, et je ne veux pas vous connaÃ®tre.}
 {2362}{Que diable me voulez-vous, demi-orque ?}
 {2363}{Allez-y, parlez, demi-orque.}
 {2364}{Qu'est-ce qui vous fait croire que je souhaite vous parler, demi-orque ?}
-{2365}{Vous avez dû vous égarer, demi-orque. Votre présence n'est pas la bienvenue ici.}
-{2366}{Quoi ? Demandez-vous la charité ? Qu'y a-t-il, demi-orque ?}
+{2365}{Vous avez dÃ» vous Ã©garer, demi-orque. Votre prÃ©sence n'est pas la bienvenue ici.}
+{2366}{Quoi ? Demandez-vous la charitÃ© ? Qu'y a-t-il, demi-orque ?}
 {2367}{Parlez plus fort, demi-orque. Ne marmonnez pas.}
-{2368}{Par ici, nous n'aimons pas nous associer avec des gens de votre espèce, demi-orque.}
+{2368}{Par ici, nous n'aimons pas nous associer avec des gens de votre espÃ¨ce, demi-orque.}
 
 
 {2400}{Vous daignez me parler, demi-ogre ?}
-{2401}{Je n'ai aucune estime pour votre espèce, demi-ogre.}
-{2402}{Que me voulez-vous, demi-ogre ? Rien de bon, ça je m'en doute.}
-{2403}{Je n'ai pas de temps à consacrer à des demi-ogres.}
+{2401}{Je n'ai aucune estime pour votre espÃ¨ce, demi-ogre.}
+{2402}{Que me voulez-vous, demi-ogre ? Rien de bon, Ã§a je m'en doute.}
+{2403}{Je n'ai pas de temps Ã  consacrer Ã  des demi-ogres.}
 {2404}{Que me voulez-vous, demi-ogre ?}
-{2405}{Allez-y, parlez, demi-ogre. Je n'ai pas que ça à faire.}
-{2406}{Je n'ai aucune patience avec les demi-ogres, espèce d'imbécile.}
+{2405}{Allez-y, parlez, demi-ogre. Je n'ai pas que Ã§a Ã  faire.}
+{2406}{Je n'ai aucune patience avec les demi-ogres, espÃ¨ce d'imbÃ©cile.}
 {2407}{Je ne peux pas vous aider, demi-ogre.}
-{2408}{Je n'ai pas de temps à consacrer à des gens de votre espèce, demi-ogre.}
-{2409}{Je ne m'associe pas à des demi-ogres.}
-{2410}{Parlez, demi-ogre. Ou peut-être ne savez-vous pas comment faire ?}
-{2411}{Je ne vous connais pas, demi-ogre, et je ne veux pas vous connaître.}
+{2408}{Je n'ai pas de temps Ã  consacrer Ã  des gens de votre espÃ¨ce, demi-ogre.}
+{2409}{Je ne m'associe pas Ã  des demi-ogres.}
+{2410}{Parlez, demi-ogre. Ou peut-Ãªtre ne savez-vous pas comment faire ?}
+{2411}{Je ne vous connais pas, demi-ogre, et je ne veux pas vous connaÃ®tre.}
 {2412}{Que diable me voulez-vous, demi-ogre ?}
 {2413}{Allez-y, parlez, demi-ogre.}
 {2414}{Qu'est-ce qui vous fait croire que je souhaite vous parler, demi-ogre ?}
-{2415}{Vous avez dû vous égarer, demi-ogre. Votre présence n'est pas la bienvenue ici.}
-{2416}{Quoi ? Demandez-vous la charité ? Qu'y a-t-il, demi-ogre ?}
+{2415}{Vous avez dÃ» vous Ã©garer, demi-ogre. Votre prÃ©sence n'est pas la bienvenue ici.}
+{2416}{Quoi ? Demandez-vous la charitÃ© ? Qu'y a-t-il, demi-ogre ?}
 {2417}{Parlez plus fort, demi-ogre. Ne marmonnez pas.}
-{2418}{Par ici, nous n'aimons pas nous associer avec des gens de votre espèce, demi-ogre.}
+{2418}{Par ici, nous n'aimons pas nous associer avec des gens de votre espÃ¨ce, demi-ogre.}
 
 
 //Dark Elf
 {2450}{Je n'ai aucune patience avec les gens de votre race, oreilles en pointe.}
-{2451}{Je n'ai pas de temps à vous consacrer, elfe.}
-{2452}{Je vous suggère de partir, oreilles en pointe.}
-{2453}{Je n'ai pas de temps à consacrer à des elfes.}
+{2451}{Je n'ai pas de temps Ã  vous consacrer, elfe.}
+{2452}{Je vous suggÃ¨re de partir, oreilles en pointe.}
+{2453}{Je n'ai pas de temps Ã  consacrer Ã  des elfes.}
 {2454}{Que me voulez-vous, elfe ?}
-{2455}{Allez-y, elfe, parlez. Je n'ai pas que ça à faire.}
+{2455}{Allez-y, elfe, parlez. Je n'ai pas que Ã§a Ã  faire.}
 {2456}{Je n'ai pas envie de m'entretenir avec vous, elfe.}
 {2457}{Je ne peux pas vous aider, elfe.}
-{2458}{Je n'ai pas de temps à consacrer à des gens de votre espèce, elfe.}
-{2459}{Je ne m'associe pas à des elfes.}
-{2460}{Parlez, elfe. Ou peut-être ne savez-vous pas comment faire ?}
-{2461}{Je ne vous connais pas, elfe, et je ne veux pas vous connaître.}
+{2458}{Je n'ai pas de temps Ã  consacrer Ã  des gens de votre espÃ¨ce, elfe.}
+{2459}{Je ne m'associe pas Ã  des elfes.}
+{2460}{Parlez, elfe. Ou peut-Ãªtre ne savez-vous pas comment faire ?}
+{2461}{Je ne vous connais pas, elfe, et je ne veux pas vous connaÃ®tre.}
 {2462}{Que diable me voulez-vous, elfe ?}
 {2463}{Allez-y, elfe, parlez.}
-{2464}{Quoi ? Demandez-vous la charité ? Qu'y a-t-il, elfe ?}
-{2465}{Vous n'êtes pas d'ici, elfe.}
+{2464}{Quoi ? Demandez-vous la charitÃ© ? Qu'y a-t-il, elfe ?}
+{2465}{Vous n'Ãªtes pas d'ici, elfe.}
 
 
 //Ogre
 {2500}{Un ogre daigne m'adresser la parole ?}
-{2501}{Je n'aime pas ceux de votre espèce, ogre.}
+{2501}{Je n'aime pas ceux de votre espÃ¨ce, ogre.}
 {2502}{Que voulez-vous, ogre ? Rien de bon, certainement.}
-{2503}{Je n'ai pas de temps à perdre avec les ogres.}
+{2503}{Je n'ai pas de temps Ã  perdre avec les ogres.}
 {2504}{Que me veut un ogre ?}
-{2505}{Dépêchez-vous, ogre. Je n'ai pas toute la journée.}
-{2506}{Je n'ai aucune patience pour les ogres, imbécile.}
+{2505}{DÃ©pÃªchez-vous, ogre. Je n'ai pas toute la journÃ©e.}
+{2506}{Je n'ai aucune patience pour les ogres, imbÃ©cile.}
 {2507}{Je ne peux pas vous aider, ogre.}
-{2508}{Je n'ai pas de temps pour ceux de votre espèce, ogre.}
-{2509}{Je ne fréquente pas les ogres.}
-{2510}{Parlez, ogre. À moins que vous ne sachiez pas le faire ?}
-{2511}{Je ne vous connais pas, ogre, et je ne tiens pas à vous connaître.}
+{2508}{Je n'ai pas de temps pour ceux de votre espÃ¨ce, ogre.}
+{2509}{Je ne frÃ©quente pas les ogres.}
+{2510}{Parlez, ogre. Ã€ moins que vous ne sachiez pas le faire ?}
+{2511}{Je ne vous connais pas, ogre, et je ne tiens pas Ã  vous connaÃ®tre.}
 {2512}{Que peut bien me vouloir un ogre ?}
-{2513}{Dépêchez-vous, ogre.}
-{2514}{Pourquoi voudrais-je parler à un ogre ?}
-{2515}{Vous devez vous être perdu, ogre. Vous n'êtes pas le bienvenu ici.}
+{2513}{DÃ©pÃªchez-vous, ogre.}
+{2514}{Pourquoi voudrais-je parler Ã  un ogre ?}
+{2515}{Vous devez vous Ãªtre perdu, ogre. Vous n'Ãªtes pas le bienvenu ici.}
 {2516}{Quoi ? Vous mendiez ? Que voulez-vous, ogre ?}
 {2517}{Parlez plus fort, ogre. Ne marmonnez pas.}
-{2518}{Ici, on ne fréquente pas ceux de votre espèce, ogre.}
+{2518}{Ici, on ne frÃ©quente pas ceux de votre espÃ¨ce, ogre.}
 
 
 //Orc
 {2550}{Un orque daigne m'adresser la parole ?}
-{2551}{Je n'aime pas ceux de votre espèce, orque.}
+{2551}{Je n'aime pas ceux de votre espÃ¨ce, orque.}
 {2552}{Que voulez-vous, orque ? Rien de bon, certainement.}
-{2553}{Je n'ai pas de temps à perdre avec les orques.}
+{2553}{Je n'ai pas de temps Ã  perdre avec les orques.}
 {2554}{Que me veut un orque ?}
-{2555}{Dépêchez-vous, orque. Je n'ai pas toute la journée.}
-{2556}{Je n'ai aucune patience pour les orques, imbécile.}
+{2555}{DÃ©pÃªchez-vous, orque. Je n'ai pas toute la journÃ©e.}
+{2556}{Je n'ai aucune patience pour les orques, imbÃ©cile.}
 {2557}{Je ne peux pas vous aider, orque.}
-{2558}{Je n'ai pas de temps pour ceux de votre espèce, orque.}
-{2559}{Je ne fréquente pas les orques.}
-{2560}{Parlez, orque. À moins que vous ne sachiez pas le faire ?}
-{2561}{Je ne vous connais pas, orque, et je ne tiens pas à vous connaître.}
+{2558}{Je n'ai pas de temps pour ceux de votre espÃ¨ce, orque.}
+{2559}{Je ne frÃ©quente pas les orques.}
+{2560}{Parlez, orque. Ã€ moins que vous ne sachiez pas le faire ?}
+{2561}{Je ne vous connais pas, orque, et je ne tiens pas Ã  vous connaÃ®tre.}
 {2562}{Que peut bien me vouloir un orque ?}
-{2563}{Dépêchez-vous, orque.}
-{2564}{Pourquoi voudrais-je parler à un orque ?}
-{2565}{Vous devez vous être perdu, orque. Vous n'êtes pas le bienvenu ici.}
+{2563}{DÃ©pÃªchez-vous, orque.}
+{2564}{Pourquoi voudrais-je parler Ã  un orque ?}
+{2565}{Vous devez vous Ãªtre perdu, orque. Vous n'Ãªtes pas le bienvenu ici.}
 {2566}{Quoi ? Vous mendiez ? Que voulez-vous, orque ?}
 {2567}{Parlez plus fort, orque. Ne marmonnez pas.}
-{2568}{Ici, on ne fréquente pas ceux de votre espèce, orque.}
+{2568}{Ici, on ne frÃ©quente pas ceux de votre espÃ¨ce, orque.}
 
 // Initial worst greeting messages start at 3000. Each PC race gets 50
 // messages starting on multiples of 50 (and the first block is reserved
 // for when the NPC race is the same as the PC race)
 
-{3000}{Laissez-moi en paix, imbécile.}
-{3001}{Bon sang ! Pourquoi venez-vous m'importuner, stupide créature ?}
-{3002}{Fichez-moi le camp ! J'ai fort à faire.}
-{3003}{Pourquoi une nullité dans votre genre éprouve-t-elle le besoin de m'importuner ?}
+{3000}{Laissez-moi en paix, imbÃ©cile.}
+{3001}{Bon sang ! Pourquoi venez-vous m'importuner, stupide crÃ©ature ?}
+{3002}{Fichez-moi le camp ! J'ai fort Ã  faire.}
+{3003}{Pourquoi une nullitÃ© dans votre genre Ã©prouve-t-elle le besoin de m'importuner ?}
 {3004}{Votre aspect ne vaut pas mieux que votre odeur.}
-{3005}{Je n'apprécie pas que des êtres sans cervelle me dérangent. Compris ?}
-{3006}{Qu'y a-t-il, imbécile ?}
-{3007}{Détritus. Je n'ai rien à dire aux personnes de votre espèce.}
-{3008}{Quittez ces lieux avant que je ne vous étripe, bougre d'imbécile.}
+{3005}{Je n'apprÃ©cie pas que des Ãªtres sans cervelle me dÃ©rangent. Compris ?}
+{3006}{Qu'y a-t-il, imbÃ©cile ?}
+{3007}{DÃ©tritus. Je n'ai rien Ã  dire aux personnes de votre espÃ¨ce.}
+{3008}{Quittez ces lieux avant que je ne vous Ã©tripe, bougre d'imbÃ©cile.}
 {3009}{De l'air, simple d'esprit.}
 
-{3050}{Vous, les humains, êtes les pires d'entre tous...}
-{3051}{Fichez-moi le camp, humaine ! J'ai fort à faire.}
-{3052}{Vous n'êtes qu'une créature écervelée...}
-{3053}{Les humains ! On devrait vous enfermer tous autant que vous êtes...}
-{3054}{Vous, les humains, vous me répugnez !}
-{3055}{Qu'y a-t-il, déchet humain ?}
+{3050}{Vous, les humains, Ãªtes les pires d'entre tous...}
+{3051}{Fichez-moi le camp, humaine ! J'ai fort Ã  faire.}
+{3052}{Vous n'Ãªtes qu'une crÃ©ature Ã©cervelÃ©e...}
+{3053}{Les humains ! On devrait vous enfermer tous autant que vous Ãªtes...}
+{3054}{Vous, les humains, vous me rÃ©pugnez !}
+{3055}{Qu'y a-t-il, dÃ©chet humain ?}
 {3056}{Qu'y a-t-il, stupide humaine ?}
-{3057}{Déchet humain. Je ne parle pas aux gens de votre espèce.}
-{3058}{Votre seule présence me dégoûte, humaine.}
+{3057}{DÃ©chet humain. Je ne parle pas aux gens de votre espÃ¨ce.}
+{3058}{Votre seule prÃ©sence me dÃ©goÃ»te, humaine.}
 {3059}{Hors de ma vue, humaine.}
 
-{3100}{Vous, les nains, êtes les pires d'entre tous...}
-{3101}{De l'air, espèce de naine infecte ! J'ai fort à faire.}
-{3102}{Vous n'avez rien dans la tête...}
+{3100}{Vous, les nains, Ãªtes les pires d'entre tous...}
+{3101}{De l'air, espÃ¨ce de naine infecte ! J'ai fort Ã  faire.}
+{3102}{Vous n'avez rien dans la tÃªte...}
 {3103}{Les nains ! On devrait tous vous enterrer vivants...}
-{3104}{Encore une naine pleine d'arrogance. Que me voulez-vous, être primitif ?}
-{3105}{Vous, les nains, vous me dégoûtez.}
-{3106}{Je déteste les nains.}
+{3104}{Encore une naine pleine d'arrogance. Que me voulez-vous, Ãªtre primitif ?}
+{3105}{Vous, les nains, vous me dÃ©goÃ»tez.}
+{3106}{Je dÃ©teste les nains.}
 {3107}{Qu'y a-t-il, stupide naine ?}
-{3108}{Saleté de naine. Je ne parle pas aux gens de votre espèce.}
-{3109}{Votre seule présence me dégoûte, naine.}
+{3108}{SaletÃ© de naine. Je ne parle pas aux gens de votre espÃ¨ce.}
+{3109}{Votre seule prÃ©sence me dÃ©goÃ»te, naine.}
 {3110}{Hors de ma vue, naine.}
 
 
-{3150}{Vous, les elfes, êtes les pires d'entre tous...}
-{3151}{De l'air, espèce de sale elfe ! J'ai fort à faire.}
-{3152}{Vous n'avez rien dans la tête...}
+{3150}{Vous, les elfes, Ãªtes les pires d'entre tous...}
+{3151}{De l'air, espÃ¨ce de sale elfe ! J'ai fort Ã  faire.}
+{3152}{Vous n'avez rien dans la tÃªte...}
 {3153}{Les elfes ! On devrait tous vous pendre...}
 {3154}{Encore une elfe pleine d'arrogance. Qu'est-ce que vous voulez ?}
-{3155}{Je savais que les elfes étaient répugnants, mais vous...}
-{3156}{Je déteste les elfes. Est-ce bien clair ?}
+{3155}{Je savais que les elfes Ã©taient rÃ©pugnants, mais vous...}
+{3156}{Je dÃ©teste les elfes. Est-ce bien clair ?}
 {3157}{Qu'y a-t-il, stupide elfe ?}
-{3158}{Saleté d'elfe. Je ne parle pas aux gens de votre espèce.}
-{3159}{Votre seule présence me dégoûte, elfe.}
+{3158}{SaletÃ© d'elfe. Je ne parle pas aux gens de votre espÃ¨ce.}
+{3159}{Votre seule prÃ©sence me dÃ©goÃ»te, elfe.}
 {3160}{Hors de ma vue, elfe.}
-{3161}{Vous, les elfes ! Votre seule vue me rend malade. Dégagez.}
+{3161}{Vous, les elfes ! Votre seule vue me rend malade. DÃ©gagez.}
 
 {3200}{Encore une hybride. Qu'est-ce que vous voulez ?}
-{3201}{Vous, les elfes, êtes les pires d'entre tous...}
-{3202}{De l'air, espèce de sale hybride ! J'ai fort à faire.}
-{3203}{Espèce d'hybride sans cervelle...}
-{3204}{Les hybrides ! On devrait tous vous brûler...}
-{3205}{Encore une créature hybride pleine d'arrogance. Qu'est-ce que vous voulez ?}
-{3206}{Je croyais que seuls les vrais elfes étaient répugnants, mais vous...}
-{3207}{Je déteste les elfes et leur espèce.}
+{3201}{Vous, les elfes, Ãªtes les pires d'entre tous...}
+{3202}{De l'air, espÃ¨ce de sale hybride ! J'ai fort Ã  faire.}
+{3203}{EspÃ¨ce d'hybride sans cervelle...}
+{3204}{Les hybrides ! On devrait tous vous brÃ»ler...}
+{3205}{Encore une crÃ©ature hybride pleine d'arrogance. Qu'est-ce que vous voulez ?}
+{3206}{Je croyais que seuls les vrais elfes Ã©taient rÃ©pugnants, mais vous...}
+{3207}{Je dÃ©teste les elfes et leur espÃ¨ce.}
 {3208}{Qu'y a-t-il, stupide hybride ?}
-{3209}{Saleté d'elfe. Je ne parle pas aux gens de votre espèce.}
-{3210}{Votre seule présence me dégoûte, hybride.}
-{3211}{Hors de ma vue, saleté d'elfe.}
+{3209}{SaletÃ© d'elfe. Je ne parle pas aux gens de votre espÃ¨ce.}
+{3210}{Votre seule prÃ©sence me dÃ©goÃ»te, hybride.}
+{3211}{Hors de ma vue, saletÃ© d'elfe.}
 
 
 {3250}{Encore une gnome cupide. Qu'est-ce que vous voulez ?}
-{3251}{Vous, les gnomes, êtes les pires d'entre tous...}
-{3252}{De l'air, espèce de sale gnome ! J'ai fort à faire.}
-{3253}{Espèce de gnome racle-denier...}
-{3254}{Les gnomes ! On devrait tous vous brûler...}
-{3255}{Encore une misérable gnome. Que me voulez-vous, être primitif ?}
-{3256}{Je déteste les gnomes et leur espèce.}
+{3251}{Vous, les gnomes, Ãªtes les pires d'entre tous...}
+{3252}{De l'air, espÃ¨ce de sale gnome ! J'ai fort Ã  faire.}
+{3253}{EspÃ¨ce de gnome racle-denier...}
+{3254}{Les gnomes ! On devrait tous vous brÃ»ler...}
+{3255}{Encore une misÃ©rable gnome. Que me voulez-vous, Ãªtre primitif ?}
+{3256}{Je dÃ©teste les gnomes et leur espÃ¨ce.}
 {3257}{Qu'y a-t-il, stupide gnome ?}
-{3258}{Saleté de gnome. Je ne parle pas aux gens de votre espèce.}
-{3259}{Votre seule présence me dégoûte, gnome.}
-{3260}{Hors de ma vue, saleté de gnome.}
-{3261}{La plupart des gnomes sont détestables, mais vous atteignez des hauteurs inégalées.}
+{3258}{SaletÃ© de gnome. Je ne parle pas aux gens de votre espÃ¨ce.}
+{3259}{Votre seule prÃ©sence me dÃ©goÃ»te, gnome.}
+{3260}{Hors de ma vue, saletÃ© de gnome.}
+{3261}{La plupart des gnomes sont dÃ©testables, mais vous atteignez des hauteurs inÃ©galÃ©es.}
 
 {3300}{Encore une halfeline insupportable. Qu'est-ce que vous voulez ?}
-{3301}{Vous, les halfelins, êtes les pires d'entre tous...}
-{3302}{De l'air, espèce de sale halfeline ! J'ai fort à faire.}
+{3301}{Vous, les halfelins, Ãªtes les pires d'entre tous...}
+{3302}{De l'air, espÃ¨ce de sale halfeline ! J'ai fort Ã  faire.}
 {3303}{Encore une halfeline sans cervelle...}
 {3304}{Les halfelins ! On devrait tous vous embrocher...}
-{3305}{Que vous êtes pénibles, vous les halfelins... Que me voulez-vous ?}
-{3306}{Vous me dégoûtez, halfeline.}
-{3307}{Je déteste les halfelins et leur espèce.}
+{3305}{Que vous Ãªtes pÃ©nibles, vous les halfelins... Que me voulez-vous ?}
+{3306}{Vous me dÃ©goÃ»tez, halfeline.}
+{3307}{Je dÃ©teste les halfelins et leur espÃ¨ce.}
 {3308}{Qu'y a-t-il, stupide halfeline ?}
-{3309}{Saleté d'halfeline. Je ne parle pas aux gens de votre espèce.}
-{3310}{Votre seule présence me dégoûte, halfeline.}
+{3309}{SaletÃ© d'halfeline. Je ne parle pas aux gens de votre espÃ¨ce.}
+{3310}{Votre seule prÃ©sence me dÃ©goÃ»te, halfeline.}
 {3311}{Hors de ma vue, halfeline immonde.}
-{3312}{Pour un être si petit, vous êtes monumentalement répugnante, halfeline....}
+{3312}{Pour un Ãªtre si petit, vous Ãªtes monumentalement rÃ©pugnante, halfeline....}
 
 {3350}{Encore une hybride. Qu'est-ce que vous voulez ?}
-{3351}{Vous, les orques, êtes les pires d'entre tous...}
-{3352}{De l'air, espèce de sale hybride ! J'ai fort à faire.}
-{3353}{Votre crâne sonne creux...}
+{3351}{Vous, les orques, Ãªtes les pires d'entre tous...}
+{3352}{De l'air, espÃ¨ce de sale hybride ! J'ai fort Ã  faire.}
+{3353}{Votre crÃ¢ne sonne creux...}
 {3354}{Les hybrides ! On devrait tous vous rosser...}
-{3355}{Encore une créature hybride irascible. Qu'est-ce que vous voulez ?}
-{3356}{Je savais que les orques étaient répugnants, mais vous...}
-{3357}{Je déteste les orques et leur espèce.}
+{3355}{Encore une crÃ©ature hybride irascible. Qu'est-ce que vous voulez ?}
+{3356}{Je savais que les orques Ã©taient rÃ©pugnants, mais vous...}
+{3357}{Je dÃ©teste les orques et leur espÃ¨ce.}
 {3358}{Qu'y a-t-il, stupide hybride ?}
-{3359}{Saleté d'orque. Je ne parle pas aux gens de votre espèce.}
-{3360}{Votre seule présence me dégoûte, hybride.}
-{3361}{Hors de ma vue, saleté d'orque.}
-{3362}{Je constate que même les orques hybrides sont détestables. Allez-vous-en.}
+{3359}{SaletÃ© d'orque. Je ne parle pas aux gens de votre espÃ¨ce.}
+{3360}{Votre seule prÃ©sence me dÃ©goÃ»te, hybride.}
+{3361}{Hors de ma vue, saletÃ© d'orque.}
+{3362}{Je constate que mÃªme les orques hybrides sont dÃ©testables. Allez-vous-en.}
 
-{3400}{Encore une créature hybride barbare. Qu'est-ce que vous voulez ?}
-{3401}{Vous, les ogres, êtes les pires d'entre tous...}
-{3402}{De l'air, espèce de sale hybride ! J'ai fort à faire.}
-{3403}{Votre crâne sonne creux...}
+{3400}{Encore une crÃ©ature hybride barbare. Qu'est-ce que vous voulez ?}
+{3401}{Vous, les ogres, Ãªtes les pires d'entre tous...}
+{3402}{De l'air, espÃ¨ce de sale hybride ! J'ai fort Ã  faire.}
+{3403}{Votre crÃ¢ne sonne creux...}
 {3404}{Les hybrides ! On devrait tous vous lapider...}
-{3405}{Encore une créature hybride illettrée. Qu'est-ce que vous voulez ?}
-{3406}{Je déteste les ogres et leur espèce.}
+{3405}{Encore une crÃ©ature hybride illettrÃ©e. Qu'est-ce que vous voulez ?}
+{3406}{Je dÃ©teste les ogres et leur espÃ¨ce.}
 {3407}{Qu'y a-t-il, stupide hybride ?}
-{3408}{Saleté d'ogre. Je ne parle pas aux gens de votre espèce.}
-{3409}{Votre seule présence me dégoûte, hybride.}
-{3410}{Hors de ma vue, saleté d'ogre.}
-{3411}{Je constate que même les ogres hybrides sont détestables. Allez-vous-en.}
+{3408}{SaletÃ© d'ogre. Je ne parle pas aux gens de votre espÃ¨ce.}
+{3409}{Votre seule prÃ©sence me dÃ©goÃ»te, hybride.}
+{3410}{Hors de ma vue, saletÃ© d'ogre.}
+{3411}{Je constate que mÃªme les ogres hybrides sont dÃ©testables. Allez-vous-en.}
 
 //Dark Elf
-{3450}{Vous, les elfes, êtes les pires d'entre tous...}
-{3451}{De l'air, espèce de sale elfe ! J'ai fort à faire.}
-{3452}{Vous n'avez rien dans la tête...}
+{3450}{Vous, les elfes, Ãªtes les pires d'entre tous...}
+{3451}{De l'air, espÃ¨ce de sale elfe ! J'ai fort Ã  faire.}
+{3452}{Vous n'avez rien dans la tÃªte...}
 {3453}{Les elfes ! On devrait tous vous pendre...}
 {3454}{Encore une elfe pleine d'arrogance. Qu'est-ce que vous voulez ?}
-{3455}{Je savais que les elfes étaient répugnants, mais vous...}
-{3456}{Je déteste les elfes. Est-ce bien clair ?}
+{3455}{Je savais que les elfes Ã©taient rÃ©pugnants, mais vous...}
+{3456}{Je dÃ©teste les elfes. Est-ce bien clair ?}
 {3457}{Qu'y a-t-il, stupide elfe ?}
-{3458}{Saleté d'elfe. Je ne parle pas aux gens de votre espèce.}
-{3459}{Votre seule présence me dégoûte, elfe.}
+{3458}{SaletÃ© d'elfe. Je ne parle pas aux gens de votre espÃ¨ce.}
+{3459}{Votre seule prÃ©sence me dÃ©goÃ»te, elfe.}
 {3460}{Hors de ma vue, elfe.}
-{3461}{Vous, les elfes ! Votre seule vue me rend malade. Dégagez.}
+{3461}{Vous, les elfes ! Votre seule vue me rend malade. DÃ©gagez.}
 
 //Ogre
 {3500}{Encore un ogre barbare. Que veux-tu ?}
-{3501}{Vous, les ogres, êtes les pires d'entre tous...}
-{3502}{Dégage, sale ogre ! J'ai à faire.}
+{3501}{Vous, les ogres, Ãªtes les pires d'entre tous...}
+{3502}{DÃ©gage, sale ogre ! J'ai Ã  faire.}
 {3503}{Tu es bien l'ogre le plus idiot que j'aie jamais vu...}
 {3504}{Les ogres ! On devrait tous vous lapider...}
-{3505}{Encore un ogre illettré. Que veux-tu ?}
-{3506}{Je déteste les ogres.}
+{3505}{Encore un ogre illettrÃ©. Que veux-tu ?}
+{3506}{Je dÃ©teste les ogres.}
 {3507}{Qu'y a-t-il, ogre ignorant ?}
-{3508}{Saleté d'ogre. Je ne parle pas aux gens de votre espèce.}
-{3509}{Ta seule présence me dégoûte, ogre.}
-{3510}{Hors de ma vue, saleté d'ogre.}
-{3511}{Les ogres sont répugnants. Va-t'en.}
+{3508}{SaletÃ© d'ogre. Je ne parle pas aux gens de votre espÃ¨ce.}
+{3509}{Ta seule prÃ©sence me dÃ©goÃ»te, ogre.}
+{3510}{Hors de ma vue, saletÃ© d'ogre.}
+{3511}{Les ogres sont rÃ©pugnants. Va-t'en.}
 
 //Orc
-{3550}{Encore un orque dégénéré. Que veux-tu ?}
-{3551}{Vous, les orques, êtes les pires d'entre tous...}
-{3552}{Dégage, sale orque ! J'ai à faire.}
+{3550}{Encore un orque dÃ©gÃ©nÃ©rÃ©. Que veux-tu ?}
+{3551}{Vous, les orques, Ãªtes les pires d'entre tous...}
+{3552}{DÃ©gage, sale orque ! J'ai Ã  faire.}
 {3553}{Tu es bien l'orque le plus idiot que j'aie jamais vu...}
-{3554}{Les orques ! On devrait tous vous écorcher vifs...}
+{3554}{Les orques ! On devrait tous vous Ã©corcher vifs...}
 {3555}{Encore un orque insolent. Que veux-tu ?}
-{3556}{Je croyais les orques répugnants, mais toi...}
-{3557}{Je déteste les orques.}
+{3556}{Je croyais les orques rÃ©pugnants, mais toi...}
+{3557}{Je dÃ©teste les orques.}
 {3558}{Qu'y a-t-il, orque ignorant ?}
-{3559}{Saleté d'orque. Je ne parle pas aux gens de votre espèce.}
-{3560}{Ta seule présence me dégoûte, orque.}
-{3561}{Hors de ma vue, saleté d'orque.}
-{3562}{Les orques sont répugnants. Va-t'en.}
+{3559}{SaletÃ© d'orque. Je ne parle pas aux gens de votre espÃ¨ce.}
+{3560}{Ta seule prÃ©sence me dÃ©goÃ»te, orque.}
+{3561}{Hors de ma vue, saletÃ© d'orque.}
+{3562}{Les orques sont rÃ©pugnants. Va-t'en.}
 
 // Second bad greeting messages start at 4000. Each PC race gets 50
 // messages starting on multiples of 50 (and the first block is reserved
@@ -600,261 +600,261 @@
 {4001}{Je ne me souviens pas avoir voulu vous adresser de nouveau la parole.}
 {4002}{Cessez de revenir ici.}
 {4003}{J'ai en assez de vos inepties. Laissez-moi tranquille.}
-{4004}{Je n'ai rien à vous dire.}
-{4005}{Allez-y, parlez. Je n'ai pas que ça à faire.}
+{4004}{Je n'ai rien Ã  vous dire.}
+{4005}{Allez-y, parlez. Je n'ai pas que Ã§a Ã  faire.}
 {4006}{Je n'ai pas de temps pour les gens comme vous.}
 {4007}{Laissez-moi tranquille. Je ne vous aime pas.}
 {4008}{Je ne veux pas vous parler.}
 {4009}{Vous feriez bien d'avoir une bonne raison pour venir me parler de nouveau.}
 {4010}{Qu'est-ce que tout cela signifie ?}
-{4011}{Demandez ce que vous avez à demander et partez.}
+{4011}{Demandez ce que vous avez Ã  demander et partez.}
 {4012}{Que me voulez-vous ?}
 {4013}{Je ne souhaite pas vous parler.}
 {4014}{Pourquoi m'importunez-vous ?}
-{4015}{J'ai très peu de temps à accorder à des gens comme vous...}
-{4016}{Allez-vous-en. Je n'ai pas apprécié notre dernière entrevue...}
+{4015}{J'ai trÃ¨s peu de temps Ã  accorder Ã  des gens comme vous...}
+{4016}{Allez-vous-en. Je n'ai pas apprÃ©ciÃ© notre derniÃ¨re entrevue...}
 {4017}{Laissez-moi tranquille. J'en ai assez de vous...}
 
 {4050}{Je n'ai pas envie de vous parler, humaine.}
 {4051}{Pourquoi revenir m'importuner, humaine ?}
-{4052}{Je ne me souviens pas vous avoir demandé de revenir, humaine.}
-{4053}{Laissez-moi tranquille. Je n'ai pas de temps à consacrer aux humains, encore moins à vous...}
-{4054}{Encore en train de vous mêler de ce qui ne vous regarde pas... Ne pouvez-vous donc pas me laisser tranquille, humaine ?}
+{4052}{Je ne me souviens pas vous avoir demandÃ© de revenir, humaine.}
+{4053}{Laissez-moi tranquille. Je n'ai pas de temps Ã  consacrer aux humains, encore moins Ã  vous...}
+{4054}{Encore en train de vous mÃªler de ce qui ne vous regarde pas... Ne pouvez-vous donc pas me laisser tranquille, humaine ?}
 {4055}{Fichez-moi la paix, humaine...}
 {4056}{Pourquoi revenez-vous m'importuner, humaine ?}
 {4057}{Vous, les humains, parlez toujours trop. Je n'ai pas de temps pour cela...}
-{4058}{Je ne peux pas vous supporter et encore moins vos défauts d'humains...}
+{4058}{Je ne peux pas vous supporter et encore moins vos dÃ©fauts d'humains...}
 {4059}{Pourquoi revenir m'importuner, humaine ?}
 {4060}{Allez-vous-en, humaine. Ne me contrariez pas...}
-{4061}{Ce que vous avez à dire ne m'intéresse pas, humaine.}
+{4061}{Ce que vous avez Ã  dire ne m'intÃ©resse pas, humaine.}
 {4062}{Que me voulez-vous, humaine ?}
-{4063}{Pourquoi quelqu'un de votre espèce vient-il me parler, humaine ?}
+{4063}{Pourquoi quelqu'un de votre espÃ¨ce vient-il me parler, humaine ?}
 {4064}{Je ne souhaite pas vous parler, humaine.}
-{4065}{Laissez-moi tranquille. Votre bêtise me fait pitié, humaine...}
-{4066}{J'ai peu de temps à consacrer à des gens comme vous, humaine...}
-{4067}{Peut-être dois-je être plus explicite, humaine. Fichez le camp d'ici.}
-{4068}{Je n'ai aucune patience avec les humains aujourd'hui. S'il vous plaît, dégagez de là...}
+{4065}{Laissez-moi tranquille. Votre bÃªtise me fait pitiÃ©, humaine...}
+{4066}{J'ai peu de temps Ã  consacrer Ã  des gens comme vous, humaine...}
+{4067}{Peut-Ãªtre dois-je Ãªtre plus explicite, humaine. Fichez le camp d'ici.}
+{4068}{Je n'ai aucune patience avec les humains aujourd'hui. S'il vous plaÃ®t, dÃ©gagez de lÃ ...}
 
 {4100}{Je n'ai aucune envie de m'entretenir avec vous, naine.}
 {4101}{Pourquoi revenir m'importuner, naine ?}
-{4102}{Je ne me souviens pas vous avoir demandé de revenir, naine.}
-{4103}{Laissez-moi tranquille. Je n'ai pas de temps à consacrer aux nains, encore moins à vous...}
-{4104}{Encore en train de vous mêler de ce qui ne vous regarde pas... Ne pouvez-vous donc pas me laisser tranquille, naine ?}
+{4102}{Je ne me souviens pas vous avoir demandÃ© de revenir, naine.}
+{4103}{Laissez-moi tranquille. Je n'ai pas de temps Ã  consacrer aux nains, encore moins Ã  vous...}
+{4104}{Encore en train de vous mÃªler de ce qui ne vous regarde pas... Ne pouvez-vous donc pas me laisser tranquille, naine ?}
 {4105}{Fichez-moi la paix, naine...}
 {4106}{Pourquoi revenez-vous m'importuner, naine ?}
 {4107}{Vous, les nains, parlez toujours trop. Je n'ai pas de temps pour cela...}
-{4108}{Je ne peux pas vous supporter et encore moins vos défauts de nains...}
+{4108}{Je ne peux pas vous supporter et encore moins vos dÃ©fauts de nains...}
 {4109}{Pourquoi revenir m'importuner, naine ?}
 {4110}{Allez-vous-en, naine. Ne me contrariez pas...}
-{4111}{Ce que vous avez à dire ne m'intéresse pas, naine.}
-{4112}{Demandez ce que vous avez à demander et partez, naine.}
-{4113}{Vous vous adressez à la mauvaise personne, naine.}
+{4111}{Ce que vous avez Ã  dire ne m'intÃ©resse pas, naine.}
+{4112}{Demandez ce que vous avez Ã  demander et partez, naine.}
+{4113}{Vous vous adressez Ã  la mauvaise personne, naine.}
 {4114}{Que me voulez-vous, naine ?}
-{4115}{Pourquoi quelqu'un de votre espèce vient-il me parler, naine ?}
+{4115}{Pourquoi quelqu'un de votre espÃ¨ce vient-il me parler, naine ?}
 {4116}{Je ne souhaite pas vous parler, naine.}
-{4117}{Laissez-moi tranquille. Votre bêtise me consterne, naine...}
-{4118}{J'ai peu de temps à consacrer à des gens comme vous, naine...}
-{4119}{Peut-être dois-je être plus explicite, naine. Fichez le camp d'ici.}
-{4120}{Je n'ai aucune patience avec les nains aujourd'hui. S'il vous plaît, dégagez de là...}
+{4117}{Laissez-moi tranquille. Votre bÃªtise me consterne, naine...}
+{4118}{J'ai peu de temps Ã  consacrer Ã  des gens comme vous, naine...}
+{4119}{Peut-Ãªtre dois-je Ãªtre plus explicite, naine. Fichez le camp d'ici.}
+{4120}{Je n'ai aucune patience avec les nains aujourd'hui. S'il vous plaÃ®t, dÃ©gagez de lÃ ...}
 
 {4150}{Je n'ai aucune envie de m'entretenir avec vous, elfe.}
 {4151}{Pourquoi revenir m'importuner, elfe ?}
-{4152}{Je ne me souviens pas vous avoir demandé de revenir, elfe.}
-{4153}{Laissez-moi tranquille. Je n'ai pas de temps à consacrer aux elfes, encore moins à vous...}
-{4154}{Encore en train de vous mêler de ce qui ne vous regarde pas... Ne pouvez-vous donc pas me laisser tranquille, elfe ?}
+{4152}{Je ne me souviens pas vous avoir demandÃ© de revenir, elfe.}
+{4153}{Laissez-moi tranquille. Je n'ai pas de temps Ã  consacrer aux elfes, encore moins Ã  vous...}
+{4154}{Encore en train de vous mÃªler de ce qui ne vous regarde pas... Ne pouvez-vous donc pas me laisser tranquille, elfe ?}
 {4155}{Fichez-moi la paix, elfe...}
 {4156}{Pourquoi revenez-vous m'importuner, elfe ?}
 {4157}{Vous, les elfes, parlez toujours trop. Je n'ai pas de temps pour cela...}
-{4158}{Je ne peux pas vous supporter et encore moins vos défauts d'elfe...}
+{4158}{Je ne peux pas vous supporter et encore moins vos dÃ©fauts d'elfe...}
 {4159}{Pourquoi revenir m'importuner, elfe ?}
 {4160}{Allez-vous-en, elfe. Ne me contrariez pas...}
-{4161}{Ce que vous avez à dire ne m'intéresse pas, elfe.}
-{4162}{Demandez ce que vous avez à demander et partez, elfe.}
-{4163}{Vous vous adressez à la mauvaise personne, elfe.}
+{4161}{Ce que vous avez Ã  dire ne m'intÃ©resse pas, elfe.}
+{4162}{Demandez ce que vous avez Ã  demander et partez, elfe.}
+{4163}{Vous vous adressez Ã  la mauvaise personne, elfe.}
 {4164}{Que voulez-vous de moi, elfe ?}
-{4165}{Pourquoi quelqu'un de votre espèce vient-il me parler, elfe ?}
+{4165}{Pourquoi quelqu'un de votre espÃ¨ce vient-il me parler, elfe ?}
 {4166}{Je ne souhaite pas vous parler, elfe.}
-{4167}{Laissez-moi tranquille. Votre bêtise m'afflige, elfe...}
-{4168}{J'ai peu de temps à consacrer à des gens comme vous, elfe...}
-{4169}{Peut-être dois-je être plus explicite, elfe. Fichez le camp d'ici.}
-{4170}{Je n'ai aucune patience avec les elfes aujourd'hui. S'il vous plaît, dégagez de là...}
+{4167}{Laissez-moi tranquille. Votre bÃªtise m'afflige, elfe...}
+{4168}{J'ai peu de temps Ã  consacrer Ã  des gens comme vous, elfe...}
+{4169}{Peut-Ãªtre dois-je Ãªtre plus explicite, elfe. Fichez le camp d'ici.}
+{4170}{Je n'ai aucune patience avec les elfes aujourd'hui. S'il vous plaÃ®t, dÃ©gagez de lÃ ...}
 
 {4200}{Je n'ai aucune envie de m'entretenir avec vous, hybride.}
 {4201}{Pourquoi revenir m'importuner, hybride ?}
-{4202}{Je ne me souviens pas vous avoir demandé de revenir, hybride.}
-{4203}{Laissez-moi tranquille. Je n'ai pas de temps à consacrer aux elfes, encore moins à vous...}
-{4204}{Encore en train de vous mêler de ce qui ne vous regarde pas... Ne pouvez-vous donc pas me laisser tranquille, hybride ?}
+{4202}{Je ne me souviens pas vous avoir demandÃ© de revenir, hybride.}
+{4203}{Laissez-moi tranquille. Je n'ai pas de temps Ã  consacrer aux elfes, encore moins Ã  vous...}
+{4204}{Encore en train de vous mÃªler de ce qui ne vous regarde pas... Ne pouvez-vous donc pas me laisser tranquille, hybride ?}
 {4205}{Fichez-moi la paix, hybride...}
 {4206}{Pourquoi revenez-vous m'importuner, hybride ?}
 {4207}{Vous, les hybrides, parlez toujours trop. Je n'ai pas de temps pour cela...}
 {4208}{Je ne peux pas vous supporter, demi-elfe...}
 {4209}{Pourquoi revenir m'importuner, hybride ?}
 {4210}{Allez-vous-en, hybride. Ne me contrariez pas...}
-{4211}{Ce que vous avez à dire ne m'intéresse pas, hybride.}
-{4212}{Demandez ce que vous avez à demander et partez, hybride.}
-{4213}{Vous vous adressez à la mauvaise personne, hybride.}
+{4211}{Ce que vous avez Ã  dire ne m'intÃ©resse pas, hybride.}
+{4212}{Demandez ce que vous avez Ã  demander et partez, hybride.}
+{4213}{Vous vous adressez Ã  la mauvaise personne, hybride.}
 {4214}{Que me voulez-vous, hybride ?}
-{4215}{Pourquoi quelqu'un de votre espèce vient-il me parler, hybride ?}
+{4215}{Pourquoi quelqu'un de votre espÃ¨ce vient-il me parler, hybride ?}
 {4216}{Je ne souhaite pas vous parler, hybride.}
-{4217}{Laissez-moi tranquille. Votre bêtise m'attriste, hybride...}
-{4218}{J'ai peu de temps à consacrer à des gens comme vous, hybride...}
-{4219}{Peut-être dois-je être plus explicite, hybride. Fichez le camp d'ici.}
+{4217}{Laissez-moi tranquille. Votre bÃªtise m'attriste, hybride...}
+{4218}{J'ai peu de temps Ã  consacrer Ã  des gens comme vous, hybride...}
+{4219}{Peut-Ãªtre dois-je Ãªtre plus explicite, hybride. Fichez le camp d'ici.}
 
 
 {4250}{Je n'ai aucune envie de m'entretenir avec vous, gnome.}
 {4251}{Pourquoi revenir m'importuner, gnome ?}
-{4252}{Je ne me souviens pas vous avoir demandé de revenir, gnome.}
-{4253}{Laissez-moi tranquille. Je n'ai pas de temps à consacrer à des gnomes cupides.}
-{4254}{Encore en train de vous mêler de ce qui ne vous regarde pas... Ne pouvez-vous donc pas me laisser tranquille, gnome ?}
+{4252}{Je ne me souviens pas vous avoir demandÃ© de revenir, gnome.}
+{4253}{Laissez-moi tranquille. Je n'ai pas de temps Ã  consacrer Ã  des gnomes cupides.}
+{4254}{Encore en train de vous mÃªler de ce qui ne vous regarde pas... Ne pouvez-vous donc pas me laisser tranquille, gnome ?}
 {4255}{Fichez-moi la paix, gnome...}
 {4256}{Pourquoi revenez-vous m'importuner, gnome ?}
-{4257}{Vous, les gnomes, vous ne pouvez pas vous empêcher de brasser de l'air. Je n'ai pas de temps pour cela...}
-{4258}{Je ne peux pas vous supporter et encore moins vos manières détestables...}
+{4257}{Vous, les gnomes, vous ne pouvez pas vous empÃªcher de brasser de l'air. Je n'ai pas de temps pour cela...}
+{4258}{Je ne peux pas vous supporter et encore moins vos maniÃ¨res dÃ©testables...}
 {4259}{Pourquoi revenir m'importuner, gnome ?}
 {4260}{Allez-vous-en, gnome. Ne me contrariez pas...}
-{4261}{Ce que vous avez à dire ne m'intéresse pas, gnome.}
-{4262}{Demandez ce que vous avez à demander et partez, gnome.}
-{4263}{Vous vous adressez à la mauvaise personne, gnome.}
+{4261}{Ce que vous avez Ã  dire ne m'intÃ©resse pas, gnome.}
+{4262}{Demandez ce que vous avez Ã  demander et partez, gnome.}
+{4263}{Vous vous adressez Ã  la mauvaise personne, gnome.}
 {4264}{Que me voulez-vous, gnome?}
-{4265}{Pourquoi quelqu'un de votre espèce vient-il me parler, sale gnome cupide ?}
+{4265}{Pourquoi quelqu'un de votre espÃ¨ce vient-il me parler, sale gnome cupide ?}
 {4266}{Je ne souhaite pas vous parler, gnome.}
-{4267}{Laissez-moi tranquille. Vos inepties me fatiguent, monstre de cupidité...}
-{4268}{J'ai peu de temps à consacrer à des gens comme vous, gnome...}
-{4269}{Peut-être dois-je être plus explicite, gnome. Fichez le camp d'ici.}
-{4270}{Je n'ai aucune patience avec les gnomes aujourd'hui. S'il vous plaît, dégagez de là...}
+{4267}{Laissez-moi tranquille. Vos inepties me fatiguent, monstre de cupiditÃ©...}
+{4268}{J'ai peu de temps Ã  consacrer Ã  des gens comme vous, gnome...}
+{4269}{Peut-Ãªtre dois-je Ãªtre plus explicite, gnome. Fichez le camp d'ici.}
+{4270}{Je n'ai aucune patience avec les gnomes aujourd'hui. S'il vous plaÃ®t, dÃ©gagez de lÃ ...}
 
 {4300}{Je n'ai aucune envie de m'entretenir avec vous, halfeline.}
 {4301}{Pourquoi revenir m'importuner, halfeline ?}
-{4302}{Je ne me souviens pas vous avoir demandé de revenir, halfeline.}
-{4303}{Laissez-moi tranquille. Je n'ai pas de temps à consacrer aux halfelins, encore moins à vous...}
-{4304}{Encore en train de vous mêler de ce qui ne vous regarde pas... Ne pouvez-vous donc pas me laisser tranquille, halfeline ?}
+{4302}{Je ne me souviens pas vous avoir demandÃ© de revenir, halfeline.}
+{4303}{Laissez-moi tranquille. Je n'ai pas de temps Ã  consacrer aux halfelins, encore moins Ã  vous...}
+{4304}{Encore en train de vous mÃªler de ce qui ne vous regarde pas... Ne pouvez-vous donc pas me laisser tranquille, halfeline ?}
 {4305}{Fichez-moi la paix, halfeline...}
 {4306}{Pourquoi revenez-vous m'importuner, halfeline ?}
-{4307}{Vous, les halfelins, êtes de véritables moulins à inepties. Je n'ai pas de temps pour cela...}
-{4308}{Je ne peux pas vous supporter et encore moins vos défauts d'halfeline...}
+{4307}{Vous, les halfelins, Ãªtes de vÃ©ritables moulins Ã  inepties. Je n'ai pas de temps pour cela...}
+{4308}{Je ne peux pas vous supporter et encore moins vos dÃ©fauts d'halfeline...}
 {4309}{Pourquoi revenir m'importuner, halfeline ?}
 {4310}{Allez-vous-en, hybride. Ne me contrariez pas...}
-{4311}{Ce que vous avez à dire ne m'intéresse pas, halfeline.}
-{4312}{Demandez ce que vous avez à demander et partez, halfeline.}
-{4313}{Vous vous adressez à la mauvaise personne, halfeline.}
+{4311}{Ce que vous avez Ã  dire ne m'intÃ©resse pas, halfeline.}
+{4312}{Demandez ce que vous avez Ã  demander et partez, halfeline.}
+{4313}{Vous vous adressez Ã  la mauvaise personne, halfeline.}
 {4314}{Que me voulez-vous, halfeline ?}
-{4315}{Pourquoi quelqu'un de votre espèce vient-il me parler, halfeline ?}
+{4315}{Pourquoi quelqu'un de votre espÃ¨ce vient-il me parler, halfeline ?}
 {4316}{Je ne souhaite pas vous parler, halfeline.}
-{4317}{Laissez-moi tranquille. Votre bêtise m'accable, halfeline...}
-{4318}{J'ai peu de temps à consacrer à des gens comme vous, halfeline...}
-{4319}{Peut-être dois-je être plus explicite, halfeline. Fichez le camp d'ici.}
-{4320}{Je n'ai aucune patience avec les halfelins aujourd'hui. S'il vous plaît, dégagez de là...}
-{4321}{Vous, paresseux halfelins, semez le trouble partout où vous passez.}
+{4317}{Laissez-moi tranquille. Votre bÃªtise m'accable, halfeline...}
+{4318}{J'ai peu de temps Ã  consacrer Ã  des gens comme vous, halfeline...}
+{4319}{Peut-Ãªtre dois-je Ãªtre plus explicite, halfeline. Fichez le camp d'ici.}
+{4320}{Je n'ai aucune patience avec les halfelins aujourd'hui. S'il vous plaÃ®t, dÃ©gagez de lÃ ...}
+{4321}{Vous, paresseux halfelins, semez le trouble partout oÃ¹ vous passez.}
 
 {4350}{Je n'ai aucune envie de m'entretenir avec vous, hybride.}
 {4351}{Pourquoi revenir m'importuner, hybride ?}
-{4352}{Je ne me souviens pas vous avoir demandé de revenir, hybride.}
-{4353}{Laissez-moi tranquille. Je n'ai pas de temps à consacrer aux orques, encore moins à vous...}
-{4354}{Encore en train de vous mêler de ce qui ne vous regarde pas... Ne pouvez-vous donc pas me laisser tranquille, hybride ?}
+{4352}{Je ne me souviens pas vous avoir demandÃ© de revenir, hybride.}
+{4353}{Laissez-moi tranquille. Je n'ai pas de temps Ã  consacrer aux orques, encore moins Ã  vous...}
+{4354}{Encore en train de vous mÃªler de ce qui ne vous regarde pas... Ne pouvez-vous donc pas me laisser tranquille, hybride ?}
 {4355}{Fichez-moi la paix, hybride...}
 {4356}{Pourquoi revenez-vous m'importuner, hybride ?}
 {4357}{Vous, les orques, semez toujours le trouble autour de vous. Je n'ai pas de temps pour cela...}
-{4358}{Je ne peux pas vous supporter et encore moins votre idiotie innée, orque...}
+{4358}{Je ne peux pas vous supporter et encore moins votre idiotie innÃ©e, orque...}
 {4359}{Pourquoi revenir m'importuner, hybride ?}
 {4360}{Allez-vous-en, hybride. Ne me contrariez pas...}
-{4361}{Ce que vous avez à dire ne m'intéresse pas, hybride.}
-{4362}{Demandez ce que vous avez à demander et partez, hybride.}
-{4363}{Vous vous adressez à la mauvaise personne, hybride.}
+{4361}{Ce que vous avez Ã  dire ne m'intÃ©resse pas, hybride.}
+{4362}{Demandez ce que vous avez Ã  demander et partez, hybride.}
+{4363}{Vous vous adressez Ã  la mauvaise personne, hybride.}
 {4364}{Que me voulez-vous, hybride ?}
-{4365}{Pourquoi quelqu'un de votre espèce vient-il me parler, hybride ?}
+{4365}{Pourquoi quelqu'un de votre espÃ¨ce vient-il me parler, hybride ?}
 {4366}{Je ne souhaite pas vous parler, hybride.}
-{4367}{Laissez-moi tranquille. Votre bêtise m'attriste, hybride...}
-{4368}{J'ai peu de temps à consacrer à des gens comme vous, hybride...}
+{4367}{Laissez-moi tranquille. Votre bÃªtise m'attriste, hybride...}
+{4368}{J'ai peu de temps Ã  consacrer Ã  des gens comme vous, hybride...}
 {4369}{Qu'est-ce qui vous a fait sortir de votre antre, hybride ?}
 
 {4400}{Je n'ai aucune envie de m'entretenir avec vous, hybride.}
 {4401}{Pourquoi revenir m'importuner, hybride ?}
-{4402}{Je ne me souviens pas vous avoir demandé de revenir, hybride.}
-{4403}{Laissez-moi tranquille. Je n'ai pas de temps à consacrer aux ogres, encore moins à vous...}
-{4404}{Encore en train de vous mêler de ce qui ne vous regarde pas... Ne pouvez-vous donc pas me laisser tranquille, hybride ?}
+{4402}{Je ne me souviens pas vous avoir demandÃ© de revenir, hybride.}
+{4403}{Laissez-moi tranquille. Je n'ai pas de temps Ã  consacrer aux ogres, encore moins Ã  vous...}
+{4404}{Encore en train de vous mÃªler de ce qui ne vous regarde pas... Ne pouvez-vous donc pas me laisser tranquille, hybride ?}
 {4405}{Fichez-moi la paix, hybride...}
 {4406}{Pourquoi revenez-vous m'importuner, ogre hybride ?}
 {4407}{Vous, les ogres, vous mettez toujours en travers de mon chemin. Je n'ai pas de temps pour cela...}
-{4408}{Je ne peux pas vous supporter et encore moins votre idiotie innée, ogre...}
+{4408}{Je ne peux pas vous supporter et encore moins votre idiotie innÃ©e, ogre...}
 {4409}{Pourquoi revenir m'importuner, hybride ?}
 {4410}{Allez-vous-en, hybride. Ne me contrariez pas...}
-{4411}{Ce que vous avez à dire ne m'intéresse pas, hybride.}
-{4412}{Demandez ce que vous avez à demander et partez, hybride.}
-{4413}{Vous vous adressez à la mauvaise personne, hybride.}
+{4411}{Ce que vous avez Ã  dire ne m'intÃ©resse pas, hybride.}
+{4412}{Demandez ce que vous avez Ã  demander et partez, hybride.}
+{4413}{Vous vous adressez Ã  la mauvaise personne, hybride.}
 {4414}{Que me voulez-vous, hybride ?}
-{4415}{Pourquoi quelqu'un de votre espèce vient-il me parler, ogre ?}
+{4415}{Pourquoi quelqu'un de votre espÃ¨ce vient-il me parler, ogre ?}
 {4416}{Je ne souhaite pas vous parler, hybride.}
-{4417}{Laissez-moi tranquille. Votre bêtise m'attriste, hybride...}
-{4418}{J'ai peu de temps à consacrer à des gens comme vous, demi-ogre...}
-{4419}{Peut-être dois-je être plus explicite, demi-ogre. Fichez le camp d'ici.}
-{4420}{Je n'ai aucune patience avec les ogres aujourd'hui. S'il vous plaît, dégagez de là...}
+{4417}{Laissez-moi tranquille. Votre bÃªtise m'attriste, hybride...}
+{4418}{J'ai peu de temps Ã  consacrer Ã  des gens comme vous, demi-ogre...}
+{4419}{Peut-Ãªtre dois-je Ãªtre plus explicite, demi-ogre. Fichez le camp d'ici.}
+{4420}{Je n'ai aucune patience avec les ogres aujourd'hui. S'il vous plaÃ®t, dÃ©gagez de lÃ ...}
 
 //Dark Elf
 {4450}{Je n'ai aucune envie de m'entretenir avec vous, elfe.}
 {4451}{Pourquoi revenir m'importuner, elfe ?}
-{4452}{Je ne me souviens pas vous avoir demandé de revenir, elfe.}
-{4453}{Laissez-moi tranquille. Je n'ai pas de temps à consacrer aux elfes, encore moins à vous...}
-{4454}{Encore en train de vous mêler de ce qui ne vous regarde pas... Ne pouvez-vous donc pas me laisser tranquille, elfe ?}
+{4452}{Je ne me souviens pas vous avoir demandÃ© de revenir, elfe.}
+{4453}{Laissez-moi tranquille. Je n'ai pas de temps Ã  consacrer aux elfes, encore moins Ã  vous...}
+{4454}{Encore en train de vous mÃªler de ce qui ne vous regarde pas... Ne pouvez-vous donc pas me laisser tranquille, elfe ?}
 {4455}{Fichez-moi la paix, elfe...}
 {4456}{Pourquoi revenez-vous m'importuner, elfe ?}
 {4457}{Vous, les elfes, parlez toujours trop. Je n'ai pas de temps pour cela...}
-{4458}{Je ne peux pas vous supporter et encore moins vos défauts d'elfe...}
+{4458}{Je ne peux pas vous supporter et encore moins vos dÃ©fauts d'elfe...}
 {4459}{Pourquoi revenir m'importuner, elfe ?}
 {4460}{Allez-vous-en, elfe. Ne me contrariez pas...}
-{4461}{Ce que vous avez à dire ne m'intéresse pas, elfe.}
-{4462}{Demandez ce que vous avez à demander et partez, elfe.}
-{4463}{Vous vous adressez à la mauvaise personne, elfe.}
+{4461}{Ce que vous avez Ã  dire ne m'intÃ©resse pas, elfe.}
+{4462}{Demandez ce que vous avez Ã  demander et partez, elfe.}
+{4463}{Vous vous adressez Ã  la mauvaise personne, elfe.}
 {4464}{Que voulez-vous de moi, elfe ?}
-{4465}{Pourquoi quelqu'un de votre espèce vient-il me parler, elfe ?}
+{4465}{Pourquoi quelqu'un de votre espÃ¨ce vient-il me parler, elfe ?}
 {4466}{Je ne souhaite pas vous parler, elfe.}
-{4467}{Laissez-moi tranquille. Votre bêtise m'afflige, elfe...}
-{4468}{J'ai peu de temps à consacrer à des gens comme vous, elfe...}
-{4469}{Peut-être dois-je être plus explicite, elfe. Fichez le camp d'ici.}
-{4470}{Je n'ai aucune patience avec les elfes aujourd'hui. S'il vous plaît, dégagez de là...}
+{4467}{Laissez-moi tranquille. Votre bÃªtise m'afflige, elfe...}
+{4468}{J'ai peu de temps Ã  consacrer Ã  des gens comme vous, elfe...}
+{4469}{Peut-Ãªtre dois-je Ãªtre plus explicite, elfe. Fichez le camp d'ici.}
+{4470}{Je n'ai aucune patience avec les elfes aujourd'hui. S'il vous plaÃ®t, dÃ©gagez de lÃ ...}
 
 //Ogre
 {4500}{Je n'ai aucune envie de vous parler, ogre.}
-{4501}{Pourquoi venez-vous encore me déranger, ogre ?}
-{4502}{Je ne me souviens pas vous avoir demandé de revenir, ogre.}
-{4503}{Laissez-moi tranquille. Je n'ai pas de temps à consacrer aux ogres, encore moins à vous...}
-{4504}{Toujours à vous mêler de tout... Laissez-moi donc tranquille, ogre !}
-{4505}{Éloignez-vous de moi, ogre...}
-{4506}{Pourquoi revenez-vous me déranger, ogre ?}
+{4501}{Pourquoi venez-vous encore me dÃ©ranger, ogre ?}
+{4502}{Je ne me souviens pas vous avoir demandÃ© de revenir, ogre.}
+{4503}{Laissez-moi tranquille. Je n'ai pas de temps Ã  consacrer aux ogres, encore moins Ã  vous...}
+{4504}{Toujours Ã  vous mÃªler de tout... Laissez-moi donc tranquille, ogre !}
+{4505}{Ã‰loignez-vous de moi, ogre...}
+{4506}{Pourquoi revenez-vous me dÃ©ranger, ogre ?}
 {4507}{Vous, les ogres, vous mettez toujours en travers de mon chemin. Je n'ai pas de temps pour cela...}
-{4508}{Je ne peux pas vous supporter et encore moins votre idiotie innée, ogre...}
+{4508}{Je ne peux pas vous supporter et encore moins votre idiotie innÃ©e, ogre...}
 {4509}{Pourquoi revenez-vous m'importuner, ogre ?}
 {4510}{Partez, ogre. Je n'ai pas besoin de vos ennuis...}
-{4511}{Rien de ce que vous pourriez dire ne m'intéresse, ogre.}
-{4512}{Dites ce que vous avez à dire, puis partez, ogre.}
-{4513}{Vous vous adressez à la mauvaise personne, ogre.}
+{4511}{Rien de ce que vous pourriez dire ne m'intÃ©resse, ogre.}
+{4512}{Dites ce que vous avez Ã  dire, puis partez, ogre.}
+{4513}{Vous vous adressez Ã  la mauvaise personne, ogre.}
 {4514}{Que me voulez-vous, ogre ?}
-{4515}{Pourquoi quelqu'un de votre espèce vient-il me parler, ogre ?}
-{4516}{Je préférerais ne pas vous parler, ogre.}
+{4515}{Pourquoi quelqu'un de votre espÃ¨ce vient-il me parler, ogre ?}
+{4516}{Je prÃ©fÃ©rerais ne pas vous parler, ogre.}
 {4517}{Laissez-moi. Vos sottises m'accablent, ogre...}
-{4518}{J'ai peu de temps pour ceux de votre espèce, ogre...}
-{4519}{Faut-il être plus clair, ogre ? Allez-vous-en.}
-{4520}{Je n'ai aucune patience avec les ogres aujourd'hui. S'il vous plaît, dégagez de là...}
+{4518}{J'ai peu de temps pour ceux de votre espÃ¨ce, ogre...}
+{4519}{Faut-il Ãªtre plus clair, ogre ? Allez-vous-en.}
+{4520}{Je n'ai aucune patience avec les ogres aujourd'hui. S'il vous plaÃ®t, dÃ©gagez de lÃ ...}
 
 //Orc
 {4550}{Je n'ai aucune envie de vous parler, orque.}
-{4551}{Pourquoi venez-vous encore me déranger, orque ?}
-{4552}{Je ne me souviens pas vous avoir demandé de revenir, orque.}
-{4553}{Laissez-moi tranquille. Je n'ai pas de temps à consacrer aux orques, encore moins à vous...}
-{4554}{Toujours à vous mêler de tout... Laissez-moi donc tranquille, orque !}
-{4555}{Éloignez-vous de moi, orque...}
-{4556}{Pourquoi revenez-vous me déranger, orque ?}
+{4551}{Pourquoi venez-vous encore me dÃ©ranger, orque ?}
+{4552}{Je ne me souviens pas vous avoir demandÃ© de revenir, orque.}
+{4553}{Laissez-moi tranquille. Je n'ai pas de temps Ã  consacrer aux orques, encore moins Ã  vous...}
+{4554}{Toujours Ã  vous mÃªler de tout... Laissez-moi donc tranquille, orque !}
+{4555}{Ã‰loignez-vous de moi, orque...}
+{4556}{Pourquoi revenez-vous me dÃ©ranger, orque ?}
 {4557}{Vous, les orques, semez toujours le trouble autour de vous. Je n'ai pas de temps pour cela...}
-{4558}{Je ne peux pas vous supporter et encore moins votre idiotie innée, orque...}
+{4558}{Je ne peux pas vous supporter et encore moins votre idiotie innÃ©e, orque...}
 {4559}{Pourquoi revenez-vous m'importuner, orque ?}
 {4560}{Partez, orque. Je n'ai pas besoin de vos ennuis...}
-{4561}{Rien de ce que vous pourriez dire ne m'intéresse, orque.}
-{4562}{Dites ce que vous avez à dire, puis partez, orque.}
-{4563}{Vous vous adressez à la mauvaise personne, orque.}
+{4561}{Rien de ce que vous pourriez dire ne m'intÃ©resse, orque.}
+{4562}{Dites ce que vous avez Ã  dire, puis partez, orque.}
+{4563}{Vous vous adressez Ã  la mauvaise personne, orque.}
 {4564}{Que me voulez-vous, orque ?}
-{4565}{Pourquoi quelqu'un de votre espèce m'adresse-t-il la parole, orque ?}
-{4566}{Je préférerais ne pas vous parler, orque.}
+{4565}{Pourquoi quelqu'un de votre espÃ¨ce m'adresse-t-il la parole, orque ?}
+{4566}{Je prÃ©fÃ©rerais ne pas vous parler, orque.}
 {4567}{Laissez-moi. Vos sottises m'accablent, orque...}
-{4568}{J'ai peu de temps pour ceux de votre espèce, orque...}
+{4568}{J'ai peu de temps pour ceux de votre espÃ¨ce, orque...}
 {4569}{Qu'est-ce qui vous a fait quitter votre trou, orque ?}
 
 
@@ -862,420 +862,420 @@
 // messages starting on multiples of 50 (and the first block is reserved
 // for when the NPC race is the same as the PC race)
 
-{5000}{Pourquoi revenez-vous m'importuner, espèce d'imbécile ?}
+{5000}{Pourquoi revenez-vous m'importuner, espÃ¨ce d'imbÃ©cile ?}
 {5001}{Je ne veux pas vous reparler, ignare.}
-{5002}{Cessez de revenir ici, misérable.}
+{5002}{Cessez de revenir ici, misÃ©rable.}
 {5003}{J'en ai assez de vos inepties. Laissez-moi tranquille.}
-{5004}{Ca alors ! Vous êtes de retour, misérable. Qu'est-ce que vous voulez encore ?}
+{5004}{Ca alors ! Vous Ãªtes de retour, misÃ©rable. Qu'est-ce que vous voulez encore ?}
 {5005}{Je ne veux pas m'entretenir avec vous.}
 {5006}{Je ne veux pas vous parler, minable.}
-{5007}{Oh, la poisse. Que voulez-vous maintenant, espèce de crapule ?}
+{5007}{Oh, la poisse. Que voulez-vous maintenant, espÃ¨ce de crapule ?}
 {5008}{De l'air ! Pourquoi m'adressez-vous la parole ?}
-{5009}{Je n'ai pas de temps à consacrer à des gens comme vous.}
-{5010}{Je n'ai aucune sympathie pour vous. Pourquoi persistez-vous à m'importuner ?}
+{5009}{Je n'ai pas de temps Ã  consacrer Ã  des gens comme vous.}
+{5010}{Je n'ai aucune sympathie pour vous. Pourquoi persistez-vous Ã  m'importuner ?}
 {5011}{Je ne veux pas m'entretenir avec vous.}
-{5012}{Vous n'êtes pas d'ici. Partez avant que je ne cède à l'envie de vous corriger.}
-{5013}{Enfer et damnation, voilà le tas d'immondices décrépit ! Demandez ce que vous avez à demander et partez.}
-{5014}{C'est à moi que vous parlez, espèce de brute mal dégrossie ?}
-{5015}{Pourquoi persistez-vous à m'ennuyer de la sorte ?}
+{5012}{Vous n'Ãªtes pas d'ici. Partez avant que je ne cÃ¨de Ã  l'envie de vous corriger.}
+{5013}{Enfer et damnation, voilÃ  le tas d'immondices dÃ©crÃ©pit ! Demandez ce que vous avez Ã  demander et partez.}
+{5014}{C'est Ã  moi que vous parlez, espÃ¨ce de brute mal dÃ©grossie ?}
+{5015}{Pourquoi persistez-vous Ã  m'ennuyer de la sorte ?}
 {5016}{Que me voulez-vous maintenant ?}
-{5017}{Laissez-moi tranquille, espèce de minable !}
+{5017}{Laissez-moi tranquille, espÃ¨ce de minable !}
 {5018}{Allez-vous-en !}
 {5019}{Partez d'ici, canaille !}
 
 
 
-{5050}{Dégagez ! Stupide humaine. Allez-vous-en.}
-{5051}{Je ne me souviens pas vous avoir demandé de revenir ici, espèce d'humaine rongée par la maladie.}
-{5052}{Quoi encore, misérable ? Je n'ai pas de temps à consacrer aux humains.}
-{5053}{Pourquoi revenez-vous m'importuner, espèce de poule mouillée ?}
-{5054}{<grommellement> Qu'est-ce qui amène un déchet comme vous par ici ?}
-{5055}{Quelle folle et vile insanité êtes-vous en train de préparer aujourd'hui ?}
+{5050}{DÃ©gagez ! Stupide humaine. Allez-vous-en.}
+{5051}{Je ne me souviens pas vous avoir demandÃ© de revenir ici, espÃ¨ce d'humaine rongÃ©e par la maladie.}
+{5052}{Quoi encore, misÃ©rable ? Je n'ai pas de temps Ã  consacrer aux humains.}
+{5053}{Pourquoi revenez-vous m'importuner, espÃ¨ce de poule mouillÃ©e ?}
+{5054}{<grommellement> Qu'est-ce qui amÃ¨ne un dÃ©chet comme vous par ici ?}
+{5055}{Quelle folle et vile insanitÃ© Ãªtes-vous en train de prÃ©parer aujourd'hui ?}
 {5056}{Ne serait-ce donc pas la demi-portion humaine sans une once de courage ?}
-{5057}{Pourquoi êtes-vous toujours en train de m'importuner, espèce de sangsue humaine ?}
+{5057}{Pourquoi Ãªtes-vous toujours en train de m'importuner, espÃ¨ce de sangsue humaine ?}
 {5058}{Restez loin de moi, maudite humaine. Je n'ai que faire de vos soucis.}
 {5059}{Impertinente ! Allez-vous-en, humaine.}
-{5060}{Laissez-moi tranquille, déchet humain !}
-{5061}{Pourquoi revenir m'importuner, espèce de rustre ?}
-{5062}{N'ai-je pas suffisamment démontré mon dégoût pour les humains, être primitif ?}
+{5060}{Laissez-moi tranquille, dÃ©chet humain !}
+{5061}{Pourquoi revenir m'importuner, espÃ¨ce de rustre ?}
+{5062}{N'ai-je pas suffisamment dÃ©montrÃ© mon dÃ©goÃ»t pour les humains, Ãªtre primitif ?}
 {5063}{Ecoutez, je n'aime pas les humains, est-ce que c'est bien compris ?}
-{5064}{Allez-vous-en, face de babouin à la mâchoire pendante !}
+{5064}{Allez-vous-en, face de babouin Ã  la mÃ¢choire pendante !}
 {5065}{Ai-je besoin de vous rappeler que les humains ne sont pas les bienvenus par ici ?}
-{5066}{Pouah ! Encore cette humaine dégonflée ? Laissez-moi tranquille, espèce de babouin à la mâchoire pendante !}
-{5067}{Vous me débectez, humaine, comme tous ceux de votre race insipide.}
+{5066}{Pouah ! Encore cette humaine dÃ©gonflÃ©e ? Laissez-moi tranquille, espÃ¨ce de babouin Ã  la mÃ¢choire pendante !}
+{5067}{Vous me dÃ©bectez, humaine, comme tous ceux de votre race insipide.}
 
 
-{5100}{Dégagez ! Stupide naine. Allez-vous-en.}
-{5101}{Je ne me souviens pas vous avoir demandé de revenir ici, espèce de naine rongée par la maladie.}
-{5102}{Quoi encore, misérable ? Je n'ai pas de temps à accorder aux nains.}
-{5103}{Pourquoi revenez-vous m'importuner, espèce de poule mouillée ?}
-{5104}{<grommellement> Qu'est-ce qui amène un déchet comme vous par ici ?}
-{5105}{Quelle folle et vile insanité êtes-vous en train de préparer aujourd'hui ?}
+{5100}{DÃ©gagez ! Stupide naine. Allez-vous-en.}
+{5101}{Je ne me souviens pas vous avoir demandÃ© de revenir ici, espÃ¨ce de naine rongÃ©e par la maladie.}
+{5102}{Quoi encore, misÃ©rable ? Je n'ai pas de temps Ã  accorder aux nains.}
+{5103}{Pourquoi revenez-vous m'importuner, espÃ¨ce de poule mouillÃ©e ?}
+{5104}{<grommellement> Qu'est-ce qui amÃ¨ne un dÃ©chet comme vous par ici ?}
+{5105}{Quelle folle et vile insanitÃ© Ãªtes-vous en train de prÃ©parer aujourd'hui ?}
 {5106}{Ne serait-ce donc pas la demi-portion naine sans une once de courage ?}
-{5107}{Pourquoi êtes-vous toujours en train de m'importuner, espèce de sangsue naine ?}
+{5107}{Pourquoi Ãªtes-vous toujours en train de m'importuner, espÃ¨ce de sangsue naine ?}
 {5108}{Restez loin de moi, maudite naine. Je n'ai que faire de vos soucis.}
 {5109}{Impertinente ! Allez-vous-en, naine.}
-{5110}{Saleté de naine, laissez-moi tranquille !}
-{5111}{Pourquoi revenir m'importuner, espèce de rustre ?}
-{5112}{N'ai-je pas suffisamment démontré mon dégoût pour les nains, être primitif ?}
+{5110}{SaletÃ© de naine, laissez-moi tranquille !}
+{5111}{Pourquoi revenir m'importuner, espÃ¨ce de rustre ?}
+{5112}{N'ai-je pas suffisamment dÃ©montrÃ© mon dÃ©goÃ»t pour les nains, Ãªtre primitif ?}
 {5113}{Ecoutez, naine, je ne vous aime pas, est-ce que c'est bien compris ?}
-{5114}{Allez-vous-en, face de babouin à la mâchoire pendante !}
+{5114}{Allez-vous-en, face de babouin Ã  la mÃ¢choire pendante !}
 {5115}{Ai-je besoin de vous rappeler que les nains ne sont pas les bienvenus par ici ?}
-{5116}{Pouah ! Encore cette poule mouillée de naine ? Laissez-moi tranquille, espèce de babouin à la mâchoire pendante !}
-{5117}{Vous me débectez, naine, comme tous ceux de votre race insipide.}
+{5116}{Pouah ! Encore cette poule mouillÃ©e de naine ? Laissez-moi tranquille, espÃ¨ce de babouin Ã  la mÃ¢choire pendante !}
+{5117}{Vous me dÃ©bectez, naine, comme tous ceux de votre race insipide.}
 
 
-{5150}{Dégagez ! Stupide elfe. Allez-vous-en.}
-{5151}{Je ne me souviens pas vous avoir demandé de revenir ici, espèce d'elfe rongée par la maladie.}
-{5152}{Quoi encore, misérable ? Je n'ai pas de temps à consacrer aux elfes.}
-{5153}{Pourquoi revenez-vous m'importuner, espèce de poule mouillée ?}
-{5154}{<grommellement> Qu'est-ce qui amène un déchet comme vous par ici ?}
-{5155}{Quelle folle et vile insanité êtes-vous en train de préparer aujourd'hui ?}
+{5150}{DÃ©gagez ! Stupide elfe. Allez-vous-en.}
+{5151}{Je ne me souviens pas vous avoir demandÃ© de revenir ici, espÃ¨ce d'elfe rongÃ©e par la maladie.}
+{5152}{Quoi encore, misÃ©rable ? Je n'ai pas de temps Ã  consacrer aux elfes.}
+{5153}{Pourquoi revenez-vous m'importuner, espÃ¨ce de poule mouillÃ©e ?}
+{5154}{<grommellement> Qu'est-ce qui amÃ¨ne un dÃ©chet comme vous par ici ?}
+{5155}{Quelle folle et vile insanitÃ© Ãªtes-vous en train de prÃ©parer aujourd'hui ?}
 {5156}{Ne serait-ce donc pas la demi-portion elfe sans une once de courage ?}
-{5157}{Pourquoi êtes-vous toujours en train de m'importuner, espèce de sangsue elfe ?}
+{5157}{Pourquoi Ãªtes-vous toujours en train de m'importuner, espÃ¨ce de sangsue elfe ?}
 {5158}{Restez loin de moi, maudite elfe. Je n'ai que faire de vos soucis.}
 {5159}{Impertinente ! Allez-vous-en, elfe.}
-{5160}{Saleté d'elfe, laissez-moi tranquille !}
-{5161}{Pourquoi revenir m'importuner, espèce de rustre ?}
-{5162}{N'ai-je pas suffisamment démontré mon dégoût pour les elfes, être primitif ?}
+{5160}{SaletÃ© d'elfe, laissez-moi tranquille !}
+{5161}{Pourquoi revenir m'importuner, espÃ¨ce de rustre ?}
+{5162}{N'ai-je pas suffisamment dÃ©montrÃ© mon dÃ©goÃ»t pour les elfes, Ãªtre primitif ?}
 {5163}{Ecoutez, elfe, je ne vous aime pas, est-ce que c'est bien compris ?}
-{5164}{Allez-vous-en, face de babouin à la mâchoire pendante !}
+{5164}{Allez-vous-en, face de babouin Ã  la mÃ¢choire pendante !}
 {5165}{Ai-je besoin de vous rappeler que les elfes ne sont pas les bienvenus par ici ?}
-{5166}{Pouah ! Encore cette poule mouillée d'elfe ? Laissez-moi tranquille, espèce de babouin à la mâchoire pendante !}
-{5167}{Vous me débectez, elfe, comme tous ceux de votre race insipide.}
-{5168}{Allez-vous-en, babouin à la mâchoire pendante !}
-{5169}{Vous me débectez, elfe snobinarde, comme tous ceux de votre race présomptueuse.}
+{5166}{Pouah ! Encore cette poule mouillÃ©e d'elfe ? Laissez-moi tranquille, espÃ¨ce de babouin Ã  la mÃ¢choire pendante !}
+{5167}{Vous me dÃ©bectez, elfe, comme tous ceux de votre race insipide.}
+{5168}{Allez-vous-en, babouin Ã  la mÃ¢choire pendante !}
+{5169}{Vous me dÃ©bectez, elfe snobinarde, comme tous ceux de votre race prÃ©somptueuse.}
 
 
 
-{5200}{Dégagez ! Stupide demi-elfe. Allez-vous-en.}
-{5201}{Je ne me souviens pas vous avoir demandé de revenir ici, espèce de demi-elfe rongée par la maladie.}
-{5202}{Quoi encore, misérable ? Je n'ai pas de temps à accorder aux hybrides.}
-{5203}{Pourquoi revenez-vous m'importuner, espèce de poule mouillée ?}
-{5204}{<grommellement> Qu'est-ce qui amène un déchet comme vous par ici ?}
-{5205}{Quelle folle et vile insanité êtes-vous en train de préparer aujourd'hui ?}
+{5200}{DÃ©gagez ! Stupide demi-elfe. Allez-vous-en.}
+{5201}{Je ne me souviens pas vous avoir demandÃ© de revenir ici, espÃ¨ce de demi-elfe rongÃ©e par la maladie.}
+{5202}{Quoi encore, misÃ©rable ? Je n'ai pas de temps Ã  accorder aux hybrides.}
+{5203}{Pourquoi revenez-vous m'importuner, espÃ¨ce de poule mouillÃ©e ?}
+{5204}{<grommellement> Qu'est-ce qui amÃ¨ne un dÃ©chet comme vous par ici ?}
+{5205}{Quelle folle et vile insanitÃ© Ãªtes-vous en train de prÃ©parer aujourd'hui ?}
 {5206}{Ne serait-ce donc pas la demi-portion hybride sans une once de courage ?}
-{5207}{Pourquoi êtes-vous toujours en train de m'importuner, espèce de sangsue hybride ?}
+{5207}{Pourquoi Ãªtes-vous toujours en train de m'importuner, espÃ¨ce de sangsue hybride ?}
 {5208}{Restez loin de moi, maudite hybride. Je n'ai que faire de vos soucis.}
 {5209}{Impertinente ! Allez-vous-en, demi-elfe.}
-{5210}{Saleté d'hybride, laissez-moi tranquille !}
-{5211}{Pourquoi revenir m'importuner, espèce de rustre ?}
-{5212}{N'ai-je pas suffisamment démontré mon dégoût pour les hybrides, être primitif ?}
+{5210}{SaletÃ© d'hybride, laissez-moi tranquille !}
+{5211}{Pourquoi revenir m'importuner, espÃ¨ce de rustre ?}
+{5212}{N'ai-je pas suffisamment dÃ©montrÃ© mon dÃ©goÃ»t pour les hybrides, Ãªtre primitif ?}
 {5213}{Ecoutez, demi-elfe, je ne vous aime pas, est-ce que c'est bien compris ?}
-{5214}{Allez-vous-en, espèce de babouin à la mâchoire pendante !}
+{5214}{Allez-vous-en, espÃ¨ce de babouin Ã  la mÃ¢choire pendante !}
 {5215}{Ai-je besoin de vous rappeler que les hybrides ne sont pas les bienvenus par ici ?}
-{5216}{Pouah ! A nouveau cette poule mouillée de demi-elfe ? Laissez-moi tranquille, espèce de babouin à la mâchoire pendante !}
-{5217}{Vous me débectez, hybride, comme tous ceux de votre race insipide.}
-{5218}{Allez-vous-en, face de babouin à la mâchoire pendante !}
-{5219}{Vous me débectez, demi-elfe snobinarde, comme tous ceux de votre race présomptueuse. }
+{5216}{Pouah ! A nouveau cette poule mouillÃ©e de demi-elfe ? Laissez-moi tranquille, espÃ¨ce de babouin Ã  la mÃ¢choire pendante !}
+{5217}{Vous me dÃ©bectez, hybride, comme tous ceux de votre race insipide.}
+{5218}{Allez-vous-en, face de babouin Ã  la mÃ¢choire pendante !}
+{5219}{Vous me dÃ©bectez, demi-elfe snobinarde, comme tous ceux de votre race prÃ©somptueuse. }
 
 
-{5250}{Dégagez ! Stupide gnome. Allez-vous-en.}
-{5251}{Je ne me souviens pas vous avoir demandé de revenir ici, espèce de gnome rongée par la maladie.}
-{5252}{Quoi encore, misérable ? Je n'ai pas de temps à consacrer aux gnomes.}
-{5253}{Pourquoi revenez-vous m'importuner, espèce de poule mouillée ?}
-{5254}{<grommellement> Qu'est-ce qui amène un déchet comme vous par ici ?}
-{5255}{Quelle folle et vile insanité êtes-vous en train de préparer aujourd'hui ?}
+{5250}{DÃ©gagez ! Stupide gnome. Allez-vous-en.}
+{5251}{Je ne me souviens pas vous avoir demandÃ© de revenir ici, espÃ¨ce de gnome rongÃ©e par la maladie.}
+{5252}{Quoi encore, misÃ©rable ? Je n'ai pas de temps Ã  consacrer aux gnomes.}
+{5253}{Pourquoi revenez-vous m'importuner, espÃ¨ce de poule mouillÃ©e ?}
+{5254}{<grommellement> Qu'est-ce qui amÃ¨ne un dÃ©chet comme vous par ici ?}
+{5255}{Quelle folle et vile insanitÃ© Ãªtes-vous en train de prÃ©parer aujourd'hui ?}
 {5256}{Ne serait-ce donc pas la demi-portion gnome sans une once de courage ?}
-{5257}{Pourquoi êtes-vous toujours en train de m'importuner, espèce de sangsue gnome ?}
+{5257}{Pourquoi Ãªtes-vous toujours en train de m'importuner, espÃ¨ce de sangsue gnome ?}
 {5258}{Restez loin de moi, maudite gnome. Je n'ai que faire de vos soucis.}
 {5259}{Impertinente ! Allez-vous-en, gnome.}
-{5260}{Saleté de gnome, laissez-moi tranquille !}
-{5261}{Pourquoi revenir m'importuner, espèce de rustre ?}
-{5262}{N'ai-je pas suffisamment démontré mon dégoût pour les gnomes, être primitif ?}
+{5260}{SaletÃ© de gnome, laissez-moi tranquille !}
+{5261}{Pourquoi revenir m'importuner, espÃ¨ce de rustre ?}
+{5262}{N'ai-je pas suffisamment dÃ©montrÃ© mon dÃ©goÃ»t pour les gnomes, Ãªtre primitif ?}
 {5263}{Ecoutez, gnome, je ne vous aime pas, est-ce que c'est bien compris ?}
-{5264}{Allez-vous-en, espèce de pachyderme au museau poilu !}
+{5264}{Allez-vous-en, espÃ¨ce de pachyderme au museau poilu !}
 {5265}{Ai-je besoin de vous rappeler que les gnomes ne sont pas les bienvenus par ici ?}
-{5266}{Pouah ! A nouveau cette poule mouillée de gnome ? Laissez-moi tranquille, espèce de babouin à la mâchoire pendante !}
-{5267}{Vous me débectez, ignoble gnome capitaliste, comme tous ceux de votre race.}
-{5268}{Allez-vous-en, face de babouin à la mâchoire pendante !}
-{5269}{Vous me débectez, gnome parcimonieuse, comme tous ceux de votre race de bandits.}
+{5266}{Pouah ! A nouveau cette poule mouillÃ©e de gnome ? Laissez-moi tranquille, espÃ¨ce de babouin Ã  la mÃ¢choire pendante !}
+{5267}{Vous me dÃ©bectez, ignoble gnome capitaliste, comme tous ceux de votre race.}
+{5268}{Allez-vous-en, face de babouin Ã  la mÃ¢choire pendante !}
+{5269}{Vous me dÃ©bectez, gnome parcimonieuse, comme tous ceux de votre race de bandits.}
 
-{5300}{Dégagez ! Stupide halfeline. Allez-vous-en.}
-{5301}{Je ne me souviens pas vous avoir demandé de revenir ici, espèce d'halfeline rongée par la maladie.}
-{5302}{Quoi encore, misérable ? Je n'ai pas de temps à consacrer aux halfelins.}
-{5303}{Pourquoi revenez-vous m'importuner, espèce de poule mouillée ?}
-{5304}{<grommellement> Qu'est-ce qui amène un déchet comme vous par ici ?}
-{5305}{Quelle folle et vile insanité êtes-vous en train de préparer aujourd'hui ?}
+{5300}{DÃ©gagez ! Stupide halfeline. Allez-vous-en.}
+{5301}{Je ne me souviens pas vous avoir demandÃ© de revenir ici, espÃ¨ce d'halfeline rongÃ©e par la maladie.}
+{5302}{Quoi encore, misÃ©rable ? Je n'ai pas de temps Ã  consacrer aux halfelins.}
+{5303}{Pourquoi revenez-vous m'importuner, espÃ¨ce de poule mouillÃ©e ?}
+{5304}{<grommellement> Qu'est-ce qui amÃ¨ne un dÃ©chet comme vous par ici ?}
+{5305}{Quelle folle et vile insanitÃ© Ãªtes-vous en train de prÃ©parer aujourd'hui ?}
 {5306}{Ne serait-ce donc pas la demi-portion halfeline sans une once de courage ?}
-{5307}{Pourquoi êtes-vous toujours en train de m'importuner, espèce de sangsue halfeline ?}
+{5307}{Pourquoi Ãªtes-vous toujours en train de m'importuner, espÃ¨ce de sangsue halfeline ?}
 {5308}{Restez loin de moi, maudite halfeline. Je n'ai que faire de vos soucis.}
 {5309}{Impertinente ! Allez-vous-en, halfeline.}
-{5310}{Saleté d'halfeline, laissez-moi tranquille !}
-{5311}{Pourquoi revenez-vous m'importuner, espèce de rustre ?}
-{5312}{N'ai-je pas suffisamment démontré mon dégoût pour les halfelins, être primitif ?}
+{5310}{SaletÃ© d'halfeline, laissez-moi tranquille !}
+{5311}{Pourquoi revenez-vous m'importuner, espÃ¨ce de rustre ?}
+{5312}{N'ai-je pas suffisamment dÃ©montrÃ© mon dÃ©goÃ»t pour les halfelins, Ãªtre primitif ?}
 {5313}{Ecoutez, halfeline, je ne vous aime pas, est-ce que c'est bien compris ?}
-{5314}{Allez-vous-en, espèce de babouin négligé et graisseux !}
+{5314}{Allez-vous-en, espÃ¨ce de babouin nÃ©gligÃ© et graisseux !}
 {5315}{Ai-je besoin de vous rappeler que les halfelins ne sont pas les bienvenus par ici ?}
-{5316}{Pouah ! A nouveau cette poule mouillée d'halfeline ? Laissez-moi tranquille, espèce de babouin à la mâchoire pendante !}
-{5317}{Vous me débectez, halfeline difforme, comme tous ceux de votre race idiote.}
+{5316}{Pouah ! A nouveau cette poule mouillÃ©e d'halfeline ? Laissez-moi tranquille, espÃ¨ce de babouin Ã  la mÃ¢choire pendante !}
+{5317}{Vous me dÃ©bectez, halfeline difforme, comme tous ceux de votre race idiote.}
 {5318}{Ecoutez, halfeline, je ne vous aime pas, est-ce que c'est bien compris ?}
-{5319}{Allez-vous-en, espèce de vieille bique ennuyeuse !}
+{5319}{Allez-vous-en, espÃ¨ce de vieille bique ennuyeuse !}
 {5320}{Les gens de votre race ne sont pas les bienvenus par ici.}
-{5321}{Pouah ! A nouveau cette poule mouillée d'halfeline ? Laissez-moi tranquille, animal nuisible !}
+{5321}{Pouah ! A nouveau cette poule mouillÃ©e d'halfeline ? Laissez-moi tranquille, animal nuisible !}
 {5322}{Je ne supporte pas les halfelins, leur gros ventre et leurs pieds sales.}
-{5323}{Vous me débectez, gros tas hybride, comme tous ceux de votre race de truands.}
-{5324}{Restez loin de moi, espèce de montagne de couenne ambulante.} 
+{5323}{Vous me dÃ©bectez, gros tas hybride, comme tous ceux de votre race de truands.}
+{5324}{Restez loin de moi, espÃ¨ce de montagne de couenne ambulante.} 
 
-{5350}{Dégagez ! Stupide demi-orque. Allez-vous-en.}
-{5351}{Je ne me souviens pas vous avoir demandé de revenir ici, espèce de demi-orque rongée par la maladie.}
-{5352}{Quoi encore, misérable ? Je n'ai pas de temps à accorder aux demi-orques.}
-{5353}{Pourquoi revenez-vous m'importuner, espèce de poule mouillée ?}
-{5354}{<grommellement> Qu'est-ce qui amène un déchet comme vous par ici ?}
-{5355}{Quelle folle et vile insanité êtes-vous en train de préparer aujourd'hui ?}
+{5350}{DÃ©gagez ! Stupide demi-orque. Allez-vous-en.}
+{5351}{Je ne me souviens pas vous avoir demandÃ© de revenir ici, espÃ¨ce de demi-orque rongÃ©e par la maladie.}
+{5352}{Quoi encore, misÃ©rable ? Je n'ai pas de temps Ã  accorder aux demi-orques.}
+{5353}{Pourquoi revenez-vous m'importuner, espÃ¨ce de poule mouillÃ©e ?}
+{5354}{<grommellement> Qu'est-ce qui amÃ¨ne un dÃ©chet comme vous par ici ?}
+{5355}{Quelle folle et vile insanitÃ© Ãªtes-vous en train de prÃ©parer aujourd'hui ?}
 {5356}{Ne serait-ce donc pas la demi-portion hybride sans une once de courage ?}
-{5357}{Pourquoi êtes-vous toujours en train de m'importuner, espèce de sangsue hybride ?}
+{5357}{Pourquoi Ãªtes-vous toujours en train de m'importuner, espÃ¨ce de sangsue hybride ?}
 {5358}{Restez loin de moi, maudite demi-orque. Je n'ai que faire de vos soucis.}
 {5359}{Impertinente ! Allez-vous-en, demi-orque.}
-{5360}{Saleté de demi-orque, laissez-moi tranquille !}
-{5361}{Pourquoi revenir m'importuner, espèce de rustre ?}
-{5362}{N'ai-je pas suffisamment démontré mon dégoût pour les demi-orques, être primitif ?}
+{5360}{SaletÃ© de demi-orque, laissez-moi tranquille !}
+{5361}{Pourquoi revenir m'importuner, espÃ¨ce de rustre ?}
+{5362}{N'ai-je pas suffisamment dÃ©montrÃ© mon dÃ©goÃ»t pour les demi-orques, Ãªtre primitif ?}
 {5363}{Ecoutez, demi-orque, je ne vous aime pas, est-ce que c'est bien compris ?}
-{5364}{Allez-vous-en, face de babouin à la mâchoire pendante !}
+{5364}{Allez-vous-en, face de babouin Ã  la mÃ¢choire pendante !}
 {5365}{Ai-je besoin de vous rappeler que les demi-orques ne sont pas les bienvenus par ici ?}
-{5366}{Pouah ! A nouveau cette poule mouillée de demi-orque ? Laissez-moi tranquille, espèce de babouin à la mâchoire pendante !}
-{5367}{Vous me débectez, demi-orque barbare, comme tous ceux de votre race d'ignorants.}
+{5366}{Pouah ! A nouveau cette poule mouillÃ©e de demi-orque ? Laissez-moi tranquille, espÃ¨ce de babouin Ã  la mÃ¢choire pendante !}
+{5367}{Vous me dÃ©bectez, demi-orque barbare, comme tous ceux de votre race d'ignorants.}
 
-{5400}{Dégagez ! Stupide demi-ogre. Allez-vous-en.}
-{5401}{Je ne me souviens pas vous avoir demandé de revenir ici, espèce de demi-ogre rongée par la maladie.}
-{5402}{Quoi encore, misérable ? Je n'ai pas de temps à consacrer aux demi-ogres.}
-{5403}{Pourquoi revenez-vous m'importuner, espèce de poule mouillée ?}
-{5404}{<grommellement> Qu'est-ce qui amène un déchet comme vous par ici ?}
-{5405}{Quelle folle et vile insanité êtes-vous en train de préparer aujourd'hui ?}
+{5400}{DÃ©gagez ! Stupide demi-ogre. Allez-vous-en.}
+{5401}{Je ne me souviens pas vous avoir demandÃ© de revenir ici, espÃ¨ce de demi-ogre rongÃ©e par la maladie.}
+{5402}{Quoi encore, misÃ©rable ? Je n'ai pas de temps Ã  consacrer aux demi-ogres.}
+{5403}{Pourquoi revenez-vous m'importuner, espÃ¨ce de poule mouillÃ©e ?}
+{5404}{<grommellement> Qu'est-ce qui amÃ¨ne un dÃ©chet comme vous par ici ?}
+{5405}{Quelle folle et vile insanitÃ© Ãªtes-vous en train de prÃ©parer aujourd'hui ?}
 {5406}{Ne serait-ce donc pas la demi-portion hybride sans une once de courage ?}
-{5407}{Pourquoi êtes-vous toujours en train de m'importuner, espèce de sangsue hybride ?}
+{5407}{Pourquoi Ãªtes-vous toujours en train de m'importuner, espÃ¨ce de sangsue hybride ?}
 {5408}{Restez loin de moi, maudite demi-ogre. Je n'ai que faire de vos soucis.}
 {5409}{Impertinente ! Allez-vous-en, demi-ogre.}
-{5410}{Saleté de demi-ogre, laissez-moi tranquille !}
-{5411}{Pourquoi revenir m'importuner, espèce de rustre ?}
-{5412}{N'ai-je pas suffisamment démontré mon dégoût pour les demi-ogres, être primitif ?}
+{5410}{SaletÃ© de demi-ogre, laissez-moi tranquille !}
+{5411}{Pourquoi revenir m'importuner, espÃ¨ce de rustre ?}
+{5412}{N'ai-je pas suffisamment dÃ©montrÃ© mon dÃ©goÃ»t pour les demi-ogres, Ãªtre primitif ?}
 {5413}{Ecoutez, demi-ogre, je ne vous aime pas, est-ce que c'est bien compris ?}
-{5414}{Allez-vous-en, espèce de babouin à la mâchoire pendante !}
+{5414}{Allez-vous-en, espÃ¨ce de babouin Ã  la mÃ¢choire pendante !}
 {5415}{Ai-je besoin de vous rappeler que les demi-ogres ne sont pas les bienvenus par ici ?}
-{5416}{Pouah ! A nouveau cette poule mouillée de demi-ogre ? Laissez-moi tranquille, espèce de babouin à la mâchoire pendante !}
-{5417}{Vous me débectez, demi-ogre barbare, comme tous ceux de votre race ignorante.}
+{5416}{Pouah ! A nouveau cette poule mouillÃ©e de demi-ogre ? Laissez-moi tranquille, espÃ¨ce de babouin Ã  la mÃ¢choire pendante !}
+{5417}{Vous me dÃ©bectez, demi-ogre barbare, comme tous ceux de votre race ignorante.}
 
 //Dark Elf
-{5450}{Dégagez ! Stupide elfe. Allez-vous-en.}
-{5451}{Je ne me souviens pas vous avoir demandé de revenir ici, espèce d'elfe rongée par la maladie.}
-{5452}{Quoi encore, misérable ? Je n'ai pas de temps à consacrer aux elfes.}
-{5453}{Pourquoi revenez-vous m'importuner, espèce de poule mouillée ?}
-{5454}{<grommellement> Qu'est-ce qui amène un déchet comme vous par ici ?}
-{5455}{Quelle folle et vile insanité êtes-vous en train de préparer aujourd'hui ?}
+{5450}{DÃ©gagez ! Stupide elfe. Allez-vous-en.}
+{5451}{Je ne me souviens pas vous avoir demandÃ© de revenir ici, espÃ¨ce d'elfe rongÃ©e par la maladie.}
+{5452}{Quoi encore, misÃ©rable ? Je n'ai pas de temps Ã  consacrer aux elfes.}
+{5453}{Pourquoi revenez-vous m'importuner, espÃ¨ce de poule mouillÃ©e ?}
+{5454}{<grommellement> Qu'est-ce qui amÃ¨ne un dÃ©chet comme vous par ici ?}
+{5455}{Quelle folle et vile insanitÃ© Ãªtes-vous en train de prÃ©parer aujourd'hui ?}
 {5456}{Ne serait-ce donc pas la demi-portion elfe sans une once de courage ?}
-{5457}{Pourquoi êtes-vous toujours en train de m'importuner, espèce de sangsue elfe ?}
+{5457}{Pourquoi Ãªtes-vous toujours en train de m'importuner, espÃ¨ce de sangsue elfe ?}
 {5458}{Restez loin de moi, maudite elfe. Je n'ai que faire de vos soucis.}
 {5459}{Impertinente ! Allez-vous-en, elfe.}
-{5460}{Saleté d'elfe, laissez-moi tranquille !}
-{5461}{Pourquoi revenir m'importuner, espèce de rustre ?}
-{5462}{N'ai-je pas suffisamment démontré mon dégoût pour les elfes, être primitif ?}
+{5460}{SaletÃ© d'elfe, laissez-moi tranquille !}
+{5461}{Pourquoi revenir m'importuner, espÃ¨ce de rustre ?}
+{5462}{N'ai-je pas suffisamment dÃ©montrÃ© mon dÃ©goÃ»t pour les elfes, Ãªtre primitif ?}
 {5463}{Ecoutez, elfe, je ne vous aime pas, est-ce que c'est bien compris ?}
-{5464}{Allez-vous-en, face de babouin à la mâchoire pendante !}
+{5464}{Allez-vous-en, face de babouin Ã  la mÃ¢choire pendante !}
 {5465}{Ai-je besoin de vous rappeler que les elfes ne sont pas les bienvenus par ici ?}
-{5466}{Pouah ! Encore cette poule mouillée d'elfe ? Laissez-moi tranquille, espèce de babouin à la mâchoire pendante !}
-{5467}{Vous me débectez, elfe, comme tous ceux de votre race insipide.}
-{5468}{Allez-vous-en, babouin à la mâchoire pendante !}
-{5469}{Vous me débectez, elfe snobinarde, comme tous ceux de votre race présomptueuse.}
+{5466}{Pouah ! Encore cette poule mouillÃ©e d'elfe ? Laissez-moi tranquille, espÃ¨ce de babouin Ã  la mÃ¢choire pendante !}
+{5467}{Vous me dÃ©bectez, elfe, comme tous ceux de votre race insipide.}
+{5468}{Allez-vous-en, babouin Ã  la mÃ¢choire pendante !}
+{5469}{Vous me dÃ©bectez, elfe snobinarde, comme tous ceux de votre race prÃ©somptueuse.}
 
 //Ogre
 {5500}{Bon sang ! Ogre ignorant, va-t'en !}
-{5501}{Je ne t'ai pas demandé de revenir, ogre rongé par la maladie.}
-{5502}{Qu'y a-t-il encore, misérable ? Je n'ai pas de temps pour les ogres.}
-{5503}{Pourquoi reviens-tu me déranger, ogre sans courage ?}
+{5501}{Je ne t'ai pas demandÃ© de revenir, ogre rongÃ© par la maladie.}
+{5502}{Qu'y a-t-il encore, misÃ©rable ? Je n'ai pas de temps pour les ogres.}
+{5503}{Pourquoi reviens-tu me dÃ©ranger, ogre sans courage ?}
 {5504}{[Marmonne.] Que vient faire ici une ordure comme toi, ogre ?}
 {5505}{Quelle nouvelle folie d'ogre minable nous apportes-tu aujourd'hui ?}
-{5506}{Tiens donc, voilà cet ogre sans tripes.}
+{5506}{Tiens donc, voilÃ  cet ogre sans tripes.}
 {5507}{Pourquoi viens-tu toujours m'importuner, pou d'ogre ?}
 {5508}{Reste loin de moi, maudit ogre. Je ne veux pas de tes ennuis.}
 {5509}{Ogre impertinent ! Va-t'en.}
 {5510}{Sale ogre, laisse-moi !}
-{5511}{Pourquoi reviens-tu me déranger, ogre grossier ?}
-{5512}{N'ai-je pas été assez clair sur mon dégoût des ogres, abruti ?}
-{5513}{Écoute, ogre : je ne t'aime pas. COMPRIS ?}
-{5514}{Dégage, espèce d'ogre simiesque à la bouche béante !}
+{5511}{Pourquoi reviens-tu me dÃ©ranger, ogre grossier ?}
+{5512}{N'ai-je pas Ã©tÃ© assez clair sur mon dÃ©goÃ»t des ogres, abruti ?}
+{5513}{Ã‰coute, ogre : je ne t'aime pas. COMPRIS ?}
+{5514}{DÃ©gage, espÃ¨ce d'ogre simiesque Ã  la bouche bÃ©ante !}
 {5515}{Faut-il te rappeler que les ogres ne sont pas les bienvenus ici ?}
-{5516}{Pff ! Encore cet ogre lâche ? Laisse-moi, espèce de singe !}
-{5517}{Je te méprise, toi et tes semblables ignorants, sale ogre.}
+{5516}{Pff ! Encore cet ogre lÃ¢che ? Laisse-moi, espÃ¨ce de singe !}
+{5517}{Je te mÃ©prise, toi et tes semblables ignorants, sale ogre.}
 
 //Orc
 {5550}{Bon sang ! Ogre ignorant, va-t'en !}
-{5551}{Je ne t'ai pas demandé de revenir, orque rongé par la maladie.}
-{5552}{Qu'y a-t-il encore, misérable ? Je n'ai pas de temps pour les orques.}
-{5553}{Pourquoi reviens-tu me déranger, orque sans courage ?}
+{5551}{Je ne t'ai pas demandÃ© de revenir, orque rongÃ© par la maladie.}
+{5552}{Qu'y a-t-il encore, misÃ©rable ? Je n'ai pas de temps pour les orques.}
+{5553}{Pourquoi reviens-tu me dÃ©ranger, orque sans courage ?}
 {5554}{[Marmonne.] Que vient faire ici une ordure comme toi, orque ?}
 {5555}{Quelle nouvelle folie d'orque minable nous apportes-tu aujourd'hui ?}
-{5556}{Tiens donc, voilà cet orque sans tripes.}
+{5556}{Tiens donc, voilÃ  cet orque sans tripes.}
 {5557}{Pourquoi viens-tu toujours m'importuner, pou d'orque ?}
 {5558}{Reste loin de moi, maudit orque. Je ne veux pas de tes ennuis.}
 {5559}{Ogre impertinent ! Va-t'en.}
 {5560}{Sale orque, laisse-moi !}
-{5561}{Pourquoi reviens-tu me déranger, orque grossier ?}
-{5562}{N'ai-je pas été assez clair sur mon dégoût des orques, abruti ?}
-{5563}{Écoute, orque : je ne t'aime pas. COMPRIS ?}
-{5564}{Dégage, espèce d'orque simiesque à la bouche béante !}
+{5561}{Pourquoi reviens-tu me dÃ©ranger, orque grossier ?}
+{5562}{N'ai-je pas Ã©tÃ© assez clair sur mon dÃ©goÃ»t des orques, abruti ?}
+{5563}{Ã‰coute, orque : je ne t'aime pas. COMPRIS ?}
+{5564}{DÃ©gage, espÃ¨ce d'orque simiesque Ã  la bouche bÃ©ante !}
 {5565}{Faut-il te rappeler que les orques ne sont pas les bienvenus ici ?}
-{5566}{Pff ! Encore cet orque lâche ? Laisse-moi, espèce de singe !}
-{5567}{Je te méprise, toi et tes semblables ignorants, sale orque.}
+{5566}{Pff ! Encore cet orque lÃ¢che ? Laisse-moi, espÃ¨ce de singe !}
+{5567}{Je te mÃ©prise, toi et tes semblables ignorants, sale orque.}
 
 // Shrink spell messages start at 6000. Each PC race gets 50
 // messages starting on multiples of 50 (and the first block is reserved
 // for when the NPC race is the same as the PC race)
 
 {6000}{Qu'est-il advenu de, euh, votre taille ?}
-{6001}{Pourquoi êtes-vous si minuscule ?}
+{6001}{Pourquoi Ãªtes-vous si minuscule ?}
 {6002}{Ma parole ! Il y a des lutins dans votre famille, non ?}
 {6003}{Dites ! Quel temps fait-il en bas ?}
 {6004}{Oh ! J'ai failli ne pas vous voir. On pourrait presque vous prendre pour un lutin, dites donc !}
-{6005}{Fichtre ! Faites attention à ce que l'on ne vous marche pas dessus.}
-{6006}{Mes aïeux ! Vous n'êtes pas plus haute que trois pommes, dites donc !}
+{6005}{Fichtre ! Faites attention Ã  ce que l'on ne vous marche pas dessus.}
+{6006}{Mes aÃ¯eux ! Vous n'Ãªtes pas plus haute que trois pommes, dites donc !}
 
 
-{6050}{Regardez ce petit être humain !}
+{6050}{Regardez ce petit Ãªtre humain !}
 {6051}{Grand Dieu ! Quel lutin horrible.}
 {6052}{Hmm. Terriblement mince pour une halfeline. Et vos pieds sont bougrement petits !}
 {6053}{Fichtre ! Quel petit nez pour une gnome !}
-{6054}{Fichtre ! Je n'avais jamais vu une naine à l'air aussi maladif auparavant !}
+{6054}{Fichtre ! Je n'avais jamais vu une naine Ã  l'air aussi maladif auparavant !}
 {6055}{De l'air, enfant. Vous m'importunez.}
-{6056}{Hmm. Qu'êtes-vous donc ? Une humaine miniature ?}
-{6057}{Je ne savais pas que vous, les humains, pouviez avoir autant de tailles différentes...   Surtout si petites !}
-{6058}{Ma parole ! Vous n'êtes qu'un échantillon d'être humain !}
+{6056}{Hmm. Qu'Ãªtes-vous donc ? Une humaine miniature ?}
+{6057}{Je ne savais pas que vous, les humains, pouviez avoir autant de tailles diffÃ©rentes...   Surtout si petites !}
+{6058}{Ma parole ! Vous n'Ãªtes qu'un Ã©chantillon d'Ãªtre humain !}
 
 {6100}{Regardez cette naine miniature !}
 {6101}{Grand Dieu ! Etes-vous un kobold ?}
-{6102}{Hmm. Je ne savais pas que les lutins pouvaient être aussi gros ! Et avoir des barbes aussi miteuses.}
+{6102}{Hmm. Je ne savais pas que les lutins pouvaient Ãªtre aussi gros ! Et avoir des barbes aussi miteuses.}
 {6103}{Fichtre ! Quelle grande barbe pour un lutin !}
-{6104}{Fichtre ! Je n'avais jamais vu un bébé nain auparavant ! Même les bébés nains ont des barbes !}
+{6104}{Fichtre ! Je n'avais jamais vu un bÃ©bÃ© nain auparavant ! MÃªme les bÃ©bÃ©s nains ont des barbes !}
 {6105}{De l'air, enfant. Vous m'importunez.}
-{6106}{Hmm. Il y a quelque chose de bizarre. Qu'êtes-vous donc ? Une naine miniature ?}
-{6107}{Je ne pensais pas que vous, les nains, aviez des tailles si différentes...   Surtout si petites !}
-{6108}{Vous êtes une naine, n'est-ce pas ? Comment se fait-il que vous soyez si petite ?}
-{6109}{Oh ! Etes-vous...   Non, ce n'est pas possible. Qu'êtes-vous donc ?}
-{6110}{Balivernes ! Vous êtes étonnamment petite pour une naine !}
-{6111}{Ma parole ! Vous êtes un petit bout de naine !}
+{6106}{Hmm. Il y a quelque chose de bizarre. Qu'Ãªtes-vous donc ? Une naine miniature ?}
+{6107}{Je ne pensais pas que vous, les nains, aviez des tailles si diffÃ©rentes...   Surtout si petites !}
+{6108}{Vous Ãªtes une naine, n'est-ce pas ? Comment se fait-il que vous soyez si petite ?}
+{6109}{Oh ! Etes-vous...   Non, ce n'est pas possible. Qu'Ãªtes-vous donc ?}
+{6110}{Balivernes ! Vous Ãªtes Ã©tonnamment petite pour une naine !}
+{6111}{Ma parole ! Vous Ãªtes un petit bout de naine !}
 
 {6150}{Regardez cette elfe minuscule !}
 {6151}{Grand Dieu ! Etes-vous un lutin ?}
-{6152}{Hmm. Vous avez des oreilles étonnamment pointues pour un lutin !}
-{6153}{Fichtre ! Un lutin ! Où sont vos ailes ?}
-{6154}{Fichtre ! Je n'avais jamais vu un bébé elfe de ma vie ! Vous avez des oreilles étonnamment pointues !}
+{6152}{Hmm. Vous avez des oreilles Ã©tonnamment pointues pour un lutin !}
+{6153}{Fichtre ! Un lutin ! OÃ¹ sont vos ailes ?}
+{6154}{Fichtre ! Je n'avais jamais vu un bÃ©bÃ© elfe de ma vie ! Vous avez des oreilles Ã©tonnamment pointues !}
 {6155}{De l'air, enfant elfe. Vous m'importunez.}
-{6156}{Hmm. Il y a quelque chose de bizarre. Qu'êtes-vous donc ? Une elfe miniature ?}
-{6157}{Je ne savais pas que vous, les elfes, aviez des tailles si différentes...   Surtout si petites !}
-{6158}{Vous êtes une elfe, n'est-ce pas ? Comment se fait-il que vous soyez si petite ?}
-{6159}{Oh ! Etes-vous...   Non, ce n'est pas possible. Qu'êtes-vous donc ?}
-{6160}{Balivernes ! Vous n'êtes qu'un échantillon d'elfe !}
-{6161}{Ma parole ! Vous êtes un petit bout d'elfe !}
+{6156}{Hmm. Il y a quelque chose de bizarre. Qu'Ãªtes-vous donc ? Une elfe miniature ?}
+{6157}{Je ne savais pas que vous, les elfes, aviez des tailles si diffÃ©rentes...   Surtout si petites !}
+{6158}{Vous Ãªtes une elfe, n'est-ce pas ? Comment se fait-il que vous soyez si petite ?}
+{6159}{Oh ! Etes-vous...   Non, ce n'est pas possible. Qu'Ãªtes-vous donc ?}
+{6160}{Balivernes ! Vous n'Ãªtes qu'un Ã©chantillon d'elfe !}
+{6161}{Ma parole ! Vous Ãªtes un petit bout d'elfe !}
 
 {6200}{Regardez cette demi-elfe miniature !}
 {6201}{Grand Dieu ! Etes-vous un demi-lutin ?}
-{6202}{Fichtre ! Un lutin ! Que faites-vous là ?}
+{6202}{Fichtre ! Un lutin ! Que faites-vous lÃ  ?}
 {6203}{De l'air, enfant elfe. Vous m'importunez.}
-{6204}{Hmm. Il y a quelque chose de bizarre. Qu'êtes-vous donc ? Une demi-elfe miniature ?}
-{6205}{Je ne savais pas que vous, les demi-elfes, aviez des tailles si différentes...   Surtout si petites !}
-{6206}{Vous êtes une demi-elfe, n'est-ce pas ? Comment se fait-il que vous soyez si petite ?}
-{6207}{Oh ! Etes-vous...   Non, ce n'est pas possible. Qu'êtes-vous donc ?}
-{6208}{Balivernes ! Vous êtes étonnamment petite pour une demi-elfe !}
-{6209}{Ma parole ! Vous êtes un petit bout de demi-elfe !}
-{6210}{On dirait que vous êtes un croisement entre une elfe et un halfelin !}
+{6204}{Hmm. Il y a quelque chose de bizarre. Qu'Ãªtes-vous donc ? Une demi-elfe miniature ?}
+{6205}{Je ne savais pas que vous, les demi-elfes, aviez des tailles si diffÃ©rentes...   Surtout si petites !}
+{6206}{Vous Ãªtes une demi-elfe, n'est-ce pas ? Comment se fait-il que vous soyez si petite ?}
+{6207}{Oh ! Etes-vous...   Non, ce n'est pas possible. Qu'Ãªtes-vous donc ?}
+{6208}{Balivernes ! Vous Ãªtes Ã©tonnamment petite pour une demi-elfe !}
+{6209}{Ma parole ! Vous Ãªtes un petit bout de demi-elfe !}
+{6210}{On dirait que vous Ãªtes un croisement entre une elfe et un halfelin !}
 
 {6250}{Regardez ce gnome miniature !}
-{6251}{Grand Dieu ! Etes-vous un bébé gnome ?}
-{6252}{Hmm. Vous avez un nez étonnamment gros pour une gnome !}
-{6253}{Fichtre ! Une gnome miniature ! Où sont vos ailes ?}
-{6254}{Fichtre ! Je n'avais jamais vu un bébé gnome auparavant ! Un si gros nez pour une si petite tête !}
+{6251}{Grand Dieu ! Etes-vous un bÃ©bÃ© gnome ?}
+{6252}{Hmm. Vous avez un nez Ã©tonnamment gros pour une gnome !}
+{6253}{Fichtre ! Une gnome miniature ! OÃ¹ sont vos ailes ?}
+{6254}{Fichtre ! Je n'avais jamais vu un bÃ©bÃ© gnome auparavant ! Un si gros nez pour une si petite tÃªte !}
 {6255}{De l'air, enfant gnome. Vous m'importunez.}
-{6256}{Hmm. Il y quelque chose de bizarre. Qu'êtes-vous donc ? Une gnome miniature ?}
-{6257}{Je ne savais pas que vous, les gnomes, aviez des tailles si différentes... Surtout si petites !}
-{6258}{Vous êtes une gnome, n'est-ce pas ? Comment se fait-il que vous soyez si petite ?}
-{6259}{Oh ! Etes-vous...   Non, ce n'est pas possible. Qu'êtes-vous donc ?}
-{6260}{Balivernes ! Vous n'êtes qu'un échantillon de gnome !}
-{6261}{Ma parole ! Vous êtes un petit bout de gnome !}
-{6262}{Vous êtes la gnome la plus petite que j'ai jamais vue !}
+{6256}{Hmm. Il y quelque chose de bizarre. Qu'Ãªtes-vous donc ? Une gnome miniature ?}
+{6257}{Je ne savais pas que vous, les gnomes, aviez des tailles si diffÃ©rentes... Surtout si petites !}
+{6258}{Vous Ãªtes une gnome, n'est-ce pas ? Comment se fait-il que vous soyez si petite ?}
+{6259}{Oh ! Etes-vous...   Non, ce n'est pas possible. Qu'Ãªtes-vous donc ?}
+{6260}{Balivernes ! Vous n'Ãªtes qu'un Ã©chantillon de gnome !}
+{6261}{Ma parole ! Vous Ãªtes un petit bout de gnome !}
+{6262}{Vous Ãªtes la gnome la plus petite que j'ai jamais vue !}
 
 {6300}{Regardez cette halfeline miniature !}
 {6301}{Grand Dieu ! Etes-vous un gros lutin ?}
-{6302}{Fichtre ! Un lutin aux grands pieds ! Que faites-vous là ?}
-{6303}{Fichtre ! Je n'avais jamais vu de lutin auparavant ! Où est votre marmite d'or ?}
+{6302}{Fichtre ! Un lutin aux grands pieds ! Que faites-vous lÃ  ?}
+{6303}{Fichtre ! Je n'avais jamais vu de lutin auparavant ! OÃ¹ est votre marmite d'or ?}
 {6304}{De l'air, enfant. Vous m'importunez.}
-{6305}{Hmm. Il y a quelque chose de bizarre. Qu'êtes-vous donc ? Une halfeline miniature ?}
-{6306}{Je ne savais pas que vous, les halfelins, aviez des tailles si différentes...   Surtout si petites !}
-{6307}{Balivernes ! Vous êtes minuscule, même pour une halfeline !}
-{6308}{Ma parole ! Vous êtes un petit bout d'halfeline !}
-{6309}{On dirait que vous êtes un croisement entre un lutin et une halfeline !}
-{6310}{Vous êtes si petite ! Etes vous un lutin ?}
+{6305}{Hmm. Il y a quelque chose de bizarre. Qu'Ãªtes-vous donc ? Une halfeline miniature ?}
+{6306}{Je ne savais pas que vous, les halfelins, aviez des tailles si diffÃ©rentes...   Surtout si petites !}
+{6307}{Balivernes ! Vous Ãªtes minuscule, mÃªme pour une halfeline !}
+{6308}{Ma parole ! Vous Ãªtes un petit bout d'halfeline !}
+{6309}{On dirait que vous Ãªtes un croisement entre un lutin et une halfeline !}
+{6310}{Vous Ãªtes si petite ! Etes vous un lutin ?}
 
 {6350}{Regardez cette demi-orque miniature !}
-{6351}{Grand Dieu ! Etes-vous un bébé demi-orque ?}
+{6351}{Grand Dieu ! Etes-vous un bÃ©bÃ© demi-orque ?}
 {6352}{Hmm. Quelle laideur pour un lutin !}
 {6353}{Fichtre ! Un lutin hideux ! Etes-vous un paria ?}
-{6354}{Fichtre ! Je n'avais jamais vu de bébé demi-orque auparavant ! C'est un visage que seule une mère pourrait aimer !}
+{6354}{Fichtre ! Je n'avais jamais vu de bÃ©bÃ© demi-orque auparavant ! C'est un visage que seule une mÃ¨re pourrait aimer !}
 {6355}{De l'air, enfant. Vous m'importunez.}
-{6356}{Hmm. Il y a quelque chose de bizarre. Qu'êtes-vous donc ? Une demi-orque miniature ?}
-{6357}{Je ne savais pas que vous, les demi-orques, aviez des tailles si différentes...   Surtout si petites !}
-{6358}{Vous êtes une demi-orque, n'est-ce pas ? Comment se fait-il que vous soyez si petite ?}
-{6359}{Oh ! Etes-vous...   Non, ce n'est pas possible. Qu'êtes-vous donc ?}
-{6360}{Balivernes ! Vous êtes étonnamment petite pour une demi-orque !}
-{6361}{Ma parole ! Vous êtes un petit bout de demi-orque !}
-{6362}{Vous êtes la plus petite demi-orque que j'aie jamais vue !}
-{6363}{On dirait que vous êtes un croisement entre une orque et un halfelin !}
+{6356}{Hmm. Il y a quelque chose de bizarre. Qu'Ãªtes-vous donc ? Une demi-orque miniature ?}
+{6357}{Je ne savais pas que vous, les demi-orques, aviez des tailles si diffÃ©rentes...   Surtout si petites !}
+{6358}{Vous Ãªtes une demi-orque, n'est-ce pas ? Comment se fait-il que vous soyez si petite ?}
+{6359}{Oh ! Etes-vous...   Non, ce n'est pas possible. Qu'Ãªtes-vous donc ?}
+{6360}{Balivernes ! Vous Ãªtes Ã©tonnamment petite pour une demi-orque !}
+{6361}{Ma parole ! Vous Ãªtes un petit bout de demi-orque !}
+{6362}{Vous Ãªtes la plus petite demi-orque que j'aie jamais vue !}
+{6363}{On dirait que vous Ãªtes un croisement entre une orque et un halfelin !}
 
 {6400}{Regardez ! Un troglodyte !}
-{6401}{Grand Dieu ! Vous êtes l'être humain le plus laid que j'aie jamais vu !}
-{6402}{Vous êtes la chose la plus étrange que j'aie jamais vue ! Vous êtes trop petite pour être une demi-ogre, bien que vous soyez assez laide pour cela.}
-{6403}{Fichtre ! Une demi-ogre miniature ! On dirait que vous avez besoin d'un grand frère pour vous protéger.}
-{6404}{Fichtre ! Je n'avais jamais vu une si petite demi-ogre ! Ou peut-être êtes-vous une demi-orque ?}
+{6401}{Grand Dieu ! Vous Ãªtes l'Ãªtre humain le plus laid que j'aie jamais vu !}
+{6402}{Vous Ãªtes la chose la plus Ã©trange que j'aie jamais vue ! Vous Ãªtes trop petite pour Ãªtre une demi-ogre, bien que vous soyez assez laide pour cela.}
+{6403}{Fichtre ! Une demi-ogre miniature ! On dirait que vous avez besoin d'un grand frÃ¨re pour vous protÃ©ger.}
+{6404}{Fichtre ! Je n'avais jamais vu une si petite demi-ogre ! Ou peut-Ãªtre Ãªtes-vous une demi-orque ?}
 {6405}{De l'air, enfant. Vous m'importunez.}
-{6406}{Hmm. Il y a quelque chose de bizarre. Qu'êtes-vous donc ? Une demi-ogre miniature ?}
-{6407}{Je ne savais pas que vous, les demi-ogres, aviez des tailles si différentes...   Surtout si petites !}
-{6408}{Vous êtes une demi-ogre, n'est-ce pas ? Comment se fait-il que vous soyez si petite ?}
-{6409}{Oh ! Etes-vous...   Non, ce n'est pas possible. Qu'êtes-vous donc ?}
-{6410}{Balivernes ! Vous êtes très petite, surtout pour une demi-ogre !}
-{6411}{Ma parole ! Vous êtes un petit bout de demi-ogre !}
-{6412}{On dirait que vous êtes un croisement entre une orque miniature et un ogre !}
+{6406}{Hmm. Il y a quelque chose de bizarre. Qu'Ãªtes-vous donc ? Une demi-ogre miniature ?}
+{6407}{Je ne savais pas que vous, les demi-ogres, aviez des tailles si diffÃ©rentes...   Surtout si petites !}
+{6408}{Vous Ãªtes une demi-ogre, n'est-ce pas ? Comment se fait-il que vous soyez si petite ?}
+{6409}{Oh ! Etes-vous...   Non, ce n'est pas possible. Qu'Ãªtes-vous donc ?}
+{6410}{Balivernes ! Vous Ãªtes trÃ¨s petite, surtout pour une demi-ogre !}
+{6411}{Ma parole ! Vous Ãªtes un petit bout de demi-ogre !}
+{6412}{On dirait que vous Ãªtes un croisement entre une orque miniature et un ogre !}
 {6413}{Etes-vous une demi-orque ou une demi-ogre ?}
 
 //Dark Elf
 {6450}{Regardez cette elfe minuscule !}
 {6451}{Grand Dieu ! Etes-vous un lutin ?}
-{6452}{Hmm. Vous avez des oreilles étonnamment pointues pour un lutin !}
-{6453}{Fichtre ! Un lutin ! Où sont vos ailes ?}
-{6454}{Fichtre ! Je n'avais jamais vu un bébé elfe de ma vie ! Vous avez des oreilles étonnamment pointues !}
+{6452}{Hmm. Vous avez des oreilles Ã©tonnamment pointues pour un lutin !}
+{6453}{Fichtre ! Un lutin ! OÃ¹ sont vos ailes ?}
+{6454}{Fichtre ! Je n'avais jamais vu un bÃ©bÃ© elfe de ma vie ! Vous avez des oreilles Ã©tonnamment pointues !}
 {6455}{De l'air, enfant elfe. Vous m'importunez.}
-{6456}{Hmm. Il y a quelque chose de bizarre. Qu'êtes-vous donc ? Une elfe miniature ?}
-{6457}{Je ne savais pas que vous, les elfes, aviez des tailles si différentes...   Surtout si petites !}
-{6458}{Vous êtes une elfe, n'est-ce pas ? Comment se fait-il que vous soyez si petite ?}
-{6459}{Oh ! Etes-vous...   Non, ce n'est pas possible. Qu'êtes-vous donc ?}
-{6460}{Balivernes ! Vous n'êtes qu'un échantillon d'elfe !}
-{6461}{Ma parole ! Vous êtes un petit bout d'elfe !}
+{6456}{Hmm. Il y a quelque chose de bizarre. Qu'Ãªtes-vous donc ? Une elfe miniature ?}
+{6457}{Je ne savais pas que vous, les elfes, aviez des tailles si diffÃ©rentes...   Surtout si petites !}
+{6458}{Vous Ãªtes une elfe, n'est-ce pas ? Comment se fait-il que vous soyez si petite ?}
+{6459}{Oh ! Etes-vous...   Non, ce n'est pas possible. Qu'Ãªtes-vous donc ?}
+{6460}{Balivernes ! Vous n'Ãªtes qu'un Ã©chantillon d'elfe !}
+{6461}{Ma parole ! Vous Ãªtes un petit bout d'elfe !}
 
 //Ogre
 {6500}{Regardez ! Un troglodyte !}
-{6501}{Grand Dieu ! Vous êtes l'être humain le plus laid que j'aie jamais vu !}
-{6502}{Vous êtes la chose la plus étrange que j'aie vue ! Trop petit pour un ogre, mais tout aussi laid.}
-{6503}{Tiens ! Un ogre miniature ! Il vous faudrait un grand frère pour vous protéger.}
-{6504}{Oh ! Je n'ai jamais vu d'ogre aussi petit ! Ou êtes-vous un demi-orque ?}
-{6505}{Va-t'en, petit ogre. Tu me déranges.}
-{6506}{Hmm. Quelque chose cloche. Qu'êtes-vous ? Un ogre miniature ?}
-{6507}{Je ne savais pas qu'il existait des ogres de tailles aussi variées... surtout aussi petits !}
-{6508}{Vous êtes bien un ogre ? Comment pouvez-vous être si petit ?}
-{6509}{Oh ! Etes-vous...   Non, ce n'est pas possible. Qu'êtes-vous donc ?}
-{6510}{Allons ! Vous êtes un peu court sur pattes, surtout pour un ogre !}
+{6501}{Grand Dieu ! Vous Ãªtes l'Ãªtre humain le plus laid que j'aie jamais vu !}
+{6502}{Vous Ãªtes la chose la plus Ã©trange que j'aie vue ! Trop petit pour un ogre, mais tout aussi laid.}
+{6503}{Tiens ! Un ogre miniature ! Il vous faudrait un grand frÃ¨re pour vous protÃ©ger.}
+{6504}{Oh ! Je n'ai jamais vu d'ogre aussi petit ! Ou Ãªtes-vous un demi-orque ?}
+{6505}{Va-t'en, petit ogre. Tu me dÃ©ranges.}
+{6506}{Hmm. Quelque chose cloche. Qu'Ãªtes-vous ? Un ogre miniature ?}
+{6507}{Je ne savais pas qu'il existait des ogres de tailles aussi variÃ©es... surtout aussi petits !}
+{6508}{Vous Ãªtes bien un ogre ? Comment pouvez-vous Ãªtre si petit ?}
+{6509}{Oh ! Etes-vous...   Non, ce n'est pas possible. Qu'Ãªtes-vous donc ?}
+{6510}{Allons ! Vous Ãªtes un peu court sur pattes, surtout pour un ogre !}
 {6511}{Ma parole ! Quel minuscule petit ogre !}
-{6512}{On dirait que vous êtes un croisement entre une orque miniature et un ogre !}
+{6512}{On dirait que vous Ãªtes un croisement entre une orque miniature et un ogre !}
 {6513}{Etes-vous une demi-orque ou une demi-ogre ?}
 
 //Orc
 {6550}{Regardez ce minuscule orque !}
-{6551}{Par tous les dieux ! Êtes-vous un bébé orque ?}
+{6551}{Par tous les dieux ! ÃŠtes-vous un bÃ©bÃ© orque ?}
 {6552}{Hmm. Quelle laideur pour un lutin !}
 {6553}{Fichtre ! Un lutin hideux ! Etes-vous un paria ?}
-{6554}{Oh ! Je n'avais jamais vu de bébé orque ! Seule une mère pourrait aimer ce visage !}
+{6554}{Oh ! Je n'avais jamais vu de bÃ©bÃ© orque ! Seule une mÃ¨re pourrait aimer ce visage !}
 {6555}{De l'air, enfant. Vous m'importunez.}
-{6556}{Hmm. Quelque chose cloche. Qu'êtes-vous ? Un orque miniature ?}
-{6557}{Je ne savais pas qu'il existait des orques de tailles aussi variées... surtout aussi petits !}
-{6558}{Vous êtes bien un orque ? Comment pouvez-vous être si petit ?}
-{6559}{Oh ! Etes-vous...   Non, ce n'est pas possible. Qu'êtes-vous donc ?}
-{6560}{Allons ! Vous êtes un peu court sur pattes pour un orque !}
+{6556}{Hmm. Quelque chose cloche. Qu'Ãªtes-vous ? Un orque miniature ?}
+{6557}{Je ne savais pas qu'il existait des orques de tailles aussi variÃ©es... surtout aussi petits !}
+{6558}{Vous Ãªtes bien un orque ? Comment pouvez-vous Ãªtre si petit ?}
+{6559}{Oh ! Etes-vous...   Non, ce n'est pas possible. Qu'Ãªtes-vous donc ?}
+{6560}{Allons ! Vous Ãªtes un peu court sur pattes pour un orque !}
 {6561}{Ma parole ! Quel minuscule petit orque !}
-{6562}{Vous êtes le plus petit orque que j'aie jamais vu !}
-{6563}{On dirait que vous êtes un croisement entre une orque et un halfelin !}
+{6562}{Vous Ãªtes le plus petit orque que j'aie jamais vu !}
+{6563}{On dirait que vous Ãªtes un croisement entre une orque et un halfelin !}

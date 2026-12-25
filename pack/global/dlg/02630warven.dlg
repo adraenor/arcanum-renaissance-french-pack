@@ -1,23 +1,23 @@
-{1}{Moui, maÓtre ?}{Moui, maÓtre ?}{}{}{}{}
-{2}{Pourquoi pensez-vous que je suis votre maÓtre ?}{}{5}{}{10}{}
-{3}{Pourquoi m'appeler comme Áa ?}{}{-4}{}{10}{}
+{1}{Moui, ma√Ætre ?}{Moui, ma√Ætre ?}{}{}{}{}
+{2}{Pourquoi pensez-vous que je suis votre ma√Ætre ?}{}{5}{}{10}{}
+{3}{Pourquoi m'appeler comme √ßa ?}{}{-4}{}{10}{}
 {9}{E:}{}{1}{}{0}{}
-{10}{Vous possÈdez l'amulette de puissance... Je suis ‡ vos ordres.}{Vous possÈdez l'amulette de puissance... Je suis ‡ vos ordres.}{}{}{}{}
-{11}{Que savez-vous sur la bulle dans laquelle ils ont enfermÈ Arronax ?}{}{5}{}{20}{}
-{12}{Vous connaÓtre Arodax, type dans bulle ? Moi devoir le sortir de l‡.}{}{-4}{}{20}{}
-{20}{La bulle est ‡ moi. Ccccccc'est interdit d'y toucher. Ccccce sont eux qui m'ont demandÈ de la crÈer.}{La bulle est ‡ moi. Ccccccc'est interdit d'y toucher. Ccccce sont eux qui m'ont demandÈ de la crÈer.}{}{}{}{}
-{21}{Eh bien, libÈrez-le, alors.}{}{5}{}{30}{}
-{22}{Vous libÈrer Arodynamique !}{}{-4}{}{30}{}
-{30}{Je ne sssssuis pas de cccce royaume... La rÈalitÈ de ccccet endroit me trouble... Je sssssuis incapable de contrÙler mon bouclier. Il faut que quelqu'un me libËre...}{Je ne sssssuis pas de cccce royaume... La rÈalitÈ de ccccet endroit me trouble... Je sssssuis incapable de contrÙler mon bouclier. Il faut que quelqu'un me libËre...}{}{}{}{}
-{31}{Vous libËre ? D'ici ?}{}{5}{}{40}{}
+{10}{Vous poss√©dez l'amulette de puissance... Je suis √† vos ordres.}{Vous poss√©dez l'amulette de puissance... Je suis √† vos ordres.}{}{}{}{}
+{11}{Que savez-vous sur la bulle dans laquelle ils ont enferm√© Arronax ?}{}{5}{}{20}{}
+{12}{Vous conna√Ætre Arodax, type dans bulle ? Moi devoir le sortir de l√†.}{}{-4}{}{20}{}
+{20}{La bulle est √† moi. Ccccccc'est interdit d'y toucher. Ccccce sont eux qui m'ont demand√© de la cr√©er.}{La bulle est √† moi. Ccccccc'est interdit d'y toucher. Ccccce sont eux qui m'ont demand√© de la cr√©er.}{}{}{}{}
+{21}{Eh bien, lib√©rez-le, alors.}{}{5}{}{30}{}
+{22}{Vous lib√©rer Arodynamique !}{}{-4}{}{30}{}
+{30}{Je ne sssssuis pas de cccce royaume... La r√©alit√© de ccccet endroit me trouble... Je sssssuis incapable de contr√¥ler mon bouclier. Il faut que quelqu'un me lib√®re...}{Je ne sssssuis pas de cccce royaume... La r√©alit√© de ccccet endroit me trouble... Je sssssuis incapable de contr√¥ler mon bouclier. Il faut que quelqu'un me lib√®re...}{}{}{}{}
+{31}{Vous lib√®re ? D'ici ?}{}{5}{}{40}{}
 {32}{Vous avoir besoin de partir ?}{}{-4}{}{40}{}
-{40}{Moui... Dans ccccet endroit, la douleur est inssssoutenable... LibÈrez-moi...}{Moui... Dans ccccet endroit, la douleur est inssssoutenable... LibÈrez-moi...}{}{}{}{}
+{40}{Moui... Dans ccccet endroit, la douleur est inssssoutenable... Lib√©rez-moi...}{Moui... Dans ccccet endroit, la douleur est inssssoutenable... Lib√©rez-moi...}{}{}{}{}
 {41}{Non. Je pense que je vais vous garder sous la main quelque temps encore.}{}{5}{}{0}{lf1 1}
 {42}{Non. Moi bien vous aimer. Moi vouloir vous garder.}{}{-4}{}{0}{lf1 1}
-{43}{D'accord. Je vous rends la libertÈ...}{}{5}{}{-7}{}
+{43}{D'accord. Je vous rends la libert√©...}{}{5}{}{-7}{}
 {44}{Accord. Vous partir.}{}{-4}{}{-7}{}
-{50}{Moui, maÓtre ?}{Moui, maÓtre ?}{}{}{}{}
-{51}{Je vous rends la libertÈ.}{}{5}{}{-7}{}
+{50}{Moui, ma√Ætre ?}{Moui, ma√Ætre ?}{}{}{}{}
+{51}{Je vous rends la libert√©.}{}{5}{}{-7}{}
 {52}{Vous partir maintenant.}{}{-4}{}{-7}{}
 {59}{E:}{}{1}{}{0}{}
 

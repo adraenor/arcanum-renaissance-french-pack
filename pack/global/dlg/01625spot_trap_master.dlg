@@ -1,172 +1,172 @@
 {1}{G:}{}{}{}{}{}
-{2}{Puis-je savoir à qui j'ai affaire, mon bon monsieur ?}{}{5}{lf1 0, re 41}{43}{}
+{2}{Puis-je savoir Ã  qui j'ai affaire, mon bon monsieur ?}{}{5}{lf1 0, re 41}{43}{}
 {3}{Bonjour, Monsieur Fitzgerald. Puis-je vous demander de m'accorder quelques instants ?}{}{5}{lf1 1, re 41}{85}{}
-{4}{Monsieur ! Une telle remarque n'est en rien justifiée !}{}{5}{lf1 0, re -40}{17}{}
-{5}{Je m'excuse si je vous ai offensé, Monsieur Fitzgerald.}{}{5}{lf1 1, re -40}{39}{}
-{6}{Je vais essayer de récupérer le bâton de K'an T'au.}{}{5}{qu1101 1, ni 2020}{115}{qu1101 2}
-{7}{Je n'ai pas encore réussi à percer les défenses de S'nel N'fa.}{}{5}{qu1101 2, ni 2020}{90}{re +5}
-{8}{Je suis en possession du puissant bâton de K'an T'au.}{}{5}{qa1101 1, qb1101 3,  in 2020}{120}{}
-{9}{Vous être qui ?}{}{-4}{lf1 0, re 41}{43}{}
+{4}{Monsieur ! Une telle remarque n'est en rien justifiÃ©e !}{}{5}{lf1 0, re -40}{17}{}
+{5}{Je m'excuse si je vous ai offensÃ©, Monsieur Fitzgerald.}{}{5}{lf1 1, re -40}{39}{}
+{6}{Je vais essayer de rÃ©cupÃ©rer le bÃ¢ton de K'an T'au.}{}{5}{qu1101 1, ni 2020}{115}{qu1101 2}
+{7}{Je n'ai pas encore rÃ©ussi Ã  percer les dÃ©fenses de S'nel N'fa.}{}{5}{qu1101 2, ni 2020}{90}{re +5}
+{8}{Je suis en possession du puissant bÃ¢ton de K'an T'au.}{}{5}{qa1101 1, qb1101 3,  in 2020}{120}{}
+{9}{Vous Ãªtre qui ?}{}{-4}{lf1 0, re 41}{43}{}
 {10}{Quoua ? Ca pas gentil !}{}{-4}{lf1 0, re -40}{17}{}
 {11}{Euh... 'jour, M'sieur Fils de Rat. Moi pouvoir poser question ?}{}{-4}{lf1 1, re 41}{85}{}
 {12}{Moi demander pardon si moi faire kek'chose mal, M'sieur Fils de Rat.}{}{-4}{lf1 1, re -40}{39}{}
-{13}{Moi essayer de trouver bâton.}{}{-4}{qu1101 1, ni 2020}{115}{qu1101 2}
-{14}{Moi pas encore avoir trouvé bâton...}{}{-4}{qu1101 2, ni 2020}{90}{re +5}
-{15}{Moi avoir bâton !}{}{-4}{qa1101 1, qb1101 3,  in 2020}{120}{}
+{13}{Moi essayer de trouver bÃ¢ton.}{}{-4}{qu1101 1, ni 2020}{115}{qu1101 2}
+{14}{Moi pas encore avoir trouvÃ© bÃ¢ton...}{}{-4}{qu1101 2, ni 2020}{90}{re +5}
+{15}{Moi avoir bÃ¢ton !}{}{-4}{qa1101 1, qb1101 3,  in 2020}{120}{}
 {16}{E:}{}{1}{}{0}{}
-{17}{Seul le plus stupide des lièvres est assez sot pour attirer l'attention du faucon.}{Seul le plus stupide des lièvres est assez sot pour attirer l'attention du faucon.}{}{}{}{}
-{18}{S'il vous plaît, monsieur. J'aurais juste quelques questions à vous poser.}{}{5}{lf1 0}{39}{re +5}
-{19}{Quelle métaphore fascinante ! Je vois que j'ai affaire à un intellectuel.}{}{5}{lf1 0}{39}{re+15}
-{20}{Je n'ai qu'une ou deux questions à vous poser, Monsieur Fitzgerald. S'il vous plaît, faites-moi le plaisir d'y répondre.}{}{5}{lf1 1}{85}{}
-{21}{J'ai bien peur que votre " lièvre " en ait assez de votre bravade...}{}{5}{}{28}{re -5}
-{22}{Euh... Livre ?  Moi livre bête ?}{}{-4}{}{28}{re -5}
-{23}{Moi pas oiseau, débile !}{}{-4}{}{28}{re -10}
-{24}{Siouplaît, m'sieur... Moi vouloir demander kek'chose...}{}{-4}{lf1 0}{39}{re +5}
-{25}{Ooooh ! Vous beaucoup futé, hein ? }{}{-4}{lf1 0}{39}{re+15}
-{26}{Siouplaît, M'sieur Fils de Rat. Moi juste vouloir poser aut' question...}{}{-4}{lf1 1}{85}{}
+{17}{Seul le plus stupide des liÃ¨vres est assez sot pour attirer l'attention du faucon.}{Seul le plus stupide des liÃ¨vres est assez sot pour attirer l'attention du faucon.}{}{}{}{}
+{18}{S'il vous plaÃ®t, monsieur. J'aurais juste quelques questions Ã  vous poser.}{}{5}{lf1 0}{39}{re +5}
+{19}{Quelle mÃ©taphore fascinante ! Je vois que j'ai affaire Ã  un intellectuel.}{}{5}{lf1 0}{39}{re+15}
+{20}{Je n'ai qu'une ou deux questions Ã  vous poser, Monsieur Fitzgerald. S'il vous plaÃ®t, faites-moi le plaisir d'y rÃ©pondre.}{}{5}{lf1 1}{85}{}
+{21}{J'ai bien peur que votre " liÃ¨vre " en ait assez de votre bravade...}{}{5}{}{28}{re -5}
+{22}{Euh... Livre ?  Moi livre bÃªte ?}{}{-4}{}{28}{re -5}
+{23}{Moi pas oiseau, dÃ©bile !}{}{-4}{}{28}{re -10}
+{24}{SiouplaÃ®t, m'sieur... Moi vouloir demander kek'chose...}{}{-4}{lf1 0}{39}{re +5}
+{25}{Ooooh ! Vous beaucoup futÃ©, hein ? }{}{-4}{lf1 0}{39}{re+15}
+{26}{SiouplaÃ®t, M'sieur Fils de Rat. Moi juste vouloir poser aut' question...}{}{-4}{lf1 1}{85}{}
 {27}{E:}{}{1}{}{0}{}
-{28}{Je vois que l'individu inférieur que vous êtes ne possède pas l'intellect requis pour comprendre une telle subtilité.}{Je vois que la personne inférieure que vous êtes ne possède pas l'intellect requis pour comprendre une telle subtilité.}{}{}{}{}
+{28}{Je vois que l'individu infÃ©rieur que vous Ãªtes ne possÃ¨de pas l'intellect requis pour comprendre une telle subtilitÃ©.}{Je vois que la personne infÃ©rieure que vous Ãªtes ne possÃ¨de pas l'intellect requis pour comprendre une telle subtilitÃ©.}{}{}{}{}
 {29}{Je ne voulais pas vous offenser. Mille pardons.}{}{5}{lf1 0}{39}{re +5}
-{30}{Et vous, c'est votre tête que vous allez bientôt cesser de posséder. En garde !}{}{5}{}{}{co, fl 38}
-{31}{Euh... Moi demander pardon. Moi pas vouloir êt' méchant.}{}{-4}{lf1 0}{39}{re +5}
+{30}{Et vous, c'est votre tÃªte que vous allez bientÃ´t cesser de possÃ©der. En garde !}{}{5}{}{}{co, fl 38}
+{31}{Euh... Moi demander pardon. Moi pas vouloir Ãªt' mÃ©chant.}{}{-4}{lf1 0}{39}{re +5}
 {32}{Euh... Quoua ?}{}{-4}{}{35}{re -5}
-{33}{Moi faire mal méchant gnome !}{}{-4}{}{}{co, fl 38}
+{33}{Moi faire mal mÃ©chant gnome !}{}{-4}{}{}{co, fl 38}
 {34}{E:}{}{1}{}{0}{}
-{35}{Ni même pour conduire une simple conversation entre gens civilisés. Hors de mon chemin, benêt !}{Ni même pour conduire une simple conversation entre gens civilisés. Hors de mon chemin, idiote !}{}{}{}{}
-{36}{Méchant ! Vous mourir maint'nant !}{}{-4}{}{}{co, fl 38}
+{35}{Ni mÃªme pour conduire une simple conversation entre gens civilisÃ©s. Hors de mon chemin, benÃªt !}{Ni mÃªme pour conduire une simple conversation entre gens civilisÃ©s. Hors de mon chemin, idiote !}{}{}{}{}
+{36}{MÃ©chant ! Vous mourir maint'nant !}{}{-4}{}{}{co, fl 38}
 {37}{E:}{}{1}{}{0}{}
-{38}{Ahh... La mort vient vite quérir ceux dont l'existence n'a pas le moindre intérêt...}{Ahh... La mort vient vite quérir ceux dont l'existence n'a pas le moindre intérêt...}{}{}{}{}
-{39}{Peut-être la première impression que je me suis faite de vous était-elle erronée. J'accepte d'attendre quelques instants avant de me faire une idée définitive. Dites-moi ce qui vous amène, je vous prie.}{Peut-être la première impression que je me suis faite de vous était-elle erronée. J'accepte d'attendre quelques instants avant de me faire une idée définitive. Dites-moi ce qui vous amène, je vous prie.}{}{}{}{}
+{38}{Ahh... La mort vient vite quÃ©rir ceux dont l'existence n'a pas le moindre intÃ©rÃªt...}{Ahh... La mort vient vite quÃ©rir ceux dont l'existence n'a pas le moindre intÃ©rÃªt...}{}{}{}{}
+{39}{Peut-Ãªtre la premiÃ¨re impression que je me suis faite de vous Ã©tait-elle erronÃ©e. J'accepte d'attendre quelques instants avant de me faire une idÃ©e dÃ©finitive. Dites-moi ce qui vous amÃ¨ne, je vous prie.}{Peut-Ãªtre la premiÃ¨re impression que je me suis faite de vous Ã©tait-elle erronÃ©e. J'accepte d'attendre quelques instants avant de me faire une idÃ©e dÃ©finitive. Dites-moi ce qui vous amÃ¨ne, je vous prie.}{}{}{}{}
 {40}{Merci. Puis-je vous demander votre nom ?}{}{5}{lf1 0}{43}{re +5}
-{41}{Marsi. Quoi être nom à vous, maître ?}{}{-4}{lf1 0}{43}{re +5}
+{41}{Marsi. Quoi Ãªtre nom Ã  vous, maÃ®tre ?}{}{-4}{lf1 0}{43}{re +5}
 {42}{E:}{}{1}{}{0}{}
-{43}{Ahhh, vous devez être nouveau à Tarante pour ne pas savoir qui je suis ! Permettez-moi de me présenter : Frédéric Fitzgerald. Peut-être avez-vous entendu parler de moi ? Je suis une véritable légende dans certains milieux...}{Ahhh, vous devez être nouvelle à Tarante pour ne pas savoir qui je suis ! Permettez-moi de me présenter : Frédéric Fitzgerald. Peut-être avez-vous entendu parler de moi ? Je suis une véritable légende dans certains milieux...}{}{}{}{lf1 1}
-{44}{Ah, oui. Les exploits du plus grand cambrioleur de Tarante sont légendaires.}{}{5}{sk7 18, tr7 2, tr7 -2}{50}{re +10}
+{43}{Ahhh, vous devez Ãªtre nouveau Ã  Tarante pour ne pas savoir qui je suis ! Permettez-moi de me prÃ©senter : FrÃ©dÃ©ric Fitzgerald. Peut-Ãªtre avez-vous entendu parler de moi ? Je suis une vÃ©ritable lÃ©gende dans certains milieux...}{Ahhh, vous devez Ãªtre nouvelle Ã  Tarante pour ne pas savoir qui je suis ! Permettez-moi de me prÃ©senter : FrÃ©dÃ©ric Fitzgerald. Peut-Ãªtre avez-vous entendu parler de moi ? Je suis une vÃ©ritable lÃ©gende dans certains milieux...}{}{}{}{lf1 1}
+{44}{Ah, oui. Les exploits du plus grand cambrioleur de Tarante sont lÃ©gendaires.}{}{5}{sk7 18, tr7 2, tr7 -2}{50}{re +10}
 {45}{Il me semble en effet avoir entendu parler d'un certain Fitzgerald... Ce ne serait pas un voleur ?}{}{5}{tr7 1, tr7 -1}{50}{re +5}
 {46}{Euh... Je regrette, mais non. Que faites-vous ici ?}{}{5}{sk7 -4, tr7 -1}{68}{}
-{47}{Oh ! Vous cambroleur célèbre ! Vous très futé !}{}{-4}{sk7 18, tr7 2, tr7 -2}{50}{re +10}
-{48}{Euh... Vous p'têt' voleur ?}{}{-4}{tr7 1, tr7 -1}{50}{re +5}
+{47}{Oh ! Vous cambroleur cÃ©lÃ¨bre ! Vous trÃ¨s futÃ© !}{}{-4}{sk7 18, tr7 2, tr7 -2}{50}{re +10}
+{48}{Euh... Vous p'tÃªt' voleur ?}{}{-4}{tr7 1, tr7 -1}{50}{re +5}
 {49}{Euh... Non. Moi pardon. Quoi vous faire ?}{}{-4}{sk7 -4, tr7 -1}{68}{}
-{50}{Apparemment, vous connaissez au moins les gens qu'il faut. C'est tout à fait exact. Je suis en effet le plus célèbre cambrioleur de Tarante.}{Apparemment, vous connaissez au moins les gens qu'il faut. C'est tout à fait exact. Je suis en effet le plus célèbre cambrioleur de Tarante.}{}{}{}{}
+{50}{Apparemment, vous connaissez au moins les gens qu'il faut. C'est tout Ã  fait exact. Je suis en effet le plus cÃ©lÃ¨bre cambrioleur de Tarante.}{Apparemment, vous connaissez au moins les gens qu'il faut. C'est tout Ã  fait exact. Je suis en effet le plus cÃ©lÃ¨bre cambrioleur de Tarante.}{}{}{}{}
 {51}{C'est un honneur de vous rencontrer, monsieur. Vous devez avoir une vie fort enviable.}{}{5}{}{59}{re +5}
-{52}{Impressionnant. Vous devez être fier d'avoir un tel titre !}{}{5}{}{59}{}
-{53}{J'ai entendu dire que vous étiez également maître en détection de pièges.}{}{5}{}{64}{re +5}
-{54}{Votre carrière est terminée, Fitzgerald !}{}{5}{}{}{co, fl 38}
+{52}{Impressionnant. Vous devez Ãªtre fier d'avoir un tel titre !}{}{5}{}{59}{}
+{53}{J'ai entendu dire que vous Ã©tiez Ã©galement maÃ®tre en dÃ©tection de piÃ¨ges.}{}{5}{}{64}{re +5}
+{54}{Votre carriÃ¨re est terminÃ©e, Fitzgerald !}{}{5}{}{}{co, fl 38}
 {55}{Ouah ! Moi grand plaisir rencontrer vous, M'sieur Fils de Rat !}{}{-4}{}{59}{}
-{56}{Moi entendre dire que vous grand maître pour voir pièges...}{}{-4}{}{64}{re +5}
+{56}{Moi entendre dire que vous grand maÃ®tre pour voir piÃ¨ges...}{}{-4}{}{64}{re +5}
 {57}{Moi plus vouloir voler pour vous, Fils de Rat !}{}{-4}{}{}{co, fl 38}
 {58}{E:}{}{1}{}{0}{}
-{59}{J'apprécie la notoriété que me confère le titre de plus grand cambrioleur de Tarante. Il est très excitant de voir que ce que l'on a fait au cours de la nuit précédente était suffisamment important pour attirer l'attention des journaux. Oui, il est bien agréable d'être le maître incontesté de sa spécialité.}{J'apprécie la notoriété que me confère le titre de plus grand cambrioleur de Tarante. Il est très excitant de voir que ce que l'on a fait au cours de la nuit précédente était suffisamment important pour attirer l'attention des journaux. Oui, il est bien agréable d'être le maître incontesté de sa spécialité.}{}{}{}{}
-{60}{On dit que vous êtes également le maître en détection de pièges. Est-ce exact ?}{}{5}{}{64}{}
-{61}{Vous être aussi maître pour détecter pièges ?}{}{-4}{}{64}{}
+{59}{J'apprÃ©cie la notoriÃ©tÃ© que me confÃ¨re le titre de plus grand cambrioleur de Tarante. Il est trÃ¨s excitant de voir que ce que l'on a fait au cours de la nuit prÃ©cÃ©dente Ã©tait suffisamment important pour attirer l'attention des journaux. Oui, il est bien agrÃ©able d'Ãªtre le maÃ®tre incontestÃ© de sa spÃ©cialitÃ©.}{J'apprÃ©cie la notoriÃ©tÃ© que me confÃ¨re le titre de plus grand cambrioleur de Tarante. Il est trÃ¨s excitant de voir que ce que l'on a fait au cours de la nuit prÃ©cÃ©dente Ã©tait suffisamment important pour attirer l'attention des journaux. Oui, il est bien agrÃ©able d'Ãªtre le maÃ®tre incontestÃ© de sa spÃ©cialitÃ©.}{}{}{}{}
+{60}{On dit que vous Ãªtes Ã©galement le maÃ®tre en dÃ©tection de piÃ¨ges. Est-ce exact ?}{}{5}{}{64}{}
+{61}{Vous Ãªtre aussi maÃ®tre pour dÃ©tecter piÃ¨ges ?}{}{-4}{}{64}{}
 {62}{K:}{}{1}{}{85}{}
 {63}{E:}{}{1}{}{0}{}
-{64}{Ah, oui. En plus de l'habileté que je montre à crocheter toutes les serrures, je suis le maître en détection de pièges, ce qui est fort utile dans ma spécialité. On n'est jamais trop prudent quand on vit en prélevant les possessions matérielles de son prochain.}{Ah, oui. En plus de l'habileté que je montre à crocheter toutes les serrures, je suis le maître en détection de pièges, ce qui est fort utile dans ma spécialité. On n'est jamais trop prudent quand on vit en prélevant les possessions matérielles de son prochain.}{}{}{}{}
-{65}{Moi aussi, j'aimerais atteindre le rang de maître en détection de pièges.}{}{5}{}{70}{re -5}
-{66}{Vous apprendre moi à êt' maître aussi ?}{}{-4}{}{70}{re -5}
+{64}{Ah, oui. En plus de l'habiletÃ© que je montre Ã  crocheter toutes les serrures, je suis le maÃ®tre en dÃ©tection de piÃ¨ges, ce qui est fort utile dans ma spÃ©cialitÃ©. On n'est jamais trop prudent quand on vit en prÃ©levant les possessions matÃ©rielles de son prochain.}{Ah, oui. En plus de l'habiletÃ© que je montre Ã  crocheter toutes les serrures, je suis le maÃ®tre en dÃ©tection de piÃ¨ges, ce qui est fort utile dans ma spÃ©cialitÃ©. On n'est jamais trop prudent quand on vit en prÃ©levant les possessions matÃ©rielles de son prochain.}{}{}{}{}
+{65}{Moi aussi, j'aimerais atteindre le rang de maÃ®tre en dÃ©tection de piÃ¨ges.}{}{5}{}{70}{re -5}
+{66}{Vous apprendre moi Ã  Ãªt' maÃ®tre aussi ?}{}{-4}{}{70}{re -5}
 {67}{E:}{}{1}{}{0}{}
-{68}{Disons simplement que je suis un citoyen connu et respecté à Tarante. Et maintenant, si vous voulez bien m'excuser, j'ai à faire. Ce fut un plaisir...}{Disons simplement que je suis un citoyen connu et respecté à Tarante. Et maintenant, si vous voulez bien m'excuser, j'ai à faire. Ce fut un plaisir...}{}{}{}{}
+{68}{Disons simplement que je suis un citoyen connu et respectÃ© Ã  Tarante. Et maintenant, si vous voulez bien m'excuser, j'ai Ã  faire. Ce fut un plaisir...}{Disons simplement que je suis un citoyen connu et respectÃ© Ã  Tarante. Et maintenant, si vous voulez bien m'excuser, j'ai Ã  faire. Ce fut un plaisir...}{}{}{}{}
 {69}{E:}{}{1}{}{0}{}
-{70}{J'ai bien peur que vous ne possédiez pas les qualités ni l'intégrité requises pour prétendre au rang de maître en détection de pièges.}{J'ai bien peur que vous ne possédiez pas les qualités ni l'intégrité requises pour prétendre au rang de maître en détection de pièges.}{}{}{}{}
+{70}{J'ai bien peur que vous ne possÃ©diez pas les qualitÃ©s ni l'intÃ©gritÃ© requises pour prÃ©tendre au rang de maÃ®tre en dÃ©tection de piÃ¨ges.}{J'ai bien peur que vous ne possÃ©diez pas les qualitÃ©s ni l'intÃ©gritÃ© requises pour prÃ©tendre au rang de maÃ®tre en dÃ©tection de piÃ¨ges.}{}{}{}{}
 {71}{J'ai atteint le rang d'expert et je souhaite approfondir mes connaissances.}{}{5}{sk7 18, tr7 2, tr7 -2}{80}{}
-{72}{J'ai conscience que je ne fais que débuter, mais j'ai de l'ambition.}{}{5}{tr7 1, tr7 -1}{143}{}
-{73}{On me compte au rang des experts ! Comment osez-vous prétendre qu'il en est autrement ?}{}{5}{sk7 18, tr7 2, tr7 -2}{80}{re -5}
+{72}{J'ai conscience que je ne fais que dÃ©buter, mais j'ai de l'ambition.}{}{5}{tr7 1, tr7 -1}{143}{}
+{73}{On me compte au rang des experts ! Comment osez-vous prÃ©tendre qu'il en est autrement ?}{}{5}{sk7 18, tr7 2, tr7 -2}{80}{re -5}
 {74}{J'ai atteint le rang d'expert !}{}{5}{sk7 -17, tr7 2, tr7 -2}{147}{}
-{75}{Moi être expert et moi vouloir apprendre plus.}{}{-4}{sk7 18, tr7 2, tr7 -2}{80}{}
-{76}{Moi être novice. Mais moi vouloir apprendre plus.}{}{-4}{tr7 1, tr7 -1}{143}{}
-{77}{Moi être esspert ! Vous apprendre moi !}{}{-4}{sk7 18, tr7 2, tr7 -2}{80}{re -5}
-{78}{Moi être esspert ! Vous apprendre moi !}{}{-4}{sk7 -17, tr7 2, tr7 -2}{147}{}
+{75}{Moi Ãªtre expert et moi vouloir apprendre plus.}{}{-4}{sk7 18, tr7 2, tr7 -2}{80}{}
+{76}{Moi Ãªtre novice. Mais moi vouloir apprendre plus.}{}{-4}{tr7 1, tr7 -1}{143}{}
+{77}{Moi Ãªtre esspert ! Vous apprendre moi !}{}{-4}{sk7 18, tr7 2, tr7 -2}{80}{re -5}
+{78}{Moi Ãªtre esspert ! Vous apprendre moi !}{}{-4}{sk7 -17, tr7 2, tr7 -2}{147}{}
 {79}{E:}{}{1}{}{0}{}
-{80}{Je reconnais que vous possédez le minimum de compétence requis pour prétendre au rang de maître. Mais j'éprouve de sérieux doutes quant à vos véritables capacités. Pour les démontrer, je vous demanderais de passer une épreuve avant que j'accepte de vous entraîner.}{Je reconnais que vous possédez le minimum de compétence requis pour prétendre au rang de maître. Mais j'éprouve de sérieux doutes quant à vos véritables capacités. Pour les démontrer, je vous demanderais de passer une épreuve avant que j'accepte de vous entraîner.}{}{}{}{}
+{80}{Je reconnais que vous possÃ©dez le minimum de compÃ©tence requis pour prÃ©tendre au rang de maÃ®tre. Mais j'Ã©prouve de sÃ©rieux doutes quant Ã  vos vÃ©ritables capacitÃ©s. Pour les dÃ©montrer, je vous demanderais de passer une Ã©preuve avant que j'accepte de vous entraÃ®ner.}{Je reconnais que vous possÃ©dez le minimum de compÃ©tence requis pour prÃ©tendre au rang de maÃ®tre. Mais j'Ã©prouve de sÃ©rieux doutes quant Ã  vos vÃ©ritables capacitÃ©s. Pour les dÃ©montrer, je vous demanderais de passer une Ã©preuve avant que j'accepte de vous entraÃ®ner.}{}{}{}{}
 {81}{D'accord. Que faut-il faire ?}{}{5}{}{97}{}
-{82}{Une épreuve ? Quel genre d'épreuve ?}{}{5}{}{97}{}
+{82}{Une Ã©preuve ? Quel genre d'Ã©preuve ?}{}{5}{}{97}{}
 {83}{Quoi comme preuve ?}{}{-4}{}{97}{}
 {84}{E:}{}{1}{}{0}{}
 {85}{Que voulez-vous encore ?}{Que voulez-vous encore ?}{}{}{}{}
 {86}{C:}{}{5}{}{85}{}
-{87}{Moi aussi, j'aimerais atteindre le rang de maître en détection de pièges.}{}{5}{tr7 1, tr 7 -2, qb 1101 1}{70}{}
-{88}{Moi vouloir être maît' pour voir pièges.}{}{-4}{tr7 1, tr 7 -2, qb 1101 1}{70}{}
+{87}{Moi aussi, j'aimerais atteindre le rang de maÃ®tre en dÃ©tection de piÃ¨ges.}{}{5}{tr7 1, tr 7 -2, qb 1101 1}{70}{}
+{88}{Moi vouloir Ãªtre maÃ®t' pour voir piÃ¨ges.}{}{-4}{tr7 1, tr 7 -2, qb 1101 1}{70}{}
 {89}{E:}{}{1}{}{0}{}
-{90}{Je vois que j'avais raison à votre sujet. Vous n'êtes pas encore prêt à devenir maître. Inutile de revenir me harceler tant que vous n'aurez pas passé l'épreuve que je vous ai proposée. }{Je vois que j'avais raison à votre sujet. Vous n'êtes pas encore prête à devenir maître. Inutile de revenir me harceler tant que vous n'aurez pas passé l'épreuve que je vous ai proposée. }{}{}{}{}
-{91}{Votre opinion est erronée. Je ramènerai ce bâton.}{}{5}{}{0}{re +5}
+{90}{Je vois que j'avais raison Ã  votre sujet. Vous n'Ãªtes pas encore prÃªt Ã  devenir maÃ®tre. Inutile de revenir me harceler tant que vous n'aurez pas passÃ© l'Ã©preuve que je vous ai proposÃ©e. }{Je vois que j'avais raison Ã  votre sujet. Vous n'Ãªtes pas encore prÃªte Ã  devenir maÃ®tre. Inutile de revenir me harceler tant que vous n'aurez pas passÃ© l'Ã©preuve que je vous ai proposÃ©e. }{}{}{}{}
+{91}{Votre opinion est erronÃ©e. Je ramÃ¨nerai ce bÃ¢ton.}{}{5}{}{0}{re +5}
 {92}{Je vais vous montrer ce que je vais devenir dans deux secondes !}{}{5}{}{}{co, fl 100}
-{93}{Vous tout faux ! Moi vouloir trouver bâton ! Moi montrer vous !}{}{-4}{}{0}{re +5}
-{94}{P'têt être mieux si vous mort...}{}{-4}{}{}{co, fl 100}
+{93}{Vous tout faux ! Moi vouloir trouver bÃ¢ton ! Moi montrer vous !}{}{-4}{}{0}{re +5}
+{94}{P'tÃªt Ãªtre mieux si vous mort...}{}{-4}{}{}{co, fl 100}
 {95}{K:}{}{1}{}{85}{}
 {96}{E:}{}{1}{}{0}{}
-{97}{Il y a plusieurs générations de cela vivait un grand ensorceleur elfe appelé K'an T'au. Il fabriqua un puissant bâton. La légende veut que quiconque tenait le bâton en main voyait tout ce qui était caché. De plus, le bâton aurait été capable de transporter instantanément son possesseur d'un lieu à un autre. Nombre d'ennemis de K'an T'au tentèrent de s'approprier le bâton, mais tous échouèrent.}{Il y a plusieurs générations de cela vivait un grand ensorceleur elfe appelé K'an T'au. Il fabriqua un puissant bâton. La légende veut que quiconque tenait le bâton en main voyait tout ce qui était caché. De plus, le bâton aurait été capable de transporter instantanément son possesseur d'un lieu à un autre. Nombre d'ennemis de K'an T'au tentèrent de s'approprier le bâton, mais tous échouèrent.}{}{}{}{}
+{97}{Il y a plusieurs gÃ©nÃ©rations de cela vivait un grand ensorceleur elfe appelÃ© K'an T'au. Il fabriqua un puissant bÃ¢ton. La lÃ©gende veut que quiconque tenait le bÃ¢ton en main voyait tout ce qui Ã©tait cachÃ©. De plus, le bÃ¢ton aurait Ã©tÃ© capable de transporter instantanÃ©ment son possesseur d'un lieu Ã  un autre. Nombre d'ennemis de K'an T'au tentÃ¨rent de s'approprier le bÃ¢ton, mais tous Ã©chouÃ¨rent.}{Il y a plusieurs gÃ©nÃ©rations de cela vivait un grand ensorceleur elfe appelÃ© K'an T'au. Il fabriqua un puissant bÃ¢ton. La lÃ©gende veut que quiconque tenait le bÃ¢ton en main voyait tout ce qui Ã©tait cachÃ©. De plus, le bÃ¢ton aurait Ã©tÃ© capable de transporter instantanÃ©ment son possesseur d'un lieu Ã  un autre. Nombre d'ennemis de K'an T'au tentÃ¨rent de s'approprier le bÃ¢ton, mais tous Ã©chouÃ¨rent.}{}{}{}{}
 {98}{Continuez, je vous prie...}{}{5}{}{101}{}
 {99}{Ouh ouh...}{}{-4}{}{101}{}
 {100}{Si votre souhait est de mourir, qu'il en soit ainsi... Sombre idiot !}{Si votre souhait est de mourir, qu'il en soit ainsi... Sombre idiote !}{}{}{}{}
-{101}{Au fil des ans, les facultés mentales de K'an T'au se mirent à décliner. Il finit par s'enfermer dans son grand château de S'nel N'fa. Au fur et à mesure que son état de santé se détériorait, il multiplia les pièges protégeant sa demeure et l'objet de sa création. On prétend qu'il n'existe qu'un passage permettant d'entrer en toute sécurité dans le château, et que seul K'an T'au le connaissait.}{Au fil des ans, les facultés mentales de K'an T'au se mirent à décliner. Il finit par s'enfermer dans son grand château de S'nel N'fa. Au fur et à mesure que son état de santé se détériorait, il multiplia les pièges protégeant sa demeure et l'objet de sa création. On prétend qu'il n'existe qu'un passage permettant d'entrer en toute sécurité dans le château, et que seul K'an T'au le connaissait.}{}{}{}{}
-{102}{Je comprends l'intérêt qu'un tel bâton peut avoir pour vous.}{}{5}{}{106}{re +5}
-{103}{Et il est encore caché aujourd'hui ? Ces pièges doivent être terribles !}{}{5}{}{106}{}
-{104}{Ouah ! Moi penser pièges être difficiles !}{}{-4}{}{106}{}
+{101}{Au fil des ans, les facultÃ©s mentales de K'an T'au se mirent Ã  dÃ©cliner. Il finit par s'enfermer dans son grand chÃ¢teau de S'nel N'fa. Au fur et Ã  mesure que son Ã©tat de santÃ© se dÃ©tÃ©riorait, il multiplia les piÃ¨ges protÃ©geant sa demeure et l'objet de sa crÃ©ation. On prÃ©tend qu'il n'existe qu'un passage permettant d'entrer en toute sÃ©curitÃ© dans le chÃ¢teau, et que seul K'an T'au le connaissait.}{Au fil des ans, les facultÃ©s mentales de K'an T'au se mirent Ã  dÃ©cliner. Il finit par s'enfermer dans son grand chÃ¢teau de S'nel N'fa. Au fur et Ã  mesure que son Ã©tat de santÃ© se dÃ©tÃ©riorait, il multiplia les piÃ¨ges protÃ©geant sa demeure et l'objet de sa crÃ©ation. On prÃ©tend qu'il n'existe qu'un passage permettant d'entrer en toute sÃ©curitÃ© dans le chÃ¢teau, et que seul K'an T'au le connaissait.}{}{}{}{}
+{102}{Je comprends l'intÃ©rÃªt qu'un tel bÃ¢ton peut avoir pour vous.}{}{5}{}{106}{re +5}
+{103}{Et il est encore cachÃ© aujourd'hui ? Ces piÃ¨ges doivent Ãªtre terribles !}{}{5}{}{106}{}
+{104}{Ouah ! Moi penser piÃ¨ges Ãªtre difficiles !}{}{-4}{}{106}{}
 {105}{E:}{}{1}{}{0}{re -5}
-{106}{[Il hausse les sourcils.] Je suis persuadé que le bâton de K'an T'au ferait merveille entre les mains d'un homme possédant mes dons. Si vous me le ramenez, je vous conférerai le statut de maître que vous désirez tant.}{Je suis persuadé que le bâton de K'an T'au ferait merveille entre les mains d'un homme possédant mes dons. Si vous me le ramenez, je vous conférerai le statut de maître que vous désirez tant.}{}{}{}{qu1101 1}
-{107}{J'accepte de relever le défi. Je serai bientôt de retour avec le bâton.}{}{5}{ni 2020}{115}{qu1101 2}
+{106}{[Il hausse les sourcils.] Je suis persuadÃ© que le bÃ¢ton de K'an T'au ferait merveille entre les mains d'un homme possÃ©dant mes dons. Si vous me le ramenez, je vous confÃ©rerai le statut de maÃ®tre que vous dÃ©sirez tant.}{Je suis persuadÃ© que le bÃ¢ton de K'an T'au ferait merveille entre les mains d'un homme possÃ©dant mes dons. Si vous me le ramenez, je vous confÃ©rerai le statut de maÃ®tre que vous dÃ©sirez tant.}{}{}{}{qu1101 1}
+{107}{J'accepte de relever le dÃ©fi. Je serai bientÃ´t de retour avec le bÃ¢ton.}{}{5}{ni 2020}{115}{qu1101 2}
 {108}{Apparemment, vous souhaitez ma mort. Mais je vais vous montrer que vous vous trompez.}{}{5}{ni 2020}{115}{qu1101 2}
-{109}{La tâche que vous me proposez semble quasiment impossible. Je vais y réfléchir.}{}{5}{}{0}{}
-{110}{Pas de problème. Je possède déjà le bâton.}{}{5}{in 2020}{151}{qu1101 4}
-{111}{Ca être difficile... Mais moi trouver bâton.}{}{-4}{ni 2020}{115}{qu1101 2}
-{112}{Hmm... Ca avoir air difficile. Moi devoir réfléchir.}{}{-4}{}{0}{}
-{113}{Moi déjà avoir bâton. Le v'là. [Vous lui montrez le bâton.]}{}{-4}{in 2020}{151}{qu1101 4}
+{109}{La tÃ¢che que vous me proposez semble quasiment impossible. Je vais y rÃ©flÃ©chir.}{}{5}{}{0}{}
+{110}{Pas de problÃ¨me. Je possÃ¨de dÃ©jÃ  le bÃ¢ton.}{}{5}{in 2020}{151}{qu1101 4}
+{111}{Ca Ãªtre difficile... Mais moi trouver bÃ¢ton.}{}{-4}{ni 2020}{115}{qu1101 2}
+{112}{Hmm... Ca avoir air difficile. Moi devoir rÃ©flÃ©chir.}{}{-4}{}{0}{}
+{113}{Moi dÃ©jÃ  avoir bÃ¢ton. Le v'lÃ . [Vous lui montrez le bÃ¢ton.]}{}{-4}{in 2020}{151}{qu1101 4}
 {114}{E:}{}{1}{}{0}{}
-{115}{Comme vous voudrez. Laissez-moi vous indiquer où se trouve le château de S'nel N'fa. Peut-être nous reverrons-nous un jour...}{Comme vous voudrez. Laissez-moi vous indiquer où se trouve le château de S'nel N'fa. Peut-être nous reverrons-nous un jour...}{}{}{}{mm 40}
-{116}{Vous pouvez en être sûr.}{}{5}{}{0}{}
-{117}{Oh, ne vous faites pas de souci, je reviendrai afin que vous puissiez m'entraîner.}{}{5}{}{0}{}
-{118}{Moi revenir bientôt !}{}{-4}{}{0}{}
+{115}{Comme vous voudrez. Laissez-moi vous indiquer oÃ¹ se trouve le chÃ¢teau de S'nel N'fa. Peut-Ãªtre nous reverrons-nous un jour...}{Comme vous voudrez. Laissez-moi vous indiquer oÃ¹ se trouve le chÃ¢teau de S'nel N'fa. Peut-Ãªtre nous reverrons-nous un jour...}{}{}{}{mm 40}
+{116}{Vous pouvez en Ãªtre sÃ»r.}{}{5}{}{0}{}
+{117}{Oh, ne vous faites pas de souci, je reviendrai afin que vous puissiez m'entraÃ®ner.}{}{5}{}{0}{}
+{118}{Moi revenir bientÃ´t !}{}{-4}{}{0}{}
 {119}{E:}{}{1}{}{0}{}
-{120}{@pcname@ ! Vous êtes revenu du château de S'nel N'fa ?  [Il est visiblement secoué par la nouvelle.] Hum... Euh... Veuillez pardonner mon accueil. Je ne m'attendais pas à vous revoir... euh... si tôt. Vous avez récupéré le bâton de K'an T'au ?}{@pcname@ ! Vous êtes revenue du château de S'nel N'fa ?  [Il est visiblement secoué par la nouvelle.] Hum... Euh... Veuillez pardonner mon accueil. Je ne m'attendais pas à vous revoir... euh... si tôt. Vous avez récupéré le bâton de K'an T'au ?}{}{}{}{qu1101 4}
-{121}{J'ai réussi votre épreuve. Je souhaite maintenant obtenir mon entraînement de maître.}{}{5}{}{127}{}
-{122}{Ha ! Vieil idiot ! Vous doutiez de moi, n'est-ce pas ? Mais me revoilà !}{}{5}{}{127}{}
-{123}{J'ai récupéré le bâton... et je suis là pour vous éliminer !}{}{5}{}{}{co, fl 100}
-{124}{Moi avoir bâton ! Moi vouloir dev'nir maître tout d'suite !}{}{-4}{}{127}{}
-{125}{Moi avoir bâton ! Vous mourir maint'nant !}{}{-4}{}{}{co, fl 100}
+{120}{@pcname@ ! Vous Ãªtes revenu du chÃ¢teau de S'nel N'fa ?  [Il est visiblement secouÃ© par la nouvelle.] Hum... Euh... Veuillez pardonner mon accueil. Je ne m'attendais pas Ã  vous revoir... euh... si tÃ´t. Vous avez rÃ©cupÃ©rÃ© le bÃ¢ton de K'an T'au ?}{@pcname@ ! Vous Ãªtes revenue du chÃ¢teau de S'nel N'fa ?  [Il est visiblement secouÃ© par la nouvelle.] Hum... Euh... Veuillez pardonner mon accueil. Je ne m'attendais pas Ã  vous revoir... euh... si tÃ´t. Vous avez rÃ©cupÃ©rÃ© le bÃ¢ton de K'an T'au ?}{}{}{}{qu1101 4}
+{121}{J'ai rÃ©ussi votre Ã©preuve. Je souhaite maintenant obtenir mon entraÃ®nement de maÃ®tre.}{}{5}{}{127}{}
+{122}{Ha ! Vieil idiot ! Vous doutiez de moi, n'est-ce pas ? Mais me revoilÃ  !}{}{5}{}{127}{}
+{123}{J'ai rÃ©cupÃ©rÃ© le bÃ¢ton... et je suis lÃ  pour vous Ã©liminer !}{}{5}{}{}{co, fl 100}
+{124}{Moi avoir bÃ¢ton ! Moi vouloir dev'nir maÃ®tre tout d'suite !}{}{-4}{}{127}{}
+{125}{Moi avoir bÃ¢ton ! Vous mourir maint'nant !}{}{-4}{}{}{co, fl 100}
 {126}{E:}{}{1}{}{0}{}
-{127}{Oui, oui... Vous avez fait la preuve de votre valeur sans le moindre doute possible. Je vais vous entraîner sans attendre. Veuillez juste me donner le bâton afin que je puisse l'examiner en détail...}{Oui, oui... Vous avez fait la preuve de votre valeur sans le moindre doute possible. Je vais vous entraîner sans attendre. Veuillez juste me donner le bâton afin que je puisse l'examiner en détail...}{}{}{}{}
-{128}{Le voici, " maître ".}{}{5}{}{137}{in 2020}
-{129}{[D'un ton de mépris.] Alors, suis-je " digne " de recevoir votre enseignement ? Dépêchez-vous de m'entraîner, vieillard.}{}{5}{}{137}{re -10, in 2020}
-{130}{Au diable mon entraînement ! La seule chose que je souhaite, c'est votre mort !}{}{5}{}{}{co, fl 100}
-{131}{Commencez d'abord par m'entraîner. Ensuite seulement, je vous donnerai le bâton.}{}{5}{ps 12}{166}{}
-{132}{Le v'là... " maît' ".}{}{-4}{}{137}{in 2020}
-{133}{[d'un ton railleur] Moi être digne maint'nant ? Vous traîner moi maint'nant, vieillard !}{}{-4}{}{137}{re -10, in 2020}
-{134}{Ras-le-bol de traînement... Moi juste vouloir vous mort !}{}{-4}{}{}{co, fl 100}
-{135}{Moi vouloir traînement d'abord... Ensuite moi donner bâton.}{}{-4}{ps 12}{166}{}
+{127}{Oui, oui... Vous avez fait la preuve de votre valeur sans le moindre doute possible. Je vais vous entraÃ®ner sans attendre. Veuillez juste me donner le bÃ¢ton afin que je puisse l'examiner en dÃ©tail...}{Oui, oui... Vous avez fait la preuve de votre valeur sans le moindre doute possible. Je vais vous entraÃ®ner sans attendre. Veuillez juste me donner le bÃ¢ton afin que je puisse l'examiner en dÃ©tail...}{}{}{}{}
+{128}{Le voici, " maÃ®tre ".}{}{5}{}{137}{in 2020}
+{129}{[D'un ton de mÃ©pris.] Alors, suis-je " digne " de recevoir votre enseignement ? DÃ©pÃªchez-vous de m'entraÃ®ner, vieillard.}{}{5}{}{137}{re -10, in 2020}
+{130}{Au diable mon entraÃ®nement ! La seule chose que je souhaite, c'est votre mort !}{}{5}{}{}{co, fl 100}
+{131}{Commencez d'abord par m'entraÃ®ner. Ensuite seulement, je vous donnerai le bÃ¢ton.}{}{5}{ps 12}{166}{}
+{132}{Le v'lÃ ... " maÃ®t' ".}{}{-4}{}{137}{in 2020}
+{133}{[d'un ton railleur] Moi Ãªtre digne maint'nant ? Vous traÃ®ner moi maint'nant, vieillard !}{}{-4}{}{137}{re -10, in 2020}
+{134}{Ras-le-bol de traÃ®nement... Moi juste vouloir vous mort !}{}{-4}{}{}{co, fl 100}
+{135}{Moi vouloir traÃ®nement d'abord... Ensuite moi donner bÃ¢ton.}{}{-4}{ps 12}{166}{}
 {136}{E:}{}{1}{}{0}{}
-{137}{Un objet fabuleux... qui deviendra sans aucun doute le plus prisé de mes trésors. Et maintenant, je... euh... Hum... Afin de récompenser vos qualifications et le coeur que vous mettez à l'ouvrage, je déclare votre entraînement achevé et je vous décerne le titre de maître en détection de pièges. Voilà, j'ai respecté ma part du marché.}{Un objet fabuleux... qui deviendra sans aucun doute le plus prisé de mes trésors. Et maintenant, je... euh... Hum... Afin de récompenser vos qualifications et le coeur que vous mettez à l'ouvrage, je déclare votre entraînement achevé et je vous décerne le titre de maître en détection de pièges. Voilà, j'ai respecté ma part du marché.}{}{}{}{tr7 3, rq2167}
+{137}{Un objet fabuleux... qui deviendra sans aucun doute le plus prisÃ© de mes trÃ©sors. Et maintenant, je... euh... Hum... Afin de rÃ©compenser vos qualifications et le coeur que vous mettez Ã  l'ouvrage, je dÃ©clare votre entraÃ®nement achevÃ© et je vous dÃ©cerne le titre de maÃ®tre en dÃ©tection de piÃ¨ges. VoilÃ , j'ai respectÃ© ma part du marchÃ©.}{Un objet fabuleux... qui deviendra sans aucun doute le plus prisÃ© de mes trÃ©sors. Et maintenant, je... euh... Hum... Afin de rÃ©compenser vos qualifications et le coeur que vous mettez Ã  l'ouvrage, je dÃ©clare votre entraÃ®nement achevÃ© et je vous dÃ©cerne le titre de maÃ®tre en dÃ©tection de piÃ¨ges. VoilÃ , j'ai respectÃ© ma part du marchÃ©.}{}{}{}{tr7 3, rq2167}
 {138}{Je vous remercie et je vous laisse.}{}{5}{}{0}{}
 {139}{Bien ! Et maintenant, vous allez mourir, insolent personnage !}{}{5}{}{}{co, fl 100}
 {140}{Marsi. Moi partir maint'nant. Ar'voir !}{}{-4}{}{0}{}
 {141}{Bien ! Maint'nant vous mourir ! Homme grossier !}{}{-4}{}{}{co, fl 100}
 {142}{E:}{}{1}{}{0}{}
-{143}{Bigre ! Quelle insolence ! Comment ai-je pu gaspiller ma salive à vous répondre ? Disparaissez et ne revenez que lorsque vous aurez au moins atteint le rang d'expert en détection de pièges !}{Bigre ! Quelle insolence ! Comment ai-je pu gaspiller ma salive à vous répondre ? Disparaissez et ne revenez que lorsque vous aurez au moins atteint le rang d'expert en détection de pièges !}{}{}{}{}
-{144}{Peut-être que je n'ai pas encore atteint le rang d'expert, mais je parie que je suis capable de vous tuer...}{}{5}{}{}{co, fl 100}
-{145}{P'têt' moi pas esspert, mais moi pouvoir tuer vous !}{}{-4}{}{}{co, fl 100}
+{143}{Bigre ! Quelle insolence ! Comment ai-je pu gaspiller ma salive Ã  vous rÃ©pondre ? Disparaissez et ne revenez que lorsque vous aurez au moins atteint le rang d'expert en dÃ©tection de piÃ¨ges !}{Bigre ! Quelle insolence ! Comment ai-je pu gaspiller ma salive Ã  vous rÃ©pondre ? Disparaissez et ne revenez que lorsque vous aurez au moins atteint le rang d'expert en dÃ©tection de piÃ¨ges !}{}{}{}{}
+{144}{Peut-Ãªtre que je n'ai pas encore atteint le rang d'expert, mais je parie que je suis capable de vous tuer...}{}{5}{}{}{co, fl 100}
+{145}{P'tÃªt' moi pas esspert, mais moi pouvoir tuer vous !}{}{-4}{}{}{co, fl 100}
 {146}{E:}{}{1}{}{0}{}
-{147}{Bigre ! Quelle insolence ! Comment ai-je pu gaspiller ma salive à vous répondre ? Disparaissez et ne revenez que lorsque vous pourrez prétendre au rang de maître en détection de pièges !}{Bigre ! Quelle insolence ! Comment ai-je pu gaspiller ma salive à vous répondre ? Disparaissez et ne revenez que lorsque vous pourrez prétendre au rang de maître en détection de pièges !}{}{}{}{}
-{148}{Vous la gaspillez chaque fois que vous ouvrez la bouche, de toute façon... Mais je vais rectifier ce problème sans attendre...}{}{5}{}{}{co, fl 100}
-{149}{Vous gaspiller salive ! P'têt' moi faire taire vous...}{}{-4}{}{}{co, fl 100}
+{147}{Bigre ! Quelle insolence ! Comment ai-je pu gaspiller ma salive Ã  vous rÃ©pondre ? Disparaissez et ne revenez que lorsque vous pourrez prÃ©tendre au rang de maÃ®tre en dÃ©tection de piÃ¨ges !}{Bigre ! Quelle insolence ! Comment ai-je pu gaspiller ma salive Ã  vous rÃ©pondre ? Disparaissez et ne revenez que lorsque vous pourrez prÃ©tendre au rang de maÃ®tre en dÃ©tection de piÃ¨ges !}{}{}{}{}
+{148}{Vous la gaspillez chaque fois que vous ouvrez la bouche, de toute faÃ§on... Mais je vais rectifier ce problÃ¨me sans attendre...}{}{5}{}{}{co, fl 100}
+{149}{Vous gaspiller salive ! P'tÃªt' moi faire taire vous...}{}{-4}{}{}{co, fl 100}
 {150}{E:}{}{1}{}{0}{}
-{151}{Vous possédez le bâton de K'an T'au ?  [Il est visiblement secoué par la nouvelle.] Hum... Euh... Je ne pensais pas que cela soit possible... Montrez voir, que je puisse l'examiner en détail. Il va de soi que je vais vous conférer le statut de maître...}{Vous possédez le bâton de K'an T'au ?  [Il est visiblement secoué par la nouvelle.] Hum... Euh... Je ne pensais pas que cela soit possible... Montrez voir, que je puisse l'examiner en détail. Il va de soi que je vais vous conférer le statut de maître...}{}{}{}{}
+{151}{Vous possÃ©dez le bÃ¢ton de K'an T'au ?  [Il est visiblement secouÃ© par la nouvelle.] Hum... Euh... Je ne pensais pas que cela soit possible... Montrez voir, que je puisse l'examiner en dÃ©tail. Il va de soi que je vais vous confÃ©rer le statut de maÃ®tre...}{Vous possÃ©dez le bÃ¢ton de K'an T'au ?  [Il est visiblement secouÃ© par la nouvelle.] Hum... Euh... Je ne pensais pas que cela soit possible... Montrez voir, que je puisse l'examiner en dÃ©tail. Il va de soi que je vais vous confÃ©rer le statut de maÃ®tre...}{}{}{}{}
 {152}{Tenez. C'est un puissant objet, en effet.}{}{5}{}{159}{}
-{153}{Je ne pense pas, non. Il est manifeste que vous ne le méritez pas.}{}{5}{}{}{co, fl 100}
-{154}{Je crois qu'il vaudrait mieux que vous commenciez par m'entraîner. Ensuite, je vous le donnerai.}{}{5}{ps 12}{166}{}
-{155}{Tenez. Ca être puissante magie...}{}{-4}{}{159}{}
-{156}{Nan... Moi penser que vous pas mériter bâton.}{}{-4}{}{}{co, fl 100}
-{157}{Vous traîner moi d'abord. Ensuite donner bâton.}{}{-4}{ps 12}{166}{}
+{153}{Je ne pense pas, non. Il est manifeste que vous ne le mÃ©ritez pas.}{}{5}{}{}{co, fl 100}
+{154}{Je crois qu'il vaudrait mieux que vous commenciez par m'entraÃ®ner. Ensuite, je vous le donnerai.}{}{5}{ps 12}{166}{}
+{155}{Tenez. Ca Ãªtre puissante magie...}{}{-4}{}{159}{}
+{156}{Nan... Moi penser que vous pas mÃ©riter bÃ¢ton.}{}{-4}{}{}{co, fl 100}
+{157}{Vous traÃ®ner moi d'abord. Ensuite donner bÃ¢ton.}{}{-4}{ps 12}{166}{}
 {158}{E:}{}{1}{}{0}{}
-{159}{Un objet fabuleux... qui deviendra sans aucun doute le plus prisé de mes trésors. Eh bien... je, euh... Hum... Pour avoir démontré votre maîtrise du métier, je vous décerne le titre de maître en détection de pièges. Vous êtes désormais mon égal.}{Un objet fabuleux... qui deviendra sans aucun doute le plus prisé de mes trésors. Eh bien... je, euh... Hum... Pour avoir démontré votre maîtrise du métier, je vous décerne le titre de maître en détection de pièges. Vous êtes désormais mon égale.}{}{}{}{tr7 3, in 2020, rq2167}
+{159}{Un objet fabuleux... qui deviendra sans aucun doute le plus prisÃ© de mes trÃ©sors. Eh bien... je, euh... Hum... Pour avoir dÃ©montrÃ© votre maÃ®trise du mÃ©tier, je vous dÃ©cerne le titre de maÃ®tre en dÃ©tection de piÃ¨ges. Vous Ãªtes dÃ©sormais mon Ã©gal.}{Un objet fabuleux... qui deviendra sans aucun doute le plus prisÃ© de mes trÃ©sors. Eh bien... je, euh... Hum... Pour avoir dÃ©montrÃ© votre maÃ®trise du mÃ©tier, je vous dÃ©cerne le titre de maÃ®tre en dÃ©tection de piÃ¨ges. Vous Ãªtes dÃ©sormais mon Ã©gale.}{}{}{}{tr7 3, in 2020, rq2167}
 {160}{Je vous remercie et je vous laisse.}{}{5}{}{0}{}
-{161}{Attendez... Vous voulez dire que nous sommes égaux ? Il y a erreur, cher monsieur, car je suis votre maître !}{}{5}{}{}{co, fl 100}
-{162}{Il vaut mieux qu'il n'y ait qu'un seul maître dans notre profession...}{}{5}{}{}{co, fl 100}
+{161}{Attendez... Vous voulez dire que nous sommes Ã©gaux ? Il y a erreur, cher monsieur, car je suis votre maÃ®tre !}{}{5}{}{}{co, fl 100}
+{162}{Il vaut mieux qu'il n'y ait qu'un seul maÃ®tre dans notre profession...}{}{5}{}{}{co, fl 100}
 {163}{Marsi. Moi partir maint'nant. Ar'voir !}{}{-4}{}{0}{}
-{164}{Moi penser que deux maîtres être trop. Vous devoir mourir...}{}{-4}{}{}{co, fl 100}
+{164}{Moi penser que deux maÃ®tres Ãªtre trop. Vous devoir mourir...}{}{-4}{}{}{co, fl 100}
 {165}{E:}{}{1}{}{0}{}
-{166}{Voilà une proposition peu ordinaire. [Il réfléchit un instant.] Très bien... Hum, allons-y... je, euh... hum... Pour témoigner de votre maîtrise du métier, j'ai l'honneur de vous décerner le titre de maître en détection de pièges. Vous êtes désormais mon égal. A présent, donnez-moi le bâton.}{Voilà une proposition peu ordinaire. [Il réfléchit un instant.] Très bien... Hum, allons-y... je, euh... hum... Pour témoigner de votre maîtrise du métier, j'ai l'honneur de vous décerner le titre de maître en détection de pièges. Vous êtes désormais mon égale. A présent, donnez-moi le bâton.}{}{}{}{tr7 3, rq2167}
-{167}{Voici le bâton. Je vous laisse, désormais.}{}{5}{}{0}{in 2020}
-{168}{Attendez... Vous voulez dire que nous sommes égaux ? Pas tant que j'aurai le bâton de K'an T'au.}{}{5}{}{}{co, fl 100}
-{169}{Vous ne méritez pas un tel bâton ! Venez, la mort attend...}{}{5}{}{}{co, fl 100}
-{170}{Voilà bâton. Moi partir maint'nant. Ar'voir !}{}{-4}{}{0}{in 2020}
-{171}{Moi avoir bâton. Moi être maît'. Vous devoir mourir...}{}{-4}{}{}{co, fl 100}
+{166}{VoilÃ  une proposition peu ordinaire. [Il rÃ©flÃ©chit un instant.] TrÃ¨s bien... Hum, allons-y... je, euh... hum... Pour tÃ©moigner de votre maÃ®trise du mÃ©tier, j'ai l'honneur de vous dÃ©cerner le titre de maÃ®tre en dÃ©tection de piÃ¨ges. Vous Ãªtes dÃ©sormais mon Ã©gal. A prÃ©sent, donnez-moi le bÃ¢ton.}{VoilÃ  une proposition peu ordinaire. [Il rÃ©flÃ©chit un instant.] TrÃ¨s bien... Hum, allons-y... je, euh... hum... Pour tÃ©moigner de votre maÃ®trise du mÃ©tier, j'ai l'honneur de vous dÃ©cerner le titre de maÃ®tre en dÃ©tection de piÃ¨ges. Vous Ãªtes dÃ©sormais mon Ã©gale. A prÃ©sent, donnez-moi le bÃ¢ton.}{}{}{}{tr7 3, rq2167}
+{167}{Voici le bÃ¢ton. Je vous laisse, dÃ©sormais.}{}{5}{}{0}{in 2020}
+{168}{Attendez... Vous voulez dire que nous sommes Ã©gaux ? Pas tant que j'aurai le bÃ¢ton de K'an T'au.}{}{5}{}{}{co, fl 100}
+{169}{Vous ne mÃ©ritez pas un tel bÃ¢ton ! Venez, la mort attend...}{}{5}{}{}{co, fl 100}
+{170}{VoilÃ  bÃ¢ton. Moi partir maint'nant. Ar'voir !}{}{-4}{}{0}{in 2020}
+{171}{Moi avoir bÃ¢ton. Moi Ãªtre maÃ®t'. Vous devoir mourir...}{}{-4}{}{}{co, fl 100}
 

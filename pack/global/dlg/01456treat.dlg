@@ -5,19 +5,19 @@
 {5}{Moi vous tuer.}{}{-4}{qa1087 1}{20}{}
 {6}{Stupide petit homme envoyer moi.}{}{-4}{qa1087 1}{10}{}
 {9}{E:}{}{1}{}{0}{}
-{10}{Qu'est-ce que ce p'tit crétin peut bien me vouloir ? C'est pas mon problème s'il peut pas garder une fille.}{Qu'est-ce ce p'tit crétin peut bien me vouloir ? C'est pas mon problème s'il peut pas garder une fille.}{}{}{}{}
-{11}{Il m'a donné l'ordre de vous tuer.}{}{5}{}{20}{}
+{10}{Qu'est-ce que ce p'tit crÃ©tin peut bien me vouloir ? C'est pas mon problÃ¨me s'il peut pas garder une fille.}{Qu'est-ce ce p'tit crÃ©tin peut bien me vouloir ? C'est pas mon problÃ¨me s'il peut pas garder une fille.}{}{}{}{}
+{11}{Il m'a donnÃ© l'ordre de vous tuer.}{}{5}{}{20}{}
 {12}{Lui dire moi tuer vous.}{}{-4}{}{20}{}
 {20}{Vous ? Ah vraiment ? Vous visez un peu haut, vous ne croyez pas ? Sauvez-vous vite sinon vous allez vous faire mal.}{Vous ? Ah vraiment ? Vous visez un peu haut, vous ne croyez pas ? Sauvez-vous sinon vous allez vous faire mal.}{}{}{}{}
-{21}{Faites la paix avec vos dieux. Vous êtes sur le point de les rejoindre.}{}{5}{}{30}{}
+{21}{Faites la paix avec vos dieux. Vous Ãªtes sur le point de les rejoindre.}{}{5}{}{30}{}
 {22}{Non. Moi vous tuer.}{}{-4}{}{30}{}
-{28}{Merci pour le conseil. Bonne journée.}{}{5}{}{0}{}
+{28}{Merci pour le conseil. Bonne journÃ©e.}{}{5}{}{0}{}
 {29}{E:}{}{-4}{}{0}{}
-{30}{[Il cesse de rire et vous regarde droit dans les yeux.] Je plaisante pas. Vous n'avez aucune idée du pétrin dans lequel vous vous êtes mis. Ce dégénéré de Milo a signé votre arrêt de mort.}{[Il cesse de rire et vous regarde droit dans les yeux.] Je plaisante pas. Vous n'avez aucune idée du pétrin dans lequel vous vous êtes mise. Ce dégénéré de Milo a signé votre arrêt de mort.}{}{}{}{}
-{31}{Trèves de bavardages. Préparez-vous à mourir.}{}{5}{}{0}{fl  ,co}
-{32}{Vous avez peut-être raison. Alors je m'en vais.}{}{5}{}{0}{lf1 1}
+{30}{[Il cesse de rire et vous regarde droit dans les yeux.] Je plaisante pas. Vous n'avez aucune idÃ©e du pÃ©trin dans lequel vous vous Ãªtes mis. Ce dÃ©gÃ©nÃ©rÃ© de Milo a signÃ© votre arrÃªt de mort.}{[Il cesse de rire et vous regarde droit dans les yeux.] Je plaisante pas. Vous n'avez aucune idÃ©e du pÃ©trin dans lequel vous vous Ãªtes mise. Ce dÃ©gÃ©nÃ©rÃ© de Milo a signÃ© votre arrÃªt de mort.}{}{}{}{}
+{31}{TrÃ¨ves de bavardages. PrÃ©parez-vous Ã  mourir.}{}{5}{}{0}{fl  ,co}
+{32}{Vous avez peut-Ãªtre raison. Alors je m'en vais.}{}{5}{}{0}{lf1 1}
 {33}{Vous mourir maintenant.}{}{-4}{}{0}{fl  ,co}
 {34}{Moi partir maintenant.}{}{-4}{}{0}{lf1 1}
-{40}{Je vous avais prévenu, maintenant vous allez mourir !}{Je vous avais prévenu, maintenant vous allez mourir !}{}{}{}{}
-{50}{Vous n'aimez pas mon attitude ?! Sauvez-vous d'ici avant que je ne vous découpe en morceaux !}{Vous n'aimez pas mon attitude ?! Sauvez-vous d'ici avant que je ne vous découpe en morceaux }{}{}{}{lf1 1}
+{40}{Je vous avais prÃ©venu, maintenant vous allez mourir !}{Je vous avais prÃ©venu, maintenant vous allez mourir !}{}{}{}{}
+{50}{Vous n'aimez pas mon attitude ?! Sauvez-vous d'ici avant que je ne vous dÃ©coupe en morceaux !}{Vous n'aimez pas mon attitude ?! Sauvez-vous d'ici avant que je ne vous dÃ©coupe en morceaux }{}{}{}{lf1 1}
 

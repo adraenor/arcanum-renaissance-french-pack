@@ -2,32 +2,32 @@
 // THESE ONLY GET USED BY THE GREETING OPCODE 
 // start at 1000 
 
-{1000}{J'ai ouï dire que vous aviez cette réputation.}
-{1001}{C'est toujours un plaisir de rencontrer un membre de la Confrérie. Salutations.}
+{1000}{J'ai ouÃ¯ dire que vous aviez cette rÃ©putation.}
+{1001}{C'est toujours un plaisir de rencontrer un membre de la ConfrÃ©rie. Salutations.}
 {1002}{}
 {1003}{}
 {1004}{}
-{1005}{Avez-vous acquis ces compétences chez Kal-N'driel ? Eh bien, ça c'est quelque chose. C'est un privilège.}
-{1006}{Vous avez tué Kal-N'driel, n'est-ce pas ? Je ne vous aime pas, bâtard. }
-{1007}{Si je ne m'abuse, vous êtes le meurtrier de Clarissa Shalmo, n'est-ce pas ? Je n'aime pas les individus de votre espèce.}
-{1008}{Oh ! Mais quelle débauche ! Traîner dans Tarante en sous-vêtements ! Mais qu'est-ce qui a bien pu vous passer par la tête ?!!}
+{1005}{Avez-vous acquis ces compÃ©tences chez Kal-N'driel ? Eh bien, Ã§a c'est quelque chose. C'est un privilÃ¨ge.}
+{1006}{Vous avez tuÃ© Kal-N'driel, n'est-ce pas ? Je ne vous aime pas, bÃ¢tard. }
+{1007}{Si je ne m'abuse, vous Ãªtes le meurtrier de Clarissa Shalmo, n'est-ce pas ? Je n'aime pas les individus de votre espÃ¨ce.}
+{1008}{Oh ! Mais quelle dÃ©bauche ! TraÃ®ner dans Tarante en sous-vÃªtements ! Mais qu'est-ce qui a bien pu vous passer par la tÃªte ?!!}
 {1009}{}
-{1010}{J'ai du mal à croire que l'homme qui a tué le vieux Gurin puisse avoir assez de cran pour réapparaître en public par ici !}
-{1011}{[La femme vous jette un regard hostile.] Vous êtes celui qui a trahi Monsieur Bastien. Je ne comprends pas que vous ayez pu faire cela à un homme si bon.}
+{1010}{J'ai du mal Ã  croire que l'homme qui a tuÃ© le vieux Gurin puisse avoir assez de cran pour rÃ©apparaÃ®tre en public par ici !}
+{1011}{[La femme vous jette un regard hostile.] Vous Ãªtes celui qui a trahi Monsieur Bastien. Je ne comprends pas que vous ayez pu faire cela Ã  un homme si bon.}
 {1012}{}
 {1013}{}
 {1014}{}
 {1015}{}
 {1016}{}
 {1017}{}
-{1018}{Bienvenue, mon bon monsieur ! C'est un véritable plaisir de parler à quelqu'un qui maîtrise aussi bien notre langue. Vous savez, il n'est nul endroit où les gens ne vantent vos talents d'orateur.}
+{1018}{Bienvenue, mon bon monsieur ! C'est un vÃ©ritable plaisir de parler Ã  quelqu'un qui maÃ®trise aussi bien notre langue. Vous savez, il n'est nul endroit oÃ¹ les gens ne vantent vos talents d'orateur.}
 {1019}{}
 {1020}{}
 {1021}{}
-{1022}{MacPherson a finalement trouvé quelqu'un capable de déjouer tous ses pièges, n'est-ce pas ? Et bien, ça, c'est quelque chose, monsieur.}
+{1022}{MacPherson a finalement trouvÃ© quelqu'un capable de dÃ©jouer tous ses piÃ¨ges, n'est-ce pas ? Et bien, Ã§a, c'est quelque chose, monsieur.}
 {1023}{}
 {1024}{}
-{1025}{Oh ! Vous ressemblez terriblement à ce monstre qui a massacré tous ces pauvres innocents d'Eaux Dormantes !}
+{1025}{Oh ! Vous ressemblez terriblement Ã  ce monstre qui a massacrÃ© tous ces pauvres innocents d'Eaux Dormantes !}
 {1026}{}
 {1027}{}
 {1028}{}
@@ -46,23 +46,23 @@
 {1041}{}
 {1042}{Tous les guerriers des fosses ! Je n'aurais jamais cru qu'un jour ils tomberaient tous sous la main d'un seul homme.}
 {1043}{}
-{1044}{Tout le monde parle du rôle que vous avez joué dans le rapprochement entre Tarante et Caladon, Monsieur l'Ambassadeur. Laissez-moi vous serrer la main. [Elle vous serre la main.]}
+{1044}{Tout le monde parle du rÃ´le que vous avez jouÃ© dans le rapprochement entre Tarante et Caladon, Monsieur l'Ambassadeur. Laissez-moi vous serrer la main. [Elle vous serre la main.]}
 {1045}{}
 {1046}{}
-{1047}{J'aimerais vous féliciter d'avoir libéré la vieille Elisa. Ce fut une noble action.}
-{1048}{Nous pouvons tous dormir sur nos deux oreilles maintenant que vous avez vaincu cette terrible araignée.}
-{1049}{Toute la ville vous doit une fière chandelle pour avoir aidé le Docteur à arrêter ces horribles voleurs !}
+{1047}{J'aimerais vous fÃ©liciter d'avoir libÃ©rÃ© la vieille Elisa. Ce fut une noble action.}
+{1048}{Nous pouvons tous dormir sur nos deux oreilles maintenant que vous avez vaincu cette terrible araignÃ©e.}
+{1049}{Toute la ville vous doit une fiÃ¨re chandelle pour avoir aidÃ© le Docteur Ã  arrÃªter ces horribles voleurs !}
 {1050}{}
-{1051}{Eh bien ! Vous êtes cet homme qui a survécu à ce terrible accident de dirigeable ! Je l'ai lu dans le journal.}
-{1052}{J'aimerais vous remercier personnellement d'avoir occis l'éventreur de Whytechurch. Désormais, nos rues sont de nouveau sûres.}
-{1053}{C'est vous qui avez sauvé le vieux Thorvald, n'est-ce pas ? Je n'arrive pas à croire qu'il ait passé tout ce temps sur cette île misérable.}
-{1054}{Monsieur, nous vous sommes tellement obligés d'avoir convaincu Loghaire d'être de nouveau notre roi.}
+{1051}{Eh bien ! Vous Ãªtes cet homme qui a survÃ©cu Ã  ce terrible accident de dirigeable ! Je l'ai lu dans le journal.}
+{1052}{J'aimerais vous remercier personnellement d'avoir occis l'Ã©ventreur de Whytechurch. DÃ©sormais, nos rues sont de nouveau sÃ»res.}
+{1053}{C'est vous qui avez sauvÃ© le vieux Thorvald, n'est-ce pas ? Je n'arrive pas Ã  croire qu'il ait passÃ© tout ce temps sur cette Ã®le misÃ©rable.}
+{1054}{Monsieur, nous vous sommes tellement obligÃ©s d'avoir convaincu Loghaire d'Ãªtre de nouveau notre roi.}
 {1055}{}
-{1056}{J'aimerais vous exprimer ma gratitude pour nous avoir aidés à entreprendre l'édification de ce monument. Il était temps, si vous voulez mon avis.}
-{1057}{Vous feriez bien de faire attention à ce que vous faites dans les environs, mon " ami ". J'ai entendu parler de vous et de vos penchants pour le vol !}
-{1058}{Je n'aime pas les voleurs, monsieur. Vous feriez bien de faire attention à ce que vous faites dans les environs.}
+{1056}{J'aimerais vous exprimer ma gratitude pour nous avoir aidÃ©s Ã  entreprendre l'Ã©dification de ce monument. Il Ã©tait temps, si vous voulez mon avis.}
+{1057}{Vous feriez bien de faire attention Ã  ce que vous faites dans les environs, mon " ami ". J'ai entendu parler de vous et de vos penchants pour le vol !}
+{1058}{Je n'aime pas les voleurs, monsieur. Vous feriez bien de faire attention Ã  ce que vous faites dans les environs.}
 {1059}{Je n'ai aucune complaisance envers les voleurs, monsieur.}
-{1060}{Je vous ai à l'oeil. Vous feriez bien de ne rien tenter par ici.}
+{1060}{Je vous ai Ã  l'oeil. Vous feriez bien de ne rien tenter par ici.}
 {1061}{Les voleurs ne sont pas les bienvenus dans le coin.}
 {1062}{}
 {1063}{}
@@ -71,7 +71,7 @@
 {1066}{}
 {1067}{}
 {1068}{}
-{1069}{C'est vous, l'homme qui a acheté la vieille maison des Bastien ! C'est un plaisir de vous rencontrer, monsieur.}
+{1069}{C'est vous, l'homme qui a achetÃ© la vieille maison des Bastien ! C'est un plaisir de vous rencontrer, monsieur.}
 
 
 

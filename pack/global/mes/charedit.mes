@@ -5,41 +5,41 @@
 {4}{Race}
 {5}{Sexe}
 {6}{Age}
-{7}{Caractéristiques dérivées}
-{8}{Résistance}
+{7}{CaractÃ©ristiques dÃ©rivÃ©es}
+{8}{RÃ©sistance}
 {9}{Base} 
 {10}{Ajus.}
 {11}{Total}
-{12}{Dégâts}
-{13}{Sortilèges}
+{12}{DÃ©gÃ¢ts}
+{13}{SortilÃ¨ges}
 {14}{Feu}
 {15}{Poison}
-{16}{Electricité}
-{17}{Valeur maximale de cette caractéristique atteinte.}
+{16}{ElectricitÃ©}
+{17}{Valeur maximale de cette caractÃ©ristique atteinte.}
 {18}{Vous n'avez pas assez de points de personnage.}
-{19}{Vous ne pouvez pas réduire davantage cette caractéristique.}
-{20}{Valeur minimale de cette caractéristique atteinte.}
-{21}{Valeur maximale de cette compétence atteinte.}
-{22}{Vous devez d'abord augmenter vos caractéristiques.}
-{23}{Vous ne pouvez pas réduire davantage cette compétence.}
-{24}{Vous n'avez aucun point dans cette compétence.}
-{25}{Valeur minimale de cette compétence atteinte.}
+{19}{Vous ne pouvez pas rÃ©duire davantage cette caractÃ©ristique.}
+{20}{Valeur minimale de cette caractÃ©ristique atteinte.}
+{21}{Valeur maximale de cette compÃ©tence atteinte.}
+{22}{Vous devez d'abord augmenter vos caractÃ©ristiques.}
+{23}{Vous ne pouvez pas rÃ©duire davantage cette compÃ©tence.}
+{24}{Vous n'avez aucun point dans cette compÃ©tence.}
+{25}{Valeur minimale de cette compÃ©tence atteinte.}
 {26}{Vous devez d'abord augmenter votre niveau d'intelligence.}
-{27}{Vous ne pouvez pas vous débarrasser d'un sortilège accepté.}
-{28}{Cette caractéristique ne peut pas être réduite car sa valeur actuelle est nécessaire pour une compétence.}
-{29}{Votre niveau d'intelligence ne peut pas être réduit car sa valeur actuelle est nécessaire pour un sortilège.}
-{30}{Vous n'avez pas le niveau requis pour acheter ce sortilège.}
-{31}{Votre niveau d'intelligence ne peut pas être réduit car sa valeur actuelle est nécessaire pour une discipline technologique.}
+{27}{Vous ne pouvez pas vous dÃ©barrasser d'un sortilÃ¨ge acceptÃ©.}
+{28}{Cette caractÃ©ristique ne peut pas Ãªtre rÃ©duite car sa valeur actuelle est nÃ©cessaire pour une compÃ©tence.}
+{29}{Votre niveau d'intelligence ne peut pas Ãªtre rÃ©duit car sa valeur actuelle est nÃ©cessaire pour un sortilÃ¨ge.}
+{30}{Vous n'avez pas le niveau requis pour acheter ce sortilÃ¨ge.}
+{31}{Votre niveau d'intelligence ne peut pas Ãªtre rÃ©duit car sa valeur actuelle est nÃ©cessaire pour une discipline technologique.}
 {32}{Vous devez d'abord augmenter votre force.}
-{33}{Vous devez d'abord augmenter votre dextérité.}
+{33}{Vous devez d'abord augmenter votre dextÃ©ritÃ©.}
 {34}{Vous devez d'abord augmenter votre constitution.}
-{35}{Vous devez d'abord augmenter votre beauté.}
-{36}{Vous devez d'abord augmenter votre volonté.}
+{35}{Vous devez d'abord augmenter votre beautÃ©.}
+{36}{Vous devez d'abord augmenter votre volontÃ©.}
 {37}{Vous devez d'abord augmenter votre perception.}
 {38}{Vous devez d'abord augmenter votre charisme.}
-{39}{Votre volonté ne peut pas être réduite car sa valeur actuelle est nécessaire pour un sortilège.}
+{39}{Votre volontÃ© ne peut pas Ãªtre rÃ©duite car sa valeur actuelle est nÃ©cessaire pour un sortilÃ¨ge.}
 {40}{Fatigue}
-{41}{Quête}
+{41}{QuÃªte}
 {42}{seconde}
 {43}{secondes}
 {44}{Niveau minimal}
@@ -48,81 +48,81 @@
 Apparence du personnage.}
 {101}{Infos sur le personnage
 Informations personnelles de base.}
-{102}{Alignomètre
-Alignement de votre personnage qui mesure si vous penchez plutôt vers le bien ou le mal.}
+{102}{AlignomÃ¨tre
+Alignement de votre personnage qui mesure si vous penchez plutÃ´t vers le bien ou le mal.}
 {103}{Points disponibles
-Points disponibles à répartir pour faire progresser votre personnage. Vous gagnez un point à chaque fois que vous franchissez un niveau.}
+Points disponibles Ã  rÃ©partir pour faire progresser votre personnage. Vous gagnez un point Ã  chaque fois que vous franchissez un niveau.}
 {104}{Niveau
-Niveau actuel de votre personnage. Les points d'expérience que vous gagnez au cours du jeu permettent de gagner des niveaux et d'obtenir des points supplémentaires pour progresser.}
-{105}{Points d'expérience requis
-Nombre de points d'expérience requis pour passer au niveau suivant.}
-{106}{Santé
-Les dégâts vous feront perdre des points de vie ; vous mourrez lorsque vous atteindrez 0 point de vie. La santé dépend de la force et de la volonté.}
+Niveau actuel de votre personnage. Les points d'expÃ©rience que vous gagnez au cours du jeu permettent de gagner des niveaux et d'obtenir des points supplÃ©mentaires pour progresser.}
+{105}{Points d'expÃ©rience requis
+Nombre de points d'expÃ©rience requis pour passer au niveau suivant.}
+{106}{SantÃ©
+Les dÃ©gÃ¢ts vous feront perdre des points de vie ; vous mourrez lorsque vous atteindrez 0 point de vie. La santÃ© dÃ©pend de la force et de la volontÃ©.}
 {107}{Fatigue
-Provoquée par l'utilisation de sortilèges, l'encombrement et certains types de dégâts, dépendante de la constitution et de la volonté ; l'épuisement total déclenche une syncope.}
-{108}{Magitechnomètre
-Cet appareil permet de mesurer votre penchant vis-à-vis de la magie ou de la technologie, selon que l'indicateur pointe vers le haut ou vers le bas.}
+ProvoquÃ©e par l'utilisation de sortilÃ¨ges, l'encombrement et certains types de dÃ©gÃ¢ts, dÃ©pendante de la constitution et de la volontÃ© ; l'Ã©puisement total dÃ©clenche une syncope.}
+{108}{MagitechnomÃ¨tre
+Cet appareil permet de mesurer votre penchant vis-Ã -vis de la magie ou de la technologie, selon que l'indicateur pointe vers le haut ou vers le bas.}
 {109}{Force
-La force, qui représente votre puissance physique, détermine les dégâts que vous pouvez infliger et subir. Une force minimale est requise pour utiliser les armes.}
+La force, qui reprÃ©sente votre puissance physique, dÃ©termine les dÃ©gÃ¢ts que vous pouvez infliger et subir. Une force minimale est requise pour utiliser les armes.}
 {110}{Constitution
-La constitution, qui représente votre endurance, détermine votre fatigue et votre résistance au poison ainsi qu'à certains sortilèges.}
-{111}{Dextérité
-La dextérité, qui représente vos facultés de coordination, est la caractéristique qui influe sur le plus grand nombre de compétences de base.}
-{112}{Beauté
-La beauté, qui représente votre apparence physique, détermine la réaction initiale des gens à l'égard de votre personnage.}
+La constitution, qui reprÃ©sente votre endurance, dÃ©termine votre fatigue et votre rÃ©sistance au poison ainsi qu'Ã  certains sortilÃ¨ges.}
+{111}{DextÃ©ritÃ©
+La dextÃ©ritÃ©, qui reprÃ©sente vos facultÃ©s de coordination, est la caractÃ©ristique qui influe sur le plus grand nombre de compÃ©tences de base.}
+{112}{BeautÃ©
+La beautÃ©, qui reprÃ©sente votre apparence physique, dÃ©termine la rÃ©action initiale des gens Ã  l'Ã©gard de votre personnage.}
 {113}{Intelligence
-L'intelligence, qui représente votre potentiel mental, a une incidence sur plusieurs compétences et limite vos connaissances en magie et en technologie.}
-{114}{Volonté
-La volonté détermine votre capacité à marchander et à utiliser des sortilèges et en partie votre résistance à l'effort, aux coups et à certains sortilèges.}
+L'intelligence, qui reprÃ©sente votre potentiel mental, a une incidence sur plusieurs compÃ©tences et limite vos connaissances en magie et en technologie.}
+{114}{VolontÃ©
+La volontÃ© dÃ©termine votre capacitÃ© Ã  marchander et Ã  utiliser des sortilÃ¨ges et en partie votre rÃ©sistance Ã  l'effort, aux coups et Ã  certains sortilÃ¨ges.}
 {115}{Perception
-La perception, qui représente votre capacité à percevoir votre environnement, a une incidence sur l'utilisation des armes de longue portée.}
+La perception, qui reprÃ©sente votre capacitÃ© Ã  percevoir votre environnement, a une incidence sur l'utilisation des armes de longue portÃ©e.}
 {116}{Charisme
-Le charisme, à savoir votre personnalité et votre charme, influe sur votre capacité à persuader les gens et à modifier leur réaction initiale à votre égard.}
-{117}{Caractéristiques dérivées
-Ce sont les caractéristiques dépendant de vos caractéristiques de base détaillées ci-dessus.  Elles peuvent également être modifiées par des sortilèges et des objets.}
+Le charisme, Ã  savoir votre personnalitÃ© et votre charme, influe sur votre capacitÃ© Ã  persuader les gens et Ã  modifier leur rÃ©action initiale Ã  votre Ã©gard.}
+{117}{CaractÃ©ristiques dÃ©rivÃ©es
+Ce sont les caractÃ©ristiques dÃ©pendant de vos caractÃ©ristiques de base dÃ©taillÃ©es ci-dessus.  Elles peuvent Ã©galement Ãªtre modifiÃ©es par des sortilÃ¨ges et des objets.}
 {118}{Charge
-Déterminée par la force, cette caractéristique représente l'équipement que vous pouvez transporter.}
-{119}{Bonus aux dégâts
-Déterminé par la force, il s'agit des dégâts supplémentaires que vous infligez dans les combats au corps à corps.}
+DÃ©terminÃ©e par la force, cette caractÃ©ristique reprÃ©sente l'Ã©quipement que vous pouvez transporter.}
+{119}{Bonus aux dÃ©gÃ¢ts
+DÃ©terminÃ© par la force, il s'agit des dÃ©gÃ¢ts supplÃ©mentaires que vous infligez dans les combats au corps Ã  corps.}
 {120}{Ajustement de classe d'armure
-Amélioration de votre classe d'armure, qui vous rend plus difficile à atteindre. Cette caractéristique est basée sur la dextérité.}
+AmÃ©lioration de votre classe d'armure, qui vous rend plus difficile Ã  atteindre. Cette caractÃ©ristique est basÃ©e sur la dextÃ©ritÃ©.}
 {121}{Vitesse
-Plus elle est élevée, plus votre personnage est rapide, y compris en attaque ; dépend de la dextérité et peut être modifiée par l'encombrement et le choix de l'arme.}
-{122}{Vitesse de guérison
-Basée sur la constitution, elle représente la rapidité avec laquelle vous récupérez vos points de vie.}
+Plus elle est Ã©levÃ©e, plus votre personnage est rapide, y compris en attaque ; dÃ©pend de la dextÃ©ritÃ© et peut Ãªtre modifiÃ©e par l'encombrement et le choix de l'arme.}
+{122}{Vitesse de guÃ©rison
+BasÃ©e sur la constitution, elle reprÃ©sente la rapiditÃ© avec laquelle vous rÃ©cupÃ©rez vos points de vie.}
 {123}{Purgation des toxines
-Rapidité avec laquelle vous métabolisez le poison pour en réduire les effets. Cette caractéristique est basée sur la constitution.}
-{124}{Réaction mondaine
-Ajustement à la réaction initiale qu'auront les gens envers vous. Ce modificateur de réaction se base sur la beauté.}
+RapiditÃ© avec laquelle vous mÃ©tabolisez le poison pour en rÃ©duire les effets. Cette caractÃ©ristique est basÃ©e sur la constitution.}
+{124}{RÃ©action mondaine
+Ajustement Ã  la rÃ©action initiale qu'auront les gens envers vous. Ce modificateur de rÃ©action se base sur la beautÃ©.}
 {125}{Compagnons possibles
-Nombre maximum de gens qui suivront votre personnage. Cette caractéristique est basée sur le charisme.}
-{126}{Résistance
-Vous commencez le jeu avec cinq types de résistance de base allant de 0 à 95 %. Les objets, vos antécédents, votre race et la magie peuvent modifier ces résistances.}
-{127}{Résistance aux dégâts
-Résistance générale aux dégâts infligés par des armes et aux attaques physiques.}
-{128}{Résistance aux sortilèges
-Résistance aux sortilèges et à leurs effets. Contrairement à la compétence en technologie, cette résistance n'a aucune incidence sur l'utilisation d'objets ou de sortilèges.}
-{129}{Résistance au feu
-Résistance aux dégâts causés par le feu et aux sortilèges de feu.}
-{130}{Résistance au poison
-Résistance aux dégâts provoqués par n'importe quel type de poison, qu'il soit naturel, artificiel ou surnaturel. Elle est modifiée par la constitution.}
-{131}{Résistance à l'électricité
-Résistance aux dégâts provoqués par l'électricité (ou la foudre) engendrée par la magie ou la technologie.}
-{132}{Compétences
-Ce bouton ouvre l'écran des compétences. Les compétences sont réparties en quatre groupes : combat, vol, sociabilité et technologie.}
+Nombre maximum de gens qui suivront votre personnage. Cette caractÃ©ristique est basÃ©e sur le charisme.}
+{126}{RÃ©sistance
+Vous commencez le jeu avec cinq types de rÃ©sistance de base allant de 0 Ã  95 %. Les objets, vos antÃ©cÃ©dents, votre race et la magie peuvent modifier ces rÃ©sistances.}
+{127}{RÃ©sistance aux dÃ©gÃ¢ts
+RÃ©sistance gÃ©nÃ©rale aux dÃ©gÃ¢ts infligÃ©s par des armes et aux attaques physiques.}
+{128}{RÃ©sistance aux sortilÃ¨ges
+RÃ©sistance aux sortilÃ¨ges et Ã  leurs effets. Contrairement Ã  la compÃ©tence en technologie, cette rÃ©sistance n'a aucune incidence sur l'utilisation d'objets ou de sortilÃ¨ges.}
+{129}{RÃ©sistance au feu
+RÃ©sistance aux dÃ©gÃ¢ts causÃ©s par le feu et aux sortilÃ¨ges de feu.}
+{130}{RÃ©sistance au poison
+RÃ©sistance aux dÃ©gÃ¢ts provoquÃ©s par n'importe quel type de poison, qu'il soit naturel, artificiel ou surnaturel. Elle est modifiÃ©e par la constitution.}
+{131}{RÃ©sistance Ã  l'Ã©lectricitÃ©
+RÃ©sistance aux dÃ©gÃ¢ts provoquÃ©s par l'Ã©lectricitÃ© (ou la foudre) engendrÃ©e par la magie ou la technologie.}
+{132}{CompÃ©tences
+Ce bouton ouvre l'Ã©cran des compÃ©tences. Les compÃ©tences sont rÃ©parties en quatre groupes : combat, vol, sociabilitÃ© et technologie.}
 {133}{Disciplines technologiques
-Ce bouton ouvre l'écran des disciplines technologiques. Il y a huit disciplines chacune divisée en 7 grades.}
+Ce bouton ouvre l'Ã©cran des disciplines technologiques. Il y a huit disciplines chacune divisÃ©e en 7 grades.}
 {134}{Arcanes
-Ce bouton ouvre l'écran des arcanes de la magie. Il existe 16 ensembles recelant chacun 5 sortilèges.}
-{135}{Compétences de combat
-Compétences de base utilisées pour attaquer et se défendre en combat.}
-{136}{Compétences de vol
-Il s'agit généralement des compétences utilisées par les voleurs, même si elles ne servent pas uniquement à des actions criminelles.}
-{137}{Compétences sociales
-Compétences utilisées avec les gens et dans le domaine social.}
-{138}{Compétences technologiques
-Compétences ayant trait à la technologie. Acquérir ces compétences augmentera votre aptitude en technologie.}
+Ce bouton ouvre l'Ã©cran des arcanes de la magie. Il existe 16 ensembles recelant chacun 5 sortilÃ¨ges.}
+{135}{CompÃ©tences de combat
+CompÃ©tences de base utilisÃ©es pour attaquer et se dÃ©fendre en combat.}
+{136}{CompÃ©tences de vol
+Il s'agit gÃ©nÃ©ralement des compÃ©tences utilisÃ©es par les voleurs, mÃªme si elles ne servent pas uniquement Ã  des actions criminelles.}
+{137}{CompÃ©tences sociales
+CompÃ©tences utilisÃ©es avec les gens et dans le domaine social.}
+{138}{CompÃ©tences technologiques
+CompÃ©tences ayant trait Ã  la technologie. AcquÃ©rir ces compÃ©tences augmentera votre aptitude en technologie.}
 {139}{Grade actuel
-Indique votre titre et votre niveau de maîtrise technologique et détermine ainsi quels genres de schématiques vous pouvez utiliser.}
-{140}{Modèles d'auto-progression
-Ce bouton ouvre l'écran des modèles d'auto-progression disponibles. Les modèles permettent de répartir automatiquement vos points de personnage.}
+Indique votre titre et votre niveau de maÃ®trise technologique et dÃ©termine ainsi quels genres de schÃ©matiques vous pouvez utiliser.}
+{140}{ModÃ¨les d'auto-progression
+Ce bouton ouvre l'Ã©cran des modÃ¨les d'auto-progression disponibles. Les modÃ¨les permettent de rÃ©partir automatiquement vos points de personnage.}

@@ -1,78 +1,78 @@
 // Game reputations start at 1000
 
-{1000}{Exemple de réputation.}
-{1001}{Membre de la Confrérie secrète. Vous pouvez acheter des biens au marché noir, obtenir des informations gratuites et effectuer des missions que les autres membres vous confient.}
-{1002}{Membre du clan Mauge. Le clan Pilchard vous est très hostile et il y a de grandes chances que ses membres vous attaquent s'ils vous voient.}
-{1003}{Membre du clan Pilchard. Le clan Mauge vous est très hostile et il y a de grandes chances que ses membres vous attaquent s'ils vous voient.}
-{1004}{Adversaire du clan Mauge. Les membres du clan Mauge s'en prendront à vous dès qu'ils vous apercevront.}
-{1005}{Maître guérisseur. Comme vous avez suivi l'entraînement de Kal-N'driel à Qintarra, vous suscitez respect et admiration et un regard favorable dans les autres grandes cités.}
-{1006}{Assassin de Kal-N'driel, Maître guérisseur. Cet acte d'infamie vous vaut la haine de tout un chacun à Qintarra.}
-{1007}{Assassin de la belle Clarissa Shalmo, Maître du lancer de Caladon. Vous vous êtes attiré les foudres des gardes de Caladon.}
-{1008}{Satyre de Tarante. Votre passé d'exhibitionniste à Tarante vous vaut le mépris de l'ensemble de ses habitants.} 
-{1009}{Redevable à Gurin Hersepierre. Vous devez 5000 pièces d'or à Gurin Hersepierre pour des dettes de jeu.}
-{1010}{Parasite. Vous n'avez pas honoré votre dette de jeu auprès de Gurin Hersepierre.}
-{1011}{Coupable de trahison envers Gilbert Bastien. Vous trouverez les habitants de Tarante bien moins amicaux avec vous qu'ils ont pu l'être auparavant.}
-{1012}{Maître archer. Votre talent dans cette discipline est sans pareil.}
-{1013}{Maître de l'esquive. Vous avez suivi un entraînement auprès d'Adam Chambre pour accéder à ce statut.}
-{1014}{Maître du corps à corps. Votre talent au combat en corps à corps est époustouflant.}
-{1015}{Maître du lancer. L'entraînement que vous avez suivi auprès de Clarissa Shalmo vous a permis d'acquérir la maîtrise de cet art.}
-{1016}{Maître du jeu d'Arcanum.}
-{1017}{Maître du marchandage. Vos négociations avec Jules Michel Morat vous ont valu ce titre.}
-{1018}{Maître en persuasion. Votre éloquence et votre diplomatie sont légendaires.}
-{1019}{Maître de la réparation. Les objets technologiques n'ont pas de secret pour vous.}
-{1020}{Maître des armes à feu. Votre maîtrise des armes à feu est sans égale.}
-{1021}{Maître serrurier. Les serrures n'ont aucun secret pour vous et tout Arcanum le sait.}
-{1022}{Maître de la détection de pièges. Cette réputation vous est acquise depuis que vous avez survécu à l'entraînement de Daniel McPherson.}
-{1023}{Adversaire de Qintarra. Vous avez déclenché le courroux de tous les elfes de Qintarra.}
-{1024}{Favorable à la Main de Moloch.}
-{1025}{Bourreau d'Eaux Dormantes. Vous verrez que la plupart des habitants des grandes villes d'Arcanum ne vous apprécient guère.}
-{1026}{Maître des arcanes du Déplacement. Tous les sortilèges de cette catégorie d'arcanes nécessitent désormais moitié moins d'effort.}
-{1027}{Maître des arcanes de la Divination. Tous les sortilèges de cette catégorie d'arcanes nécessitent désormais moitié moins d'effort.}
-{1028}{Maître des arcanes de l'Air. Tous les sortilèges de cette catégorie d'arcanes nécessitent désormais moitié moins d'effort.}
-{1029}{Maître des arcanes de la Terre. Tous les sortilèges de cette catégorie d'arcanes nécessitent désormais moitié moins d'effort.}
-{1030}{Maître des arcanes du Feu. Tous les sortilèges de cette catégorie d'arcanes nécessitent désormais moitié moins d'effort.}
-{1031}{Maître des arcanes de l'Eau. Tous les sortilèges de cette catégorie d'arcanes nécessitent désormais moitié moins d'effort.}
-{1032}{Maître des arcanes de l'Energie. Tous les sortilèges de cette catégorie d'arcanes nécessitent désormais moitié moins d'effort.}
-{1033}{Maître des arcanes du Mental. Tous les sortilèges de cette catégorie d'arcanes nécessitent désormais moitié moins d'effort.}
-{1034}{Maître des arcanes du Méta. Tous les sortilèges de cette catégorie d'arcanes nécessitent désormais moitié moins d'effort.}
-{1035}{Maître des arcanes de la Transformation. Tous les sortilèges de cette catégorie d'arcanes nécessitent désormais moitié moins d'effort.}
-{1036}{Maître des arcanes de la Nature. Tous les sortilèges de cette catégorie d'arcanes nécessitent désormais moitié moins d'effort.}
-{1037}{Maître des arcanes de la Nécromancie Noire. Tous les sortilèges de cette catégorie d'arcanes nécessitent désormais moitié moins d'effort.}
-{1038}{Maître des arcanes de la Nécromancie Blanche. Tous les sortilèges de cette catégorie d'arcanes nécessitent désormais moitié moins d'effort.}
-{1039}{Maître des arcanes de l'Illusion. Tous les sortilèges de cette catégorie d'arcanes nécessitent désormais moitié moins d'effort.}
-{1040}{Maître des arcanes de l'Invocation. Tous les sortilèges de cette catégorie d'arcanes nécessitent désormais moitié moins d'effort.}
-{1041}{Maître des arcanes du Temporel. Tous les sortilèges de cette catégorie d'arcanes nécessitent désormais moitié moins d'effort.}
-{1042}{Titan de l'arène sur l'Ile du Désespoir. En les terrassant tous, vous avez démontré votre supériorité sur les guerriers de l'arène.}
-{1043}{Pierre d'angle des soulèvements orques. Les villes de Tarante et de Caladon vous sont désormais hostiles.. Peut-être avez-vous besoin d'armes supplémentaires.} 
-{1044}{Diplomate honoraire à Tarante. Grâce à vos talents de négociation, vous avez réussi à faire entrer Caladon dans le Royaume-Unifié, ce qui vous vaut la reconnaissance des citoyens de Tarante.}
-{1045}{Adversaire de Tulla. Vous avez déclenché le courroux de tous les citoyens de Tulla.}
+{1000}{Exemple de rÃ©putation.}
+{1001}{Membre de la ConfrÃ©rie secrÃ¨te. Vous pouvez acheter des biens au marchÃ© noir, obtenir des informations gratuites et effectuer des missions que les autres membres vous confient.}
+{1002}{Membre du clan Mauge. Le clan Pilchard vous est trÃ¨s hostile et il y a de grandes chances que ses membres vous attaquent s'ils vous voient.}
+{1003}{Membre du clan Pilchard. Le clan Mauge vous est trÃ¨s hostile et il y a de grandes chances que ses membres vous attaquent s'ils vous voient.}
+{1004}{Adversaire du clan Mauge. Les membres du clan Mauge s'en prendront Ã  vous dÃ¨s qu'ils vous apercevront.}
+{1005}{MaÃ®tre guÃ©risseur. Comme vous avez suivi l'entraÃ®nement de Kal-N'driel Ã  Qintarra, vous suscitez respect et admiration et un regard favorable dans les autres grandes citÃ©s.}
+{1006}{Assassin de Kal-N'driel, MaÃ®tre guÃ©risseur. Cet acte d'infamie vous vaut la haine de tout un chacun Ã  Qintarra.}
+{1007}{Assassin de la belle Clarissa Shalmo, MaÃ®tre du lancer de Caladon. Vous vous Ãªtes attirÃ© les foudres des gardes de Caladon.}
+{1008}{Satyre de Tarante. Votre passÃ© d'exhibitionniste Ã  Tarante vous vaut le mÃ©pris de l'ensemble de ses habitants.} 
+{1009}{Redevable Ã  Gurin Hersepierre. Vous devez 5000 piÃ¨ces d'or Ã  Gurin Hersepierre pour des dettes de jeu.}
+{1010}{Parasite. Vous n'avez pas honorÃ© votre dette de jeu auprÃ¨s de Gurin Hersepierre.}
+{1011}{Coupable de trahison envers Gilbert Bastien. Vous trouverez les habitants de Tarante bien moins amicaux avec vous qu'ils ont pu l'Ãªtre auparavant.}
+{1012}{MaÃ®tre archer. Votre talent dans cette discipline est sans pareil.}
+{1013}{MaÃ®tre de l'esquive. Vous avez suivi un entraÃ®nement auprÃ¨s d'Adam Chambre pour accÃ©der Ã  ce statut.}
+{1014}{MaÃ®tre du corps Ã  corps. Votre talent au combat en corps Ã  corps est Ã©poustouflant.}
+{1015}{MaÃ®tre du lancer. L'entraÃ®nement que vous avez suivi auprÃ¨s de Clarissa Shalmo vous a permis d'acquÃ©rir la maÃ®trise de cet art.}
+{1016}{MaÃ®tre du jeu d'Arcanum.}
+{1017}{MaÃ®tre du marchandage. Vos nÃ©gociations avec Jules Michel Morat vous ont valu ce titre.}
+{1018}{MaÃ®tre en persuasion. Votre Ã©loquence et votre diplomatie sont lÃ©gendaires.}
+{1019}{MaÃ®tre de la rÃ©paration. Les objets technologiques n'ont pas de secret pour vous.}
+{1020}{MaÃ®tre des armes Ã  feu. Votre maÃ®trise des armes Ã  feu est sans Ã©gale.}
+{1021}{MaÃ®tre serrurier. Les serrures n'ont aucun secret pour vous et tout Arcanum le sait.}
+{1022}{MaÃ®tre de la dÃ©tection de piÃ¨ges. Cette rÃ©putation vous est acquise depuis que vous avez survÃ©cu Ã  l'entraÃ®nement de Daniel McPherson.}
+{1023}{Adversaire de Qintarra. Vous avez dÃ©clenchÃ© le courroux de tous les elfes de Qintarra.}
+{1024}{Favorable Ã  la Main de Moloch.}
+{1025}{Bourreau d'Eaux Dormantes. Vous verrez que la plupart des habitants des grandes villes d'Arcanum ne vous apprÃ©cient guÃ¨re.}
+{1026}{MaÃ®tre des arcanes du DÃ©placement. Tous les sortilÃ¨ges de cette catÃ©gorie d'arcanes nÃ©cessitent dÃ©sormais moitiÃ© moins d'effort.}
+{1027}{MaÃ®tre des arcanes de la Divination. Tous les sortilÃ¨ges de cette catÃ©gorie d'arcanes nÃ©cessitent dÃ©sormais moitiÃ© moins d'effort.}
+{1028}{MaÃ®tre des arcanes de l'Air. Tous les sortilÃ¨ges de cette catÃ©gorie d'arcanes nÃ©cessitent dÃ©sormais moitiÃ© moins d'effort.}
+{1029}{MaÃ®tre des arcanes de la Terre. Tous les sortilÃ¨ges de cette catÃ©gorie d'arcanes nÃ©cessitent dÃ©sormais moitiÃ© moins d'effort.}
+{1030}{MaÃ®tre des arcanes du Feu. Tous les sortilÃ¨ges de cette catÃ©gorie d'arcanes nÃ©cessitent dÃ©sormais moitiÃ© moins d'effort.}
+{1031}{MaÃ®tre des arcanes de l'Eau. Tous les sortilÃ¨ges de cette catÃ©gorie d'arcanes nÃ©cessitent dÃ©sormais moitiÃ© moins d'effort.}
+{1032}{MaÃ®tre des arcanes de l'Energie. Tous les sortilÃ¨ges de cette catÃ©gorie d'arcanes nÃ©cessitent dÃ©sormais moitiÃ© moins d'effort.}
+{1033}{MaÃ®tre des arcanes du Mental. Tous les sortilÃ¨ges de cette catÃ©gorie d'arcanes nÃ©cessitent dÃ©sormais moitiÃ© moins d'effort.}
+{1034}{MaÃ®tre des arcanes du MÃ©ta. Tous les sortilÃ¨ges de cette catÃ©gorie d'arcanes nÃ©cessitent dÃ©sormais moitiÃ© moins d'effort.}
+{1035}{MaÃ®tre des arcanes de la Transformation. Tous les sortilÃ¨ges de cette catÃ©gorie d'arcanes nÃ©cessitent dÃ©sormais moitiÃ© moins d'effort.}
+{1036}{MaÃ®tre des arcanes de la Nature. Tous les sortilÃ¨ges de cette catÃ©gorie d'arcanes nÃ©cessitent dÃ©sormais moitiÃ© moins d'effort.}
+{1037}{MaÃ®tre des arcanes de la NÃ©cromancie Noire. Tous les sortilÃ¨ges de cette catÃ©gorie d'arcanes nÃ©cessitent dÃ©sormais moitiÃ© moins d'effort.}
+{1038}{MaÃ®tre des arcanes de la NÃ©cromancie Blanche. Tous les sortilÃ¨ges de cette catÃ©gorie d'arcanes nÃ©cessitent dÃ©sormais moitiÃ© moins d'effort.}
+{1039}{MaÃ®tre des arcanes de l'Illusion. Tous les sortilÃ¨ges de cette catÃ©gorie d'arcanes nÃ©cessitent dÃ©sormais moitiÃ© moins d'effort.}
+{1040}{MaÃ®tre des arcanes de l'Invocation. Tous les sortilÃ¨ges de cette catÃ©gorie d'arcanes nÃ©cessitent dÃ©sormais moitiÃ© moins d'effort.}
+{1041}{MaÃ®tre des arcanes du Temporel. Tous les sortilÃ¨ges de cette catÃ©gorie d'arcanes nÃ©cessitent dÃ©sormais moitiÃ© moins d'effort.}
+{1042}{Titan de l'arÃ¨ne sur l'Ile du DÃ©sespoir. En les terrassant tous, vous avez dÃ©montrÃ© votre supÃ©rioritÃ© sur les guerriers de l'arÃ¨ne.}
+{1043}{Pierre d'angle des soulÃ¨vements orques. Les villes de Tarante et de Caladon vous sont dÃ©sormais hostiles.. Peut-Ãªtre avez-vous besoin d'armes supplÃ©mentaires.} 
+{1044}{Diplomate honoraire Ã  Tarante. GrÃ¢ce Ã  vos talents de nÃ©gociation, vous avez rÃ©ussi Ã  faire entrer Caladon dans le Royaume-UnifiÃ©, ce qui vous vaut la reconnaissance des citoyens de Tarante.}
+{1045}{Adversaire de Tulla. Vous avez dÃ©clenchÃ© le courroux de tous les citoyens de Tulla.}
 {1046}{Adversaire de T'sen-Ang. Si vous vous aventurez de nouveau dans T'sen-Ang, votre vie sera en danger.}
-{1047}{Ange gardien d'Elisa Pionnier. Les habitants de Tristes Collines vous aiment bien depuis que vous avez libéré le fantôme d'Elisa Pionnier.}
-{1048}{Responsable de la destruction de l'araignée d'effroi de cristal. Les membres du Clan de la Roue vous vénèrent depuis que vous avez tué l'araignée d'effroi de cristal.}
-{1049}{Personnalité éminente de Tristes Collines. La gratitude des habitants de Tristes collines vous est acquise depuis que vous avez aidé le Docteur Robert à arrêter les braqueurs de banque.}
-{1050}{Hors-la-loi de Tristes Collines. Tous les habitants de Tristes Collines veulent vous tuer pour avoir dévalisé leur banque.}
-{1051}{Indemne après l'accident du Zéphyr. Depuis que vous avez vendu votre histoire au Tarantien, il semble que les gens vous reconnaissent dans la rue, pour le meilleur ou pour le pire.}
-{1052}{Bourreau de l'éventreur de Whytechurch. Les habitants de Caladon vous apprécient depuis que vous avez débarrassé la ville de cet assassin sanguinaire.}
-{1053}{Ange gardien de Thorvald. Parce que vous avez ramené Thorvald sain et sauf dans son clan, les nains du Clan de la Roue se sont mis à vous apprécier.}
-{1054}{Personnalité éminente du Clan de la Roue. Comme vous avez réussi à convaincre Loghaire de reprendre le pouvoir, les membres du Clan de la Roue vous apprécient beaucoup.}
-{1055}{Assassin du Roi Farad. En tant qu'assassin du roi bien aimé de Caladon, vous vous exposez à de graves représailles si vous osez y retourner.}
-{1056}{Foudre d'éloquence de Cendrebourg. Grâce à vos talents dans ce domaine, qui les ont aidés  à  finalement édifier leur monument, les habitants de Cendrebourg vous aiment beaucoup.}
-{1057}{Bandit de Tristes Collines. Depuis que vous avez tenté à maintes reprises de voler les marchands de Tristes Collines, ces derniers et les gardes vous ont à l'oeil.}
-{1058}{Bandit de Tarante. Depuis que vous avez tenté à maintes reprises de voler les marchands de Tarante, ces derniers et les gardes vous ont à l'oeil.}
-{1059}{Bandit de Cendrebourg. Depuis que vous avez tenté à maintes reprises de voler les marchands de Cendrebourg, ces derniers et les gardes vous ont à l'oeil.}
-{1060}{Bandit de Racine Noire. Depuis que vous avez tenté à maintes reprises de voler les marchands de Racine Noire, ces derniers et les gardes vous ont à l'oeil.}
-{1061}{Bandit de Caladon. Depuis que vous avez tenté à maintes reprises de voler les marchands de Caladon, ces derniers et les gardes vous ont à l'oeil.}
-{1062}{Adversaire de Tristes Collines. Comme vous avez tué de sang-froid des gardes et des citoyens de Tristes Collines, on vous attaquera dès que vous oserez y retourner.}
-{1063}{Adversaire de Tarante. Comme vous avez tué de sang-froid des gardes et des citoyens de Tarante, on vous attaquera dès que vous oserez y retourner.}
-{1064}{Adversaire de Cendrebourg. Comme vous avez tué de sang-froid des gardes et des citoyens de Cendrebourg, on vous attaquera dès que vous oserez y retourner.}
-{1065}{Adversaire de Racine Noire. Comme vous avez tué de sang-froid des gardes et des citoyens de Racine Noire, on vous attaquera dès que vous oserez y retourner.}
-{1066}{Adversaire de Caladon. Comme vous avez tué de sang-froid des gardes et des citoyens de Caladon, on vous attaquera dès que vous oserez y retourner.}
-{1067}{Adversaire de Dernholm. Comme vous avez tué de sang-froid des gardes et des citoyens de Dernholm, on vous attaquera dès que vous oserez y retourner.}
-{1068}{Complice de Kerghan. Comme vous avez rejoint Kerghan, vous suscitez le mépris de tout un chacun.}
-{1069}{Propriétaire du manoir de Bastien. Depuis que vous avez acquis la célèbre demeure de Bastien, les habitants de Tarante vous respectent davantage.}
-{1070}{Anti-esclavagiste. Comme vous avez tué T'val Nor et rompu le sortilège qui asservissait Maug Malmène et les demi-ogres de T'sen-Ang, vous avez gagné leur amitié et suscité la haine de T'sen-Ang.}
+{1047}{Ange gardien d'Elisa Pionnier. Les habitants de Tristes Collines vous aiment bien depuis que vous avez libÃ©rÃ© le fantÃ´me d'Elisa Pionnier.}
+{1048}{Responsable de la destruction de l'araignÃ©e d'effroi de cristal. Les membres du Clan de la Roue vous vÃ©nÃ¨rent depuis que vous avez tuÃ© l'araignÃ©e d'effroi de cristal.}
+{1049}{PersonnalitÃ© Ã©minente de Tristes Collines. La gratitude des habitants de Tristes collines vous est acquise depuis que vous avez aidÃ© le Docteur Robert Ã  arrÃªter les braqueurs de banque.}
+{1050}{Hors-la-loi de Tristes Collines. Tous les habitants de Tristes Collines veulent vous tuer pour avoir dÃ©valisÃ© leur banque.}
+{1051}{Indemne aprÃ¨s l'accident du ZÃ©phyr. Depuis que vous avez vendu votre histoire au Tarantien, il semble que les gens vous reconnaissent dans la rue, pour le meilleur ou pour le pire.}
+{1052}{Bourreau de l'Ã©ventreur de Whytechurch. Les habitants de Caladon vous apprÃ©cient depuis que vous avez dÃ©barrassÃ© la ville de cet assassin sanguinaire.}
+{1053}{Ange gardien de Thorvald. Parce que vous avez ramenÃ© Thorvald sain et sauf dans son clan, les nains du Clan de la Roue se sont mis Ã  vous apprÃ©cier.}
+{1054}{PersonnalitÃ© Ã©minente du Clan de la Roue. Comme vous avez rÃ©ussi Ã  convaincre Loghaire de reprendre le pouvoir, les membres du Clan de la Roue vous apprÃ©cient beaucoup.}
+{1055}{Assassin du Roi Farad. En tant qu'assassin du roi bien aimÃ© de Caladon, vous vous exposez Ã  de graves reprÃ©sailles si vous osez y retourner.}
+{1056}{Foudre d'Ã©loquence de Cendrebourg. GrÃ¢ce Ã  vos talents dans ce domaine, qui les ont aidÃ©s  Ã   finalement Ã©difier leur monument, les habitants de Cendrebourg vous aiment beaucoup.}
+{1057}{Bandit de Tristes Collines. Depuis que vous avez tentÃ© Ã  maintes reprises de voler les marchands de Tristes Collines, ces derniers et les gardes vous ont Ã  l'oeil.}
+{1058}{Bandit de Tarante. Depuis que vous avez tentÃ© Ã  maintes reprises de voler les marchands de Tarante, ces derniers et les gardes vous ont Ã  l'oeil.}
+{1059}{Bandit de Cendrebourg. Depuis que vous avez tentÃ© Ã  maintes reprises de voler les marchands de Cendrebourg, ces derniers et les gardes vous ont Ã  l'oeil.}
+{1060}{Bandit de Racine Noire. Depuis que vous avez tentÃ© Ã  maintes reprises de voler les marchands de Racine Noire, ces derniers et les gardes vous ont Ã  l'oeil.}
+{1061}{Bandit de Caladon. Depuis que vous avez tentÃ© Ã  maintes reprises de voler les marchands de Caladon, ces derniers et les gardes vous ont Ã  l'oeil.}
+{1062}{Adversaire de Tristes Collines. Comme vous avez tuÃ© de sang-froid des gardes et des citoyens de Tristes Collines, on vous attaquera dÃ¨s que vous oserez y retourner.}
+{1063}{Adversaire de Tarante. Comme vous avez tuÃ© de sang-froid des gardes et des citoyens de Tarante, on vous attaquera dÃ¨s que vous oserez y retourner.}
+{1064}{Adversaire de Cendrebourg. Comme vous avez tuÃ© de sang-froid des gardes et des citoyens de Cendrebourg, on vous attaquera dÃ¨s que vous oserez y retourner.}
+{1065}{Adversaire de Racine Noire. Comme vous avez tuÃ© de sang-froid des gardes et des citoyens de Racine Noire, on vous attaquera dÃ¨s que vous oserez y retourner.}
+{1066}{Adversaire de Caladon. Comme vous avez tuÃ© de sang-froid des gardes et des citoyens de Caladon, on vous attaquera dÃ¨s que vous oserez y retourner.}
+{1067}{Adversaire de Dernholm. Comme vous avez tuÃ© de sang-froid des gardes et des citoyens de Dernholm, on vous attaquera dÃ¨s que vous oserez y retourner.}
+{1068}{Complice de Kerghan. Comme vous avez rejoint Kerghan, vous suscitez le mÃ©pris de tout un chacun.}
+{1069}{PropriÃ©taire du manoir de Bastien. Depuis que vous avez acquis la cÃ©lÃ¨bre demeure de Bastien, les habitants de Tarante vous respectent davantage.}
+{1070}{Anti-esclavagiste. Comme vous avez tuÃ© T'val Nor et rompu le sortilÃ¨ge qui asservissait Maug MalmÃ¨ne et les demi-ogres de T'sen-Ang, vous avez gagnÃ© leur amitiÃ© et suscitÃ© la haine de T'sen-Ang.}
 {1071}{Vainqueur du jeu ancestral.}
-{1072}{Ennemi du Clan de la Roue. En reconnaissant être l'auteur du meurtre de Loghaire Pierrefoudre, vous avez déclenché le courroux de tous les nains du Clan de la Roue.}
-{1073}{Intercesseur hors pair. Comme vous avez réussi à convaincre Kerghan d'abandonner son plan diabolique, vous devenez l'intercesseur le plus talentueux de toute l'histoire d'Arcanum.}
-{1074}{Partenaire d'une noble dame. Comme Dame Druella a rejoint vos troupes, vous jouissez temporairement d'une beauté, d'un charisme et d'une persuasion accrus vis-à-vis des autres.}
-{1075}{Coupable de trahison envers Magnus Poing d'Argile. Comme vous avez trahi l'amitié de Magnus Poing d'Argile, vous avez déclenché son courroux.}
+{1072}{Ennemi du Clan de la Roue. En reconnaissant Ãªtre l'auteur du meurtre de Loghaire Pierrefoudre, vous avez dÃ©clenchÃ© le courroux de tous les nains du Clan de la Roue.}
+{1073}{Intercesseur hors pair. Comme vous avez rÃ©ussi Ã  convaincre Kerghan d'abandonner son plan diabolique, vous devenez l'intercesseur le plus talentueux de toute l'histoire d'Arcanum.}
+{1074}{Partenaire d'une noble dame. Comme Dame Druella a rejoint vos troupes, vous jouissez temporairement d'une beautÃ©, d'un charisme et d'une persuasion accrus vis-Ã -vis des autres.}
+{1075}{Coupable de trahison envers Magnus Poing d'Argile. Comme vous avez trahi l'amitiÃ© de Magnus Poing d'Argile, vous avez dÃ©clenchÃ© son courroux.}

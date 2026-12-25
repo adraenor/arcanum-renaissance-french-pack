@@ -1,33 +1,33 @@
-{1}{Bonjour, monsieur. Auriez-vous quelques instants à me consacrer ?}{Bonjour, madame. Auriez-vous quelques instants à me consacrer ?}{}{}{}{}
+{1}{Bonjour, monsieur. Auriez-vous quelques instants Ã  me consacrer ?}{Bonjour, madame. Auriez-vous quelques instants Ã  me consacrer ?}{}{}{}{}
 {2}{Bien entendu...}{}{5}{}{5}{}
-{3}{Non... Je dois me rendre sur-le-champ à la Chambre du Conseil...}{}{5}{}{9}{}
+{3}{Non... Je dois me rendre sur-le-champ Ã  la Chambre du Conseil...}{}{5}{}{9}{}
 {4}{}{}{}{}{}{}
-{5}{[Il esquisse un large sourire, découvrant des dents d'une blancheur immaculée.] Votre réputation vous précède, monsieur. Nous avons beaucoup entendu parler de vos talents et de votre discernement. Je représente le Comité pour la recherche technologique ici à Caladon...}{[Il esquisse un large sourire, découvrant des dents d'une blancheur immaculée.] Votre réputation vous précède, madame. Nous avons beaucoup entendu parler de vos talents et de votre discernement. Je représente le Comité pour la recherche technologique ici à Caladon...}{}{}{}{}
+{5}{[Il esquisse un large sourire, dÃ©couvrant des dents d'une blancheur immaculÃ©e.] Votre rÃ©putation vous prÃ©cÃ¨de, monsieur. Nous avons beaucoup entendu parler de vos talents et de votre discernement. Je reprÃ©sente le ComitÃ© pour la recherche technologique ici Ã  Caladon...}{[Il esquisse un large sourire, dÃ©couvrant des dents d'une blancheur immaculÃ©e.] Votre rÃ©putation vous prÃ©cÃ¨de, madame. Nous avons beaucoup entendu parler de vos talents et de votre discernement. Je reprÃ©sente le ComitÃ© pour la recherche technologique ici Ã  Caladon...}{}{}{}{}
 {6}{Merci pour le compliment. En quoi puis-je vous aider ?}{}{5}{ta 41}{19}{}
 {7}{Merci pour le compliment. En quoi puis-je vous aider ?}{}{5}{ta -40}{16}{}
 {8}{}{}{}{}{}{}
-{9}{Vous êtes sûr, monsieur ?  Je suis persuadé que cette conversation vous aurait apporté autant de bénéfices qu'à moi...}{Vous êtes sûre, madame ?  Je suis persuadé que cette conversation vous aurait apporté autant de bénéfices qu'à moi...}{}{}{}{}
+{9}{Vous Ãªtes sÃ»r, monsieur ?  Je suis persuadÃ© que cette conversation vous aurait apportÃ© autant de bÃ©nÃ©fices qu'Ã  moi...}{Vous Ãªtes sÃ»re, madame ?  Je suis persuadÃ© que cette conversation vous aurait apportÃ© autant de bÃ©nÃ©fices qu'Ã  moi...}{}{}{}{}
 {10}{Fort bien, j'accepte de vous accorder quelques minutes...}{}{5}{}{5}{}
 {11}{Je n'en doute pas un seul instant. Il faut que j'y aille...}{}{5}{}{13}{}
 {12}{}{}{}{}{}{}
-{13}{Je ne voulais pas vous offenser, monsieur ! Je ne vous retiendrai pas plus longtemps. Mais si vous souhaitez que nous reprenions cette conversation avant le début de la séance à la Chambre, vous savez où me trouver...}{Je ne voulais pas vous offenser, madame ! Je ne vous retiendrai pas plus longtemps. Mais si vous souhaitez que nous reprenions cette conversation avant le début de la séance à la Chambre, vous savez où me trouver...}{}{}{}{}
+{13}{Je ne voulais pas vous offenser, monsieur ! Je ne vous retiendrai pas plus longtemps. Mais si vous souhaitez que nous reprenions cette conversation avant le dÃ©but de la sÃ©ance Ã  la Chambre, vous savez oÃ¹ me trouver...}{Je ne voulais pas vous offenser, madame ! Je ne vous retiendrai pas plus longtemps. Mais si vous souhaitez que nous reprenions cette conversation avant le dÃ©but de la sÃ©ance Ã  la Chambre, vous savez oÃ¹ me trouver...}{}{}{}{}
 {14}{}{}{}{}{}{}
 {15}{}{}{}{}{}{}
-{16}{[L'homme sort un petit appareil des profondeurs de sa veste et l'agite devant vous.] Oh... Je vous pensais davantage... versé dans la technologie... mais je vois que tel n'est pas le cas. Je ne pense pas que nous ayons grand-chose à nous dire, monsieur. Bonne journée...}{[L'homme sort un petit appareil des profondeurs de sa veste et l'agite devant vous.] Oh... Je vous pensais davantage... versée dans la technologie... mais je vois que tel n'est pas le cas. Je ne pense pas que nous ayons grand-chose à nous dire, madame. Bonne journée...}{}{}{}{}
+{16}{[L'homme sort un petit appareil des profondeurs de sa veste et l'agite devant vous.] Oh... Je vous pensais davantage... versÃ© dans la technologie... mais je vois que tel n'est pas le cas. Je ne pense pas que nous ayons grand-chose Ã  nous dire, monsieur. Bonne journÃ©e...}{[L'homme sort un petit appareil des profondeurs de sa veste et l'agite devant vous.] Oh... Je vous pensais davantage... versÃ©e dans la technologie... mais je vois que tel n'est pas le cas. Je ne pense pas que nous ayons grand-chose Ã  nous dire, madame. Bonne journÃ©e...}{}{}{}{}
 {17}{E:}{}{5}{}{0}{lf2 1}
 {18}{}{}{}{}{}{}
-{19}{[L'homme sort un petit appareil des profondeurs de sa veste et l'agite devant vous.] Oui, oui... J'avais raison à votre sujet ! Vous êtes un vrai technologiste ! Nous avons besoin d'alliés comme vous dans les prochaines négociations...}{[L'homme sort un petit appareil des profondeurs de sa veste et l'agite devant vous.] Oui, oui... J'avais raison à votre sujet ! Vous êtes une vraie technologiste ! Nous avons besoin d'alliés comme vous dans les prochaines négociations...}{}{}{}{}
-{20}{Peut-être. Que voulez-vous dire, monsieur ?}{}{5}{}{22}{}
+{19}{[L'homme sort un petit appareil des profondeurs de sa veste et l'agite devant vous.] Oui, oui... J'avais raison Ã  votre sujet ! Vous Ãªtes un vrai technologiste ! Nous avons besoin d'alliÃ©s comme vous dans les prochaines nÃ©gociations...}{[L'homme sort un petit appareil des profondeurs de sa veste et l'agite devant vous.] Oui, oui... J'avais raison Ã  votre sujet ! Vous Ãªtes une vraie technologiste ! Nous avons besoin d'alliÃ©s comme vous dans les prochaines nÃ©gociations...}{}{}{}{}
+{20}{Peut-Ãªtre. Que voulez-vous dire, monsieur ?}{}{5}{}{22}{}
 {21}{}{}{}{}{}{}
-{22}{Vous savez certainement que la société des Machines à vapeur Bastien souhaite établir son siège à Caladon. Nous pensons qu'une expansion sauvage de cette société risquerait de nuire aux entreprises de Caladon. Si vous parvenez à garantir que Les Machines à vapeur Bastien sont lourdement taxées ici à Caladon, nous sommes prêts à vous allouer une... bourse d'études... de 1200 pièces d'or...}{Vous savez certainement que la société des Machines à vapeur Bastien souhaite établir son siège à Caladon. Nous pensons qu'une expansion sauvage de cette société risquerait de nuire aux entreprises de Caladon. Si vous parvenez à garantir que Les Machines à vapeur Bastien sont lourdement taxées ici à Caladon, nous serions prêts à vous allouer une... bourse d'études... de 1200 pièces d'or...}{}{}{}{gf2233 1}
-{23}{Je vois. Je peux peut-être faire quelque chose pour vous...}{}{5}{}{}{lf1 1, fl 25}
+{22}{Vous savez certainement que la sociÃ©tÃ© des Machines Ã  vapeur Bastien souhaite Ã©tablir son siÃ¨ge Ã  Caladon. Nous pensons qu'une expansion sauvage de cette sociÃ©tÃ© risquerait de nuire aux entreprises de Caladon. Si vous parvenez Ã  garantir que Les Machines Ã  vapeur Bastien sont lourdement taxÃ©es ici Ã  Caladon, nous sommes prÃªts Ã  vous allouer une... bourse d'Ã©tudes... de 1200 piÃ¨ces d'or...}{Vous savez certainement que la sociÃ©tÃ© des Machines Ã  vapeur Bastien souhaite Ã©tablir son siÃ¨ge Ã  Caladon. Nous pensons qu'une expansion sauvage de cette sociÃ©tÃ© risquerait de nuire aux entreprises de Caladon. Si vous parvenez Ã  garantir que Les Machines Ã  vapeur Bastien sont lourdement taxÃ©es ici Ã  Caladon, nous serions prÃªts Ã  vous allouer une... bourse d'Ã©tudes... de 1200 piÃ¨ces d'or...}{}{}{}{gf2233 1}
+{23}{Je vois. Je peux peut-Ãªtre faire quelque chose pour vous...}{}{5}{}{}{lf1 1, fl 25}
 {24}{}{}{}{}{}{}
-{25}{Revenez me voir si vous arrivez à obtenir un accord signé...}{Revenez me voir si vous arrivez à obtenir un accord signé...}{}{}{}{}
+{25}{Revenez me voir si vous arrivez Ã  obtenir un accord signÃ©...}{Revenez me voir si vous arrivez Ã  obtenir un accord signÃ©...}{}{}{}{}
 {26}{}{}{}{}{}{}
-{27}{Ah ! Les négociations ont été un réel succès, et vous avez fait le bon choix en ce qui concerne Les Machines à vapeur Bastien ! Nous vous en sommes très reconnaissants. [Il vous tend un sac d'or.] Très reconnaissants, vraiment...}{Ah ! Les négociations ont été un réel succès, et vous avez fait le bon choix en ce qui concerne Les Machines à vapeur Bastien ! Nous vous en sommes très reconnaissants. [Il vous tend un sac d'or.] Très reconnaissants, vraiment...}{}{}{}{$$1200}
-{28}{Merci et bonne journée...}{}{5}{}{0}{lf3 1}
+{27}{Ah ! Les nÃ©gociations ont Ã©tÃ© un rÃ©el succÃ¨s, et vous avez fait le bon choix en ce qui concerne Les Machines Ã  vapeur Bastien ! Nous vous en sommes trÃ¨s reconnaissants. [Il vous tend un sac d'or.] TrÃ¨s reconnaissants, vraiment...}{Ah ! Les nÃ©gociations ont Ã©tÃ© un rÃ©el succÃ¨s, et vous avez fait le bon choix en ce qui concerne Les Machines Ã  vapeur Bastien ! Nous vous en sommes trÃ¨s reconnaissants. [Il vous tend un sac d'or.] TrÃ¨s reconnaissants, vraiment...}{}{}{}{$$1200}
+{28}{Merci et bonne journÃ©e...}{}{5}{}{0}{lf3 1}
 {29}{}{}{}{}{}{}
-{30}{Le Comité vous témoigne une gratitude infinie, monsieur !}{Le Comité vous témoigne une gratitude infinie, madame !}{}{}{}{}
+{30}{Le ComitÃ© vous tÃ©moigne une gratitude infinie, monsieur !}{Le ComitÃ© vous tÃ©moigne une gratitude infinie, madame !}{}{}{}{}
 {31}{}{}{}{}{}{}
-{32}{[L'homme s'applique à ignorer votre présence.]}{[L'homme s'applique à ignorer votre présence.]}{}{}{}{}
+{32}{[L'homme s'applique Ã  ignorer votre prÃ©sence.]}{[L'homme s'applique Ã  ignorer votre prÃ©sence.]}{}{}{}{}
 

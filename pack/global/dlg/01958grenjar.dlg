@@ -1,61 +1,61 @@
-{1}{Quelqu'un de l'autre côté est parvenu jusqu'ici !}{Quelqu'un de l'autre côté est parvenu jusqu'ici !}{}{}{}{ }
-{2}{Qui êtes-vous ?}{}{5}{}{10}{ }
-{3}{Vous être qui ?}{}{-4}{}{10}{ }
+{1}{Quelqu'un de l'autre cÃ´tÃ© est parvenu jusqu'ici !}{Quelqu'un de l'autre cÃ´tÃ© est parvenu jusqu'ici !}{}{}{}{ }
+{2}{Qui Ãªtes-vous ?}{}{5}{}{10}{ }
+{3}{Vous Ãªtre qui ?}{}{-4}{}{10}{ }
 {8}{Moi partir.}{}{-4}{}{0}{ }
 {9}{Je reviendrai plus tard.}{}{5}{}{0}{ }
 {10}{Je suis Grenjar Marteau d'Argent. Dites-moi, Stennar a-t-il pu vous joindre ?}{Je suis Grenjar Marteau d'Argent. Dites-moi, Stennar a-t-il pu vous joindre ?}{}{}{}{ }
 {11}{Oui, mais il est mort avant de pouvoir me dire quoi que ce soit.}{}{5}{}{20}{ }
 {12}{Lui mort.}{}{-4}{}{20}{ }
-{20}{Stennar. [Il lève les yeux au ciel.] Comment est-il mort ?}{Stennar. [Il lève les yeux au ciel.] Comment est-il mort ?}{}{}{}{ }
-{21}{Il a été victime d'un terrible accident de dirigeable.}{}{5}{}{30}{ }
+{20}{Stennar. [Il lÃ¨ve les yeux au ciel.] Comment est-il mort ?}{Stennar. [Il lÃ¨ve les yeux au ciel.] Comment est-il mort ?}{}{}{}{ }
+{21}{Il a Ã©tÃ© victime d'un terrible accident de dirigeable.}{}{5}{}{30}{ }
 {22}{Lui faire aarghhh. Puis lui plus respirer.}{}{-4}{}{130}{ }
 {30}{Un dirigeable ? Qu'est-ce que c'est ?}{Un dirigeable ? Qu'est-ce que c'est ?}{}{}{}{ }
-{31}{C'est un aéronef. Un bateau qui vole, suspendu à un énorme ballon.}{}{5}{}{40}{ }
+{31}{C'est un aÃ©ronef. Un bateau qui vole, suspendu Ã  un Ã©norme ballon.}{}{5}{}{40}{ }
 {40}{Quoi ? Je n'ai jamais entendu pareille idiotie ! Comment est-ce possible ?}{Quoi ? Je n'ai jamais entendu pareille idiotie ! Comment est-ce possible ?}{}{}{}{ }
-{41}{Le monde a beaucoup changé depuis que vous l'avez quitté.}{}{5}{}{50}{ }
-{50}{C'est sans doute dû à l'ingéniosité des nains et aux avancées technologiques !}{C'est sans doute dû à l'ingéniosité des nains et aux avancées technologiques !}{}{}{}{ }
-{51}{Après la machine de Bastien, les humains ont commencé à créer d'autres machines.}{}{5}{}{60}{ }
+{41}{Le monde a beaucoup changÃ© depuis que vous l'avez quittÃ©.}{}{5}{}{50}{ }
+{50}{C'est sans doute dÃ» Ã  l'ingÃ©niositÃ© des nains et aux avancÃ©es technologiques !}{C'est sans doute dÃ» Ã  l'ingÃ©niositÃ© des nains et aux avancÃ©es technologiques !}{}{}{}{ }
+{51}{AprÃ¨s la machine de Bastien, les humains ont commencÃ© Ã  crÃ©er d'autres machines.}{}{5}{}{60}{ }
 {52}{Euh... Oui, vous avez raison.}{}{5}{}{140}{ }
-{60}{Alors, notre folie nous poursuivra toujours. Si seulement nous avions su exploiter les idées de ce garçon... Enfin, maintenant, cela n'a plus d'importance. Si nous n'avions pas commis cette erreur de jugement au bénéfice des elfes noirs, un autre clan l'aurait fait.}{Alors, notre folie nous poursuivra toujours. Si seulement nous avions su exploiter les idées de ce garçon... Enfin, maintenant, cela n'a plus d'importance. Si nous n'avions pas commis cette erreur de jugement au bénéfice des elfes noirs, un autre clan l'aurait fait.}{}{}{}{ }
-{61}{Pouvez-vous me raconter ce qui s'est passé ?}{}{5}{}{70}{ }
-{69}{J'ai quelque chose à faire avant d'écouter votre récit.}{}{5}{}{0}{lf1 1 }
-{70}{Les elfes noirs ont attendu dans l'ombre, cherchant un moyen d'attirer quelques nains de ce côté-ci. Ils étaient conscients que la technologie finirait par affaiblir les défenses jusqu'à les faire céder, mais ils ont décidé d'accélérer le processus. Ils avaient besoin d'une machine pour élargir la faille et neutraliser les défenses déjà affaiblies. Mais un elfe est incapable de construire une machine, même pour sauver sa vie...}{Les elfes noirs ont attendu dans l'ombre, cherchant un moyen d'attirer quelques nains de ce côté-ci. Ils étaient conscients que la technologie finirait par affaiblir les défenses jusqu'à les faire céder, mais ils ont décidé d'accélérer le processus. Ils avaient besoin d'une machine pour élargir la faille et neutraliser les défenses déjà affaiblies. Mais un elfe est incapable de construire une machine, même pour sauver sa vie...}{}{}{}{ }
+{60}{Alors, notre folie nous poursuivra toujours. Si seulement nous avions su exploiter les idÃ©es de ce garÃ§on... Enfin, maintenant, cela n'a plus d'importance. Si nous n'avions pas commis cette erreur de jugement au bÃ©nÃ©fice des elfes noirs, un autre clan l'aurait fait.}{Alors, notre folie nous poursuivra toujours. Si seulement nous avions su exploiter les idÃ©es de ce garÃ§on... Enfin, maintenant, cela n'a plus d'importance. Si nous n'avions pas commis cette erreur de jugement au bÃ©nÃ©fice des elfes noirs, un autre clan l'aurait fait.}{}{}{}{ }
+{61}{Pouvez-vous me raconter ce qui s'est passÃ© ?}{}{5}{}{70}{ }
+{69}{J'ai quelque chose Ã  faire avant d'Ã©couter votre rÃ©cit.}{}{5}{}{0}{lf1 1 }
+{70}{Les elfes noirs ont attendu dans l'ombre, cherchant un moyen d'attirer quelques nains de ce cÃ´tÃ©-ci. Ils Ã©taient conscients que la technologie finirait par affaiblir les dÃ©fenses jusqu'Ã  les faire cÃ©der, mais ils ont dÃ©cidÃ© d'accÃ©lÃ©rer le processus. Ils avaient besoin d'une machine pour Ã©largir la faille et neutraliser les dÃ©fenses dÃ©jÃ  affaiblies. Mais un elfe est incapable de construire une machine, mÃªme pour sauver sa vie...}{Les elfes noirs ont attendu dans l'ombre, cherchant un moyen d'attirer quelques nains de ce cÃ´tÃ©-ci. Ils Ã©taient conscients que la technologie finirait par affaiblir les dÃ©fenses jusqu'Ã  les faire cÃ©der, mais ils ont dÃ©cidÃ© d'accÃ©lÃ©rer le processus. Ils avaient besoin d'une machine pour Ã©largir la faille et neutraliser les dÃ©fenses dÃ©jÃ  affaiblies. Mais un elfe est incapable de construire une machine, mÃªme pour sauver sa vie...}{}{}{}{ }
 {71}{Et, alors, Bastien a construit cette machine...}{}{5}{pa-6557}{80}{ }
-{72}{Hé. Bastien construire machine et renvoyer vous.}{}{-4}{pa-6557}{80}{ }
+{72}{HÃ©. Bastien construire machine et renvoyer vous.}{}{-4}{pa-6557}{80}{ }
 {73}{Et, alors, Bastien a construit cette machine...}{}{5}{pa6557}{170}{ }
-{74}{Hé. Bastien construire machine et renvoyer vous.}{}{-4}{pa6557}{170}{ }
-{80}{Exactement. Par une quelconque ruse, ils sont parvenus à convaincre le roi Loghaire de nous bannir. Nous avons été pour le moins choqués... Mais les volontés de notre roi ne se discutent pas. Nous devions nous exiler sur l'Ile du Désespoir, mais c'est ici que nous nous sommes retrouvés. Nous ne pouvons que supposer que notre roi ne connaissait pas les véritables intentions des elfes.}{Exactement. Par une quelconque ruse, ils sont parvenus à convaincre le roi Loghaire de nous bannir. Nous avons été pour le moins choqués... Mais les volontés de notre roi ne se discutent pas. Nous devions nous exiler sur l'Ile du Désespoir, mais c'est ici que nous nous sommes retrouvés. Nous ne pouvons que supposer que notre roi ne connaissait pas les véritables intentions des elfes.}{}{}{}{ }
-{82}{En effet, je crois qu'il n'en était pas conscient.}{}{5}{}{90}{ }
+{74}{HÃ©. Bastien construire machine et renvoyer vous.}{}{-4}{pa6557}{170}{ }
+{80}{Exactement. Par une quelconque ruse, ils sont parvenus Ã  convaincre le roi Loghaire de nous bannir. Nous avons Ã©tÃ© pour le moins choquÃ©s... Mais les volontÃ©s de notre roi ne se discutent pas. Nous devions nous exiler sur l'Ile du DÃ©sespoir, mais c'est ici que nous nous sommes retrouvÃ©s. Nous ne pouvons que supposer que notre roi ne connaissait pas les vÃ©ritables intentions des elfes.}{Exactement. Par une quelconque ruse, ils sont parvenus Ã  convaincre le roi Loghaire de nous bannir. Nous avons Ã©tÃ© pour le moins choquÃ©s... Mais les volontÃ©s de notre roi ne se discutent pas. Nous devions nous exiler sur l'Ile du DÃ©sespoir, mais c'est ici que nous nous sommes retrouvÃ©s. Nous ne pouvons que supposer que notre roi ne connaissait pas les vÃ©ritables intentions des elfes.}{}{}{}{ }
+{82}{En effet, je crois qu'il n'en Ã©tait pas conscient.}{}{5}{}{90}{ }
 {89}{Argh.}{}{-4}{}{90}{ }
-{90}{Dès que nous sommes arrivés, on nous a battus sans merci, puis enchaînés. Pendant que nous travaillions sur la porte, Stennar a élaboré un plan. Dès que la porte serait opérationnelle, il passerait de l'autre côté pour prévenir les autres. Nous savions que son absence ne passerait pas inaperçue et qu'ils essaieraient de l'arrêter.}{Dès que nous sommes arrivés, on nous a battus sans merci, puis enchaînés. Pendant que nous travaillions sur la porte, Stennar a élaboré un plan. Dès que la porte serait opérationnelle, il passerait de l'autre côté pour prévenir les autres. Nous savions que son absence ne passerait pas inaperçue et qu'ils essaieraient de l'arrêter.}{}{}{}{ }
+{90}{DÃ¨s que nous sommes arrivÃ©s, on nous a battus sans merci, puis enchaÃ®nÃ©s. Pendant que nous travaillions sur la porte, Stennar a Ã©laborÃ© un plan. DÃ¨s que la porte serait opÃ©rationnelle, il passerait de l'autre cÃ´tÃ© pour prÃ©venir les autres. Nous savions que son absence ne passerait pas inaperÃ§ue et qu'ils essaieraient de l'arrÃªter.}{DÃ¨s que nous sommes arrivÃ©s, on nous a battus sans merci, puis enchaÃ®nÃ©s. Pendant que nous travaillions sur la porte, Stennar a Ã©laborÃ© un plan. DÃ¨s que la porte serait opÃ©rationnelle, il passerait de l'autre cÃ´tÃ© pour prÃ©venir les autres. Nous savions que son absence ne passerait pas inaperÃ§ue et qu'ils essaieraient de l'arrÃªter.}{}{}{}{ }
 {91}{Poursuivez.}{}{5}{}{100}{ }
 {92}{[Gargouillement]}{}{-4}{}{100}{ }
-{100}{Il a alors entrepris de se déguiser en gnome. Il a maigri jusqu'à en tomber malade et lorsque la porte fut prête, il... il a rasé sa barbe. Il disait que c'était lui le responsable de tout cela... et qu'il ne reculerait devant rien pour arranger les choses. Même la mort ne lui faisait pas peur.}{Il a alors préparé un déguisement de gnome. Il a maigri jusqu'à en tomber malade et lorsque la porte fut prête, il... il a rasé sa barbe. Il disait que c'était lui le responsable de tout cela... et qu'il ne reculerait devant rien pour arranger les choses. Même la mort ne lui faisait pas peur.}{}{}{}{ }
-{101}{Que s'est-il passé après qu'il a passé la porte ?}{}{5}{}{110}{ }
+{100}{Il a alors entrepris de se dÃ©guiser en gnome. Il a maigri jusqu'Ã  en tomber malade et lorsque la porte fut prÃªte, il... il a rasÃ© sa barbe. Il disait que c'Ã©tait lui le responsable de tout cela... et qu'il ne reculerait devant rien pour arranger les choses. MÃªme la mort ne lui faisait pas peur.}{Il a alors prÃ©parÃ© un dÃ©guisement de gnome. Il a maigri jusqu'Ã  en tomber malade et lorsque la porte fut prÃªte, il... il a rasÃ© sa barbe. Il disait que c'Ã©tait lui le responsable de tout cela... et qu'il ne reculerait devant rien pour arranger les choses. MÃªme la mort ne lui faisait pas peur.}{}{}{}{ }
+{101}{Que s'est-il passÃ© aprÃ¨s qu'il a passÃ© la porte ?}{}{5}{}{110}{ }
 {102}{Euh... Lui raser sa barbe.}{}{-4}{}{110}{ }
-{110}{Ils ont torturé certains d'entre nous pour nous faire parler, mais personne n'a rien dit. Nous savions qu'ils avaient besoin de nous pour terminer la porte. Or, hé, hé, cela faisait des mois que nous la sabotions. Il nous restait encore des mois pour venir à bout d'un ouvrage qui aurait pu être terminé des semaines auparavant.}{Ils ont torturé certains d'entre nous pour nous faire parler, mais personne n'a rien dit. Nous savions qu'ils avaient besoin de nous pour terminer la porte. Or, hé, hé, cela faisait des mois que nous la sabotions. Il nous restait encore des mois pour venir à bout d'un ouvrage qui aurait pu être terminé des semaines auparavant.}{}{}{}{ }
-{111}{Et après ?}{}{5}{}{120}{ }
-{112}{Hé hé. Marrant.}{}{-4}{}{120}{ }
-{120}{Ils ont tué la moitié du clan pour nous obliger à parler. Mais nous n'avons pas cédé. Et maintenant, voilà tout ce qu'il reste d'un grand clan.}{Ils ont tué la moitié du clan pour nous obliger à parler. Mais nous n'avons pas cédé. Et maintenant, voilà tout ce qu'il reste d'un grand clan.}{}{}{}{lf2 1, lf1 0 }
-{121}{Je viendrai vous libérer lorsque j'aurai tué les responsables.}{}{5}{}{0}{ }
-{122}{C'est bien fait pour vous, nain arrogant ! J'espère que vous pourrirez ici.}{}{5}{ra-2}{0}{re-15, lf3 1 }
+{110}{Ils ont torturÃ© certains d'entre nous pour nous faire parler, mais personne n'a rien dit. Nous savions qu'ils avaient besoin de nous pour terminer la porte. Or, hÃ©, hÃ©, cela faisait des mois que nous la sabotions. Il nous restait encore des mois pour venir Ã  bout d'un ouvrage qui aurait pu Ãªtre terminÃ© des semaines auparavant.}{Ils ont torturÃ© certains d'entre nous pour nous faire parler, mais personne n'a rien dit. Nous savions qu'ils avaient besoin de nous pour terminer la porte. Or, hÃ©, hÃ©, cela faisait des mois que nous la sabotions. Il nous restait encore des mois pour venir Ã  bout d'un ouvrage qui aurait pu Ãªtre terminÃ© des semaines auparavant.}{}{}{}{ }
+{111}{Et aprÃ¨s ?}{}{5}{}{120}{ }
+{112}{HÃ© hÃ©. Marrant.}{}{-4}{}{120}{ }
+{120}{Ils ont tuÃ© la moitiÃ© du clan pour nous obliger Ã  parler. Mais nous n'avons pas cÃ©dÃ©. Et maintenant, voilÃ  tout ce qu'il reste d'un grand clan.}{Ils ont tuÃ© la moitiÃ© du clan pour nous obliger Ã  parler. Mais nous n'avons pas cÃ©dÃ©. Et maintenant, voilÃ  tout ce qu'il reste d'un grand clan.}{}{}{}{lf2 1, lf1 0 }
+{121}{Je viendrai vous libÃ©rer lorsque j'aurai tuÃ© les responsables.}{}{5}{}{0}{ }
+{122}{C'est bien fait pour vous, nain arrogant ! J'espÃ¨re que vous pourrirez ici.}{}{5}{ra-2}{0}{re-15, lf3 1 }
 {129}{Euh, moi aller tuer gens maintenant.}{}{-4}{}{0}{lf1 1 }
-{130}{Par tous les dieux, vous êtes vraiment débile ! Comment avez-vous fait pour survivre ?}{Par tous les dieux, vous êtes vraiment débile ! Comment avez-vous fait pour survivre ?}{}{}{}{ }
-{131}{Sais pas. Quoi arriver à vous ?}{}{-4}{}{70}{ }
+{130}{Par tous les dieux, vous Ãªtes vraiment dÃ©bile ! Comment avez-vous fait pour survivre ?}{Par tous les dieux, vous Ãªtes vraiment dÃ©bile ! Comment avez-vous fait pour survivre ?}{}{}{}{ }
+{131}{Sais pas. Quoi arriver Ã  vous ?}{}{-4}{}{70}{ }
 {139}{E:}{}{1}{}{0}{ }
-{140}{Si seulement nous avions été là pour tout voir. Mais le destin en avait décidé autrement...}{Si seulement nous avions été là pour tout voir. Mais le destin en avait décidé autrement...}{}{}{}{ }
-{141}{Pouvez-vous me raconter ce qui s'est passé ?}{}{5}{}{70}{ }
-{149}{J'ai quelque chose à faire avant d'écouter votre récit.}{}{5}{}{0}{lf1 1 }
-{150}{Vous êtes de retour.}{Vous êtes de retour.}{}{}{}{ }
-{151}{Oui, je vous écoute.}{}{5}{lf1 1}{70}{ }
-{152}{Pouvez-vous me raconter ce qui s'est passé ?}{}{5}{lf2 1}{70}{ }
-{153}{Vous raconter histoire à moi.}{}{-4}{lf1 1}{70}{ }
+{140}{Si seulement nous avions Ã©tÃ© lÃ  pour tout voir. Mais le destin en avait dÃ©cidÃ© autrement...}{Si seulement nous avions Ã©tÃ© lÃ  pour tout voir. Mais le destin en avait dÃ©cidÃ© autrement...}{}{}{}{ }
+{141}{Pouvez-vous me raconter ce qui s'est passÃ© ?}{}{5}{}{70}{ }
+{149}{J'ai quelque chose Ã  faire avant d'Ã©couter votre rÃ©cit.}{}{5}{}{0}{lf1 1 }
+{150}{Vous Ãªtes de retour.}{Vous Ãªtes de retour.}{}{}{}{ }
+{151}{Oui, je vous Ã©coute.}{}{5}{lf1 1}{70}{ }
+{152}{Pouvez-vous me raconter ce qui s'est passÃ© ?}{}{5}{lf2 1}{70}{ }
+{153}{Vous raconter histoire Ã  moi.}{}{-4}{lf1 1}{70}{ }
 {159}{E:}{}{1}{}{0}{ }
 {160}{Fichez-nous la paix, ordure !}{Fichez-nous la paix, ordure !}{}{}{}{ }
-{170}{Exactement. Le roi Loghaire pourra vous renseigner sur le reste [Il a du mal à dissimuler son amertume.]. Après tout, c'est lui qu'ils ont réussi à convaincre de nous bannir ! Nous avons été pour le moins choqués... Mais nous respectons la volonté de notre roi [Il baisse la tête.]. Nous devions être envoyés en exil sur l'Ile du Désespoir, mais c'est ici que nous nous sommes retrouvés.}{Exactement. Le roi Loghaire pourra vous renseigner sur le reste [Il a du mal à dissimuler son amertume.]. Après tout, c'est lui qu'ils ont réussi à convaincre de nous bannir ! Nous avons été pour le moins choqués... Mais nous respectons la volonté de notre roi [Il baisse la tête.]. Nous devions être envoyés en exil sur l'Ile du Désespoir, mais c'est ici que nous nous sommes retrouvés.}{}{}{}{ }
-{171}{Je puis vous l'assurer, le roi Loghaire ignorait tout de leurs véritables intentions.}{}{5}{}{180}{ }
-{172}{Lombaire pas savoir ce que eux prévoir !}{}{-4}{}{180}{ }
-{180}{[Il réfléchit pendant quelques instants.] Bien sûr, vous avez raison. Notre roi ne nous aurait jamais sciemment trahis. [Loghaire acquiesce silencieusement.]}{[Il réfléchit pendant quelques instants.] Bien sûr, vous avez raison. Notre roi ne nous aurait jamais sciemment trahis. [Loghaire acquiesce silencieusement.]}{}{}{}{ }
-{181}{S'il vous plaît, racontez-moi la suite de votre histoire.}{}{5}{}{90}{ }
-{182}{Siou plaît, vous continuer histoire !}{}{-4}{}{90}{ }
+{170}{Exactement. Le roi Loghaire pourra vous renseigner sur le reste [Il a du mal Ã  dissimuler son amertume.]. AprÃ¨s tout, c'est lui qu'ils ont rÃ©ussi Ã  convaincre de nous bannir ! Nous avons Ã©tÃ© pour le moins choquÃ©s... Mais nous respectons la volontÃ© de notre roi [Il baisse la tÃªte.]. Nous devions Ãªtre envoyÃ©s en exil sur l'Ile du DÃ©sespoir, mais c'est ici que nous nous sommes retrouvÃ©s.}{Exactement. Le roi Loghaire pourra vous renseigner sur le reste [Il a du mal Ã  dissimuler son amertume.]. AprÃ¨s tout, c'est lui qu'ils ont rÃ©ussi Ã  convaincre de nous bannir ! Nous avons Ã©tÃ© pour le moins choquÃ©s... Mais nous respectons la volontÃ© de notre roi [Il baisse la tÃªte.]. Nous devions Ãªtre envoyÃ©s en exil sur l'Ile du DÃ©sespoir, mais c'est ici que nous nous sommes retrouvÃ©s.}{}{}{}{ }
+{171}{Je puis vous l'assurer, le roi Loghaire ignorait tout de leurs vÃ©ritables intentions.}{}{5}{}{180}{ }
+{172}{Lombaire pas savoir ce que eux prÃ©voir !}{}{-4}{}{180}{ }
+{180}{[Il rÃ©flÃ©chit pendant quelques instants.] Bien sÃ»r, vous avez raison. Notre roi ne nous aurait jamais sciemment trahis. [Loghaire acquiesce silencieusement.]}{[Il rÃ©flÃ©chit pendant quelques instants.] Bien sÃ»r, vous avez raison. Notre roi ne nous aurait jamais sciemment trahis. [Loghaire acquiesce silencieusement.]}{}{}{}{ }
+{181}{S'il vous plaÃ®t, racontez-moi la suite de votre histoire.}{}{5}{}{90}{ }
+{182}{Siou plaÃ®t, vous continuer histoire !}{}{-4}{}{90}{ }
 

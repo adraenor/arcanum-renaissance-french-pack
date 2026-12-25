@@ -1,166 +1,166 @@
 {1}{G:}{G:}{}{}{}{}
 {2}{Bonjour, monsieur. Puis-je vous demander votre nom ?}{}{5}{re 41, lf1 0}{25}{}
 {3}{Bonjour, @npcname@. J'ai ce que vous cherchez.}{}{5}{re 41, lf1 1, rp1001}{43}{}
-{4}{Euh... Très bien... Puis-je vous demander votre nom ?}{}{5}{re -40, lf1 0}{25}{}
+{4}{Euh... TrÃ¨s bien... Puis-je vous demander votre nom ?}{}{5}{re -40, lf1 0}{25}{}
 {5}{Euh... J'ai ce que vous cherchez, @npcname@.}{}{5}{re -40, lf1 1, rp1001}{43}{}
 {6}{Bonjour, Monsieur Razzia. J'aimerais vous poser quelques questions...}{}{5}{rp-1001, lf1 1}{}{fl 101}
-{7}{Consentiriez-vous à me faire acquérir l'expertise du vol à la tire ?}{}{5}{rp1001, tr5 -1}{35}{et5 102}
-{8}{Consentiriez-vous à me faire acquérir l'expertise de la discrétion ?}{}{5}{rp1001, tr6 -1}{35}{et6 114}
+{7}{Consentiriez-vous Ã  me faire acquÃ©rir l'expertise du vol Ã  la tire ?}{}{5}{rp1001, tr5 -1}{35}{et5 102}
+{8}{Consentiriez-vous Ã  me faire acquÃ©rir l'expertise de la discrÃ©tion ?}{}{5}{rp1001, tr6 -1}{35}{et6 114}
 {9}{Euh... J'ai ce que vous cherchez, @npcname@.}{}{5}{GF2386 1}{}{co, fl 126}
-{10}{J'aurais quelques questions à vous poser au sujet d'un passeport que vous avez fabriqué...}{}{5}{GF2410 1, lf5 0}{127}{}
-{11}{Consentiriez-vous à faire de moi un expert en matière d'attaque sournoise ?}{}{5}{rp1001, tr4 -1}{35}{et4 158}
-{13}{Euh... 'jour. Quoi nom à vous ?}{}{-4}{lf1 0}{25}{}
-{14}{Euh... M'sieur Noir... Moi avoir kék'chose pour vous.}{}{-4}{re 41, lf1 1, rp1001}{43}{}
-{15}{Hé ! Ca être grossier, M'sieur Noir... Moi avoir kék'chose pour vous.}{}{-4}{re -40, lf1 1, rp1001}{43}{}
+{10}{J'aurais quelques questions Ã  vous poser au sujet d'un passeport que vous avez fabriquÃ©...}{}{5}{GF2410 1, lf5 0}{127}{}
+{11}{Consentiriez-vous Ã  faire de moi un expert en matiÃ¨re d'attaque sournoise ?}{}{5}{rp1001, tr4 -1}{35}{et4 158}
+{13}{Euh... 'jour. Quoi nom Ã  vous ?}{}{-4}{lf1 0}{25}{}
+{14}{Euh... M'sieur Noir... Moi avoir kÃ©k'chose pour vous.}{}{-4}{re 41, lf1 1, rp1001}{43}{}
+{15}{HÃ© ! Ca Ãªtre grossier, M'sieur Noir... Moi avoir kÃ©k'chose pour vous.}{}{-4}{re -40, lf1 1, rp1001}{43}{}
 {16}{Euh... 'jour, M'sieur Noir. Moi pouvoir demander question ?}{}{-4}{rp-1001, lf1 1}{}{fl 101}
 {17}{Moi vouloir avoir interstice en volatiles...}{}{-4}{rp1001, tr5 -1}{35}{et5 102}
-{18}{Moi vouloir avoir interstice d'excrétion...}{}{-4}{rp1001, tr6 -1}{35}{et6 114}
-{19}{Euh... M'sieur Noir... Moi avoir kék'chose pour vous.}{}{-4}{GF2386 1}{}{co, fl 126}
+{18}{Moi vouloir avoir interstice d'excrÃ©tion...}{}{-4}{rp1001, tr6 -1}{35}{et6 114}
+{19}{Euh... M'sieur Noir... Moi avoir kÃ©k'chose pour vous.}{}{-4}{GF2386 1}{}{co, fl 126}
 {20}{Moi vouloir avoir interstice en attaque sans noise...}{}{-4}{rp1001, tr4 -1}{35}{et4 158}
 {24}{E:}{}{1}{}{0}{}
-{25}{Je suis Monsieur Razzia. Que désirez-vous ?}{Je suis Monsieur Razzia. Que désirez-vous ?}{}{}{}{lf1 1}
-{26}{J'ai quelque chose qui pourrait vous intéresser.}{}{5}{rp1001}{43}{}
+{25}{Je suis Monsieur Razzia. Que dÃ©sirez-vous ?}{Je suis Monsieur Razzia. Que dÃ©sirez-vous ?}{}{}{}{lf1 1}
+{26}{J'ai quelque chose qui pourrait vous intÃ©resser.}{}{5}{rp1001}{43}{}
 {27}{Que pouvez-vous me dire sur cet endroit ?}{}{5}{rp-1001}{}{fl 101}
-{28}{Consentiriez-vous à me faire acquérir l'expertise du vol à la tire ?}{}{5}{rp1001, tr5 1, tr5 -1, sk5 10}{102}{}
-{29}{Consentiriez-vous à me faire acquérir l'expertise de la discrétion ?}{}{5}{rp1001, tr6 1, tr6 -1, sk6 10}{114}{}
-{30}{Moi avoir kék'chose pour vous.}{}{-4}{rp1001}{43}{}
+{28}{Consentiriez-vous Ã  me faire acquÃ©rir l'expertise du vol Ã  la tire ?}{}{5}{rp1001, tr5 1, tr5 -1, sk5 10}{102}{}
+{29}{Consentiriez-vous Ã  me faire acquÃ©rir l'expertise de la discrÃ©tion ?}{}{5}{rp1001, tr6 1, tr6 -1, sk6 10}{114}{}
+{30}{Moi avoir kÃ©k'chose pour vous.}{}{-4}{rp1001}{43}{}
 {31}{Vous parler moi sur ici ?}{}{-4}{rp-1001}{}{fl 101}
 {32}{Moi vouloir avoir interstice en volatiles...}{}{-4}{rp1001, tr5 1, tr5 -1, sk5 10}{102}{}
-{33}{Moi vouloir avoir interstice d'excrétion...}{}{-4}{rp1001, tr6 1, tr6 -1, sk6 10}{114}{}
+{33}{Moi vouloir avoir interstice d'excrÃ©tion...}{}{-4}{rp1001, tr6 1, tr6 -1, sk6 10}{114}{}
 {34}{E:}{}{1}{}{0}{}
-{35}{Désirez-vous autre chose ?}{Désirez-vous autre chose ?}{}{}{}{}
-{36}{J'ai quelque chose qui pourrait vous intéresser.}{}{5}{rp1001}{43}{}
-{37}{Consentiriez-vous à me faire acquérir l'expertise du vol à la tire ?}{}{5}{rp1001, tr5 1, tr5 -1, sk5 10}{102}{}
-{38}{Consentiriez-vous à me faire acquérir l'expertise de la discrétion ?}{}{5}{rp1001, tr6 1, tr6 -1, sk6 10}{114}{}
-{39}{Moi avoir kék'chose pour vous.}{}{-4}{rp1001}{43}{}
+{35}{DÃ©sirez-vous autre chose ?}{DÃ©sirez-vous autre chose ?}{}{}{}{}
+{36}{J'ai quelque chose qui pourrait vous intÃ©resser.}{}{5}{rp1001}{43}{}
+{37}{Consentiriez-vous Ã  me faire acquÃ©rir l'expertise du vol Ã  la tire ?}{}{5}{rp1001, tr5 1, tr5 -1, sk5 10}{102}{}
+{38}{Consentiriez-vous Ã  me faire acquÃ©rir l'expertise de la discrÃ©tion ?}{}{5}{rp1001, tr6 1, tr6 -1, sk6 10}{114}{}
+{39}{Moi avoir kÃ©k'chose pour vous.}{}{-4}{rp1001}{43}{}
 {40}{Moi vouloir avoir interstice en volatiles...}{}{-4}{rp1001, tr5 1, tr5 -1, sk5 10}{102}{}
-{41}{Moi vouloir avoir interstice d'excrétion...}{}{-4}{rp1001, tr6 1, tr6 -1, sk6 10}{114}{}
+{41}{Moi vouloir avoir interstice d'excrÃ©tion...}{}{-4}{rp1001, tr6 1, tr6 -1, sk6 10}{114}{}
 {42}{E:}{}{1}{}{0}{}
 {43}{De quoi s'agit-il ?}{De quoi s'agit-il ?}{}{}{}{}
 {44}{De l'amulette appartenant au couple de l'Auberge du Champignon.}{}{5}{ru1145, rq-1145, in2851}{59}{}
-{45}{J'ai récupéré la montre à gousset de Ryan Ponce.}{}{5}{ru1146, rq-1146, in5689}{65}{}
-{46}{J'ai récupéré le coffre d'or de l'épave.}{}{5}{ru1147, rq-1147, in5674}{71}{}
-{47}{J'ai obtenu une armure de croisé de Caladon.}{}{5}{ru1148, rq-1148, in2850}{77}{}
-{48}{Je possède le dossier du passé de criminel de Ryan Maréchal.}{}{5}{ru1149, rq-1149, in5690}{83}{}
-{49}{Je possède le sac postal qui devait être expédié à Tarante.}{}{5}{ru1150, rq-1150, in5676}{89}{}
-{50}{Je détiens le bâton de récupération de Léonard Ponce.}{}{5}{ru1151, rq-1151, in2028}{95}{}
+{45}{J'ai rÃ©cupÃ©rÃ© la montre Ã  gousset de Ryan Ponce.}{}{5}{ru1146, rq-1146, in5689}{65}{}
+{46}{J'ai rÃ©cupÃ©rÃ© le coffre d'or de l'Ã©pave.}{}{5}{ru1147, rq-1147, in5674}{71}{}
+{47}{J'ai obtenu une armure de croisÃ© de Caladon.}{}{5}{ru1148, rq-1148, in2850}{77}{}
+{48}{Je possÃ¨de le dossier du passÃ© de criminel de Ryan MarÃ©chal.}{}{5}{ru1149, rq-1149, in5690}{83}{}
+{49}{Je possÃ¨de le sac postal qui devait Ãªtre expÃ©diÃ© Ã  Tarante.}{}{5}{ru1150, rq-1150, in5676}{89}{}
+{50}{Je dÃ©tiens le bÃ¢ton de rÃ©cupÃ©ration de LÃ©onard Ponce.}{}{5}{ru1151, rq-1151, in2028}{95}{}
 {51}{Moi avoir amulette gens Champi-Non.}{}{-4}{ru1145, rq-1145, in2851}{59}{}
 {52}{Moi avoir montre.}{}{-4}{ru1146, rq-1146, in5689}{65}{}
 {53}{Moi avoir or bateau.}{}{-4}{ru1147, rq-1147, in5674}{71}{}
 {54}{Moi avoir armure maison garde.}{}{-4}{ru1148, rq-1148, in2850}{77}{}
-{55}{Moi avoir papiers sur Ryan Maréchal.}{}{-4}{ru1149, rq-1149, in5690}{83}{}
+{55}{Moi avoir papiers sur Ryan MarÃ©chal.}{}{-4}{ru1149, rq-1149, in5690}{83}{}
 {56}{Moi avoir sac de lettres.}{}{-4}{ru1150, rq-1150, in5676}{89}{}
-{57}{Moi avoir bâton de Ponce.}{}{-4}{ru1151, rq-1151, in2028}{95}{}
+{57}{Moi avoir bÃ¢ton de Ponce.}{}{-4}{ru1151, rq-1151, in2028}{95}{}
 {58}{F:}{}{1}{}{0}{}
-{59}{Oui... Cela faisait un certain temps que nous recherchions cet objet. Merci de nous l'avoir rapporté. La Confrérie est prête à vous en offrir 250 pièces d'or. Voilà pour vous, @pcname@. C'est du bon travail.}{Oui... Cela faisait un certain temps que nous recherchions cet objet. Merci de nous l'avoir rapporté. La Confrérie est prête à vous en offrir 250 pièces d'or. Voilà pour vous, @pcname@. C'est du bon travail.}{}{}{}{$$250, rq1145, in2851, xp4}
+{59}{Oui... Cela faisait un certain temps que nous recherchions cet objet. Merci de nous l'avoir rapportÃ©. La ConfrÃ©rie est prÃªte Ã  vous en offrir 250 piÃ¨ces d'or. VoilÃ  pour vous, @pcname@. C'est du bon travail.}{Oui... Cela faisait un certain temps que nous recherchions cet objet. Merci de nous l'avoir rapportÃ©. La ConfrÃ©rie est prÃªte Ã  vous en offrir 250 piÃ¨ces d'or. VoilÃ  pour vous, @pcname@. C'est du bon travail.}{}{}{}{$$250, rq1145, in2851, xp4}
 {60}{Ce fut un plaisir. Au revoir, @npcname@.}{}{5}{}{0}{}
 {61}{Merci. J'ai autre chose...}{}{5}{}{43}{}
 {62}{Marsi. Ar'voir.}{}{-4}{}{0}{}
 {63}{Marsi. Moi avoir autre chose...}{}{-4}{}{43}{}
 {64}{E:}{}{1}{}{0}{}
-{65}{Oui... Cela faisait un certain temps que nous recherchions cet objet. Merci de nous l'avoir rapporté. La Confrérie est prête à vous en offrir 300 pièces d'or. Voilà pour vous, @pcname@. C'est du bon travail.}{Oui... Cela faisait un certain temps que nous recherchions cet objet. Merci de nous l'avoir rapporté. La Confrérie est prête à vous en offrir 300 pièces d'or. Voilà pour vous, @pcname@. C'est du bon travail.}{}{}{}{$$300, rq1146, in5689, xp4}
+{65}{Oui... Cela faisait un certain temps que nous recherchions cet objet. Merci de nous l'avoir rapportÃ©. La ConfrÃ©rie est prÃªte Ã  vous en offrir 300 piÃ¨ces d'or. VoilÃ  pour vous, @pcname@. C'est du bon travail.}{Oui... Cela faisait un certain temps que nous recherchions cet objet. Merci de nous l'avoir rapportÃ©. La ConfrÃ©rie est prÃªte Ã  vous en offrir 300 piÃ¨ces d'or. VoilÃ  pour vous, @pcname@. C'est du bon travail.}{}{}{}{$$300, rq1146, in5689, xp4}
 {66}{Ce fut un plaisir. Au revoir, @npcname@.}{}{5}{}{0}{}
 {67}{Merci. J'ai autre chose...}{}{5}{}{43}{}
 {68}{Marsi. Ar'voir.}{}{-4}{}{0}{}
 {69}{Marsi. Moi avoir autre chose...}{}{-4}{}{43}{}
 {70}{E:}{}{1}{}{0}{}
-{71}{Oui... Cela faisait un certain temps que nous recherchions cet objet. Merci de nous l'avoir rapporté. La Confrérie est prête à vous en offrir 700 pièces d'or. Voilà pour vous, @pcname@. C'est du bon travail.}{Oui... Cela faisait un certain temps que nous recherchions cet objet. Merci de nous l'avoir rapporté. La Confrérie est prête à vous en offrir 700 pièces d'or. Voilà pour vous, @pcname@. C'est du bon travail.}{}{}{}{$$700, rq1147, in5674, xp2}
+{71}{Oui... Cela faisait un certain temps que nous recherchions cet objet. Merci de nous l'avoir rapportÃ©. La ConfrÃ©rie est prÃªte Ã  vous en offrir 700 piÃ¨ces d'or. VoilÃ  pour vous, @pcname@. C'est du bon travail.}{Oui... Cela faisait un certain temps que nous recherchions cet objet. Merci de nous l'avoir rapportÃ©. La ConfrÃ©rie est prÃªte Ã  vous en offrir 700 piÃ¨ces d'or. VoilÃ  pour vous, @pcname@. C'est du bon travail.}{}{}{}{$$700, rq1147, in5674, xp2}
 {72}{Ce fut un plaisir. Au revoir, @npcname@.}{}{5}{}{0}{}
 {73}{Merci. J'ai autre chose...}{}{5}{}{43}{}
 {74}{Marsi. Ar'voir.}{}{-4}{}{0}{}
 {75}{Marsi. Moi avoir autre chose...}{}{-4}{}{43}{}
 {76}{E:}{}{1}{}{0}{}
-{77}{Oui... Cela faisait un certain temps que nous recherchions cet objet. Merci de nous l'avoir rapporté. La Confrérie est prête à vous en offrir 400 pièces d'or. Voilà pour vous, @pcname@. C'est du bon travail.}{Oui... Cela faisait un certain temps que nous recherchions cet objet. Merci de nous l'avoir rapporté. La Confrérie est prête à vous en offrir 400 pièces d'or. Voilà pour vous, @pcname@. C'est du bon travail.}{}{}{}{$$400, rq1148, in2850, xp7}
+{77}{Oui... Cela faisait un certain temps que nous recherchions cet objet. Merci de nous l'avoir rapportÃ©. La ConfrÃ©rie est prÃªte Ã  vous en offrir 400 piÃ¨ces d'or. VoilÃ  pour vous, @pcname@. C'est du bon travail.}{Oui... Cela faisait un certain temps que nous recherchions cet objet. Merci de nous l'avoir rapportÃ©. La ConfrÃ©rie est prÃªte Ã  vous en offrir 400 piÃ¨ces d'or. VoilÃ  pour vous, @pcname@. C'est du bon travail.}{}{}{}{$$400, rq1148, in2850, xp7}
 {78}{Ce fut un plaisir. Au revoir, @npcname@.}{}{5}{}{0}{}
 {79}{Merci. J'ai autre chose...}{}{5}{}{43}{}
 {80}{Marsi. Ar'voir.}{}{-4}{}{0}{}
 {81}{Marsi. Moi avoir autre chose...}{}{-4}{}{43}{}
 {82}{E:}{}{1}{}{0}{}
-{83}{Oui... Cela faisait un certain temps que nous recherchions cet objet. Merci de nous l'avoir rapporté. La Confrérie est prête à vous en offrir 300 pièces d'or. Voilà pour vous, @pcname@. C'est du bon travail.}{Oui... Cela faisait un certain temps que nous recherchions cet objet. Merci de nous l'avoir rapporté. La Confrérie est prête à vous en offrir 300 pièces d'or. Voilà pour vous, @pcname@. C'est du bon travail.}{}{}{}{$$300, rq1149, in5690, xp10}
+{83}{Oui... Cela faisait un certain temps que nous recherchions cet objet. Merci de nous l'avoir rapportÃ©. La ConfrÃ©rie est prÃªte Ã  vous en offrir 300 piÃ¨ces d'or. VoilÃ  pour vous, @pcname@. C'est du bon travail.}{Oui... Cela faisait un certain temps que nous recherchions cet objet. Merci de nous l'avoir rapportÃ©. La ConfrÃ©rie est prÃªte Ã  vous en offrir 300 piÃ¨ces d'or. VoilÃ  pour vous, @pcname@. C'est du bon travail.}{}{}{}{$$300, rq1149, in5690, xp10}
 {84}{Ce fut un plaisir. Au revoir, @npcname@.}{}{5}{}{0}{}
 {85}{Merci. J'ai autre chose...}{}{5}{}{43}{}
 {86}{Marsi. Ar'voir.}{}{-4}{}{0}{}
 {87}{Marsi. Moi avoir autre chose...}{}{-4}{}{43}{}
 {88}{E:}{}{1}{}{0}{}
-{89}{Oui... Cela faisait un certain temps que nous recherchions cet objet. Merci de nous l'avoir rapporté. La Confrérie est prête à vous en offrir 350 pièces d'or. Voilà pour vous, @pcname@. C'est du bon travail.}{Oui... Cela faisait un certain temps que nous recherchions cet objet. Merci de nous l'avoir rapporté. La Confrérie est prête à vous en offrir 350 pièces d'or. Voilà pour vous, @pcname@. C'est du bon travail.}{}{}{}{$$350, rq1150, in5676, xp6}
+{89}{Oui... Cela faisait un certain temps que nous recherchions cet objet. Merci de nous l'avoir rapportÃ©. La ConfrÃ©rie est prÃªte Ã  vous en offrir 350 piÃ¨ces d'or. VoilÃ  pour vous, @pcname@. C'est du bon travail.}{Oui... Cela faisait un certain temps que nous recherchions cet objet. Merci de nous l'avoir rapportÃ©. La ConfrÃ©rie est prÃªte Ã  vous en offrir 350 piÃ¨ces d'or. VoilÃ  pour vous, @pcname@. C'est du bon travail.}{}{}{}{$$350, rq1150, in5676, xp6}
 {90}{Ce fut un plaisir. Au revoir, @npcname@.}{}{5}{}{0}{}
 {91}{Merci. J'ai autre chose...}{}{5}{}{43}{}
 {92}{Marsi. Ar'voir.}{}{-4}{}{0}{}
 {93}{Marsi. Moi avoir autre chose...}{}{-4}{}{43}{}
 {94}{E:}{}{1}{}{0}{}
-{95}{Oui... Cela faisait un certain temps que nous recherchions cet objet. Merci de nous l'avoir rapporté. La Confrérie est prête à vous en offrir 500 pièces d'or. Voilà pour vous, @pcname@. C'est du bon travail.}{Oui... Cela faisait un certain temps que nous recherchions cet objet. Merci de nous l'avoir rapporté. La Confrérie est prête à vous en offrir 500 pièces d'or. Voilà pour vous, @pcname@. C'est du bon travail.}{}{}{}{$$500, rq1151, in2028, xp9}
+{95}{Oui... Cela faisait un certain temps que nous recherchions cet objet. Merci de nous l'avoir rapportÃ©. La ConfrÃ©rie est prÃªte Ã  vous en offrir 500 piÃ¨ces d'or. VoilÃ  pour vous, @pcname@. C'est du bon travail.}{Oui... Cela faisait un certain temps que nous recherchions cet objet. Merci de nous l'avoir rapportÃ©. La ConfrÃ©rie est prÃªte Ã  vous en offrir 500 piÃ¨ces d'or. VoilÃ  pour vous, @pcname@. C'est du bon travail.}{}{}{}{$$500, rq1151, in2028, xp9}
 {96}{Ce fut un plaisir. Au revoir, @npcname@.}{}{5}{}{0}{}
 {97}{Merci. J'ai autre chose...}{}{5}{}{43}{}
 {98}{Marsi. Ar'voir.}{}{-4}{}{0}{}
 {99}{Marsi. Moi avoir autre chose...}{}{-4}{}{43}{}
 {100}{E:}{}{1}{}{0}{}
-{101}{[L'air ennuyé.] Ecoutez, mon gars, je n'ai pas le temps de vous parler. Adressez-vous à la personne qui tient la boutique si vous avez besoin d'aide. Au revoir.}{[L'air ennuyé.] Ecoutez, ma petite dame, je n'ai pas le temps de vous parler. Adressez-vous à la personne qui tient la boutique si vous avez besoin d'aide. Au revoir.}{}{}{}{}
-{102}{Oui. Je peux vous faire acquérir l'expertise du vol à la tire. Il vous en coûtera 500 pièces d'or. Cela vous intéresse ?}{Oui. Je peux vous faire acquérir l'expertise du vol à la tire. Il vous en coûtera 500 pièces d'or. Cela vous intéresse ?}{}{}{}{}
+{101}{[L'air ennuyÃ©.] Ecoutez, mon gars, je n'ai pas le temps de vous parler. Adressez-vous Ã  la personne qui tient la boutique si vous avez besoin d'aide. Au revoir.}{[L'air ennuyÃ©.] Ecoutez, ma petite dame, je n'ai pas le temps de vous parler. Adressez-vous Ã  la personne qui tient la boutique si vous avez besoin d'aide. Au revoir.}{}{}{}{}
+{102}{Oui. Je peux vous faire acquÃ©rir l'expertise du vol Ã  la tire. Il vous en coÃ»tera 500 piÃ¨ces d'or. Cela vous intÃ©resse ?}{Oui. Je peux vous faire acquÃ©rir l'expertise du vol Ã  la tire. Il vous en coÃ»tera 500 piÃ¨ces d'or. Cela vous intÃ©resse ?}{}{}{}{}
 {103}{Oui. Tenez. [Vous le payez.]}{}{5}{$$500}{108}{}
-{104}{Je dois d'abord réunir la somme nécessaire. Je reviendrai.}{}{5}{$$-499}{0}{}
-{105}{Euh... Ouais. Voilà argent. [Vous le payez.]}{}{-4}{$$500}{108}{}
+{104}{Je dois d'abord rÃ©unir la somme nÃ©cessaire. Je reviendrai.}{}{5}{$$-499}{0}{}
+{105}{Euh... Ouais. VoilÃ  argent. [Vous le payez.]}{}{-4}{$$500}{108}{}
 {106}{Moi pas avoir argent. Moi revenir.}{}{-4}{$$-499}{0}{}
 {107}{F:}{}{1}{}{0}{}
-{108}{Merci, @pcname@. [Il prend le temps de faire le point sur vos compétences et de vous enseigner quelques nouvelles techniques.] Vous êtes désormais expert en matière de vol à la tire. Si vous voulez devenir maître en la matière, adressez-vous à Samuel Blanchard. Il réside à Tarante. Vous pourrez le trouver à proximité de la gare. Puissent vos nouvelles compétences vous permettre de vous enrichir.}{Merci, @pcname@. [Il prend le temps de faire le point sur vos compétences et de vous enseigner quelques nouvelles techniques.] Vous êtes désormais expert en matière de vol à la tire. Si vous voulez devenir maître en la matière, adressez-vous à Samuel Blanchard. Il réside à Tarante. Vous pourrez le trouver à proximité de la gare. Puissent vos nouvelles compétences vous permettre de vous enrichir.}{}{}{}{$$-500, tr5 2, ru2160}
+{108}{Merci, @pcname@. [Il prend le temps de faire le point sur vos compÃ©tences et de vous enseigner quelques nouvelles techniques.] Vous Ãªtes dÃ©sormais expert en matiÃ¨re de vol Ã  la tire. Si vous voulez devenir maÃ®tre en la matiÃ¨re, adressez-vous Ã  Samuel Blanchard. Il rÃ©side Ã  Tarante. Vous pourrez le trouver Ã  proximitÃ© de la gare. Puissent vos nouvelles compÃ©tences vous permettre de vous enrichir.}{Merci, @pcname@. [Il prend le temps de faire le point sur vos compÃ©tences et de vous enseigner quelques nouvelles techniques.] Vous Ãªtes dÃ©sormais expert en matiÃ¨re de vol Ã  la tire. Si vous voulez devenir maÃ®tre en la matiÃ¨re, adressez-vous Ã  Samuel Blanchard. Il rÃ©side Ã  Tarante. Vous pourrez le trouver Ã  proximitÃ© de la gare. Puissent vos nouvelles compÃ©tences vous permettre de vous enrichir.}{}{}{}{$$-500, tr5 2, ru2160}
 {109}{Merci. Au revoir.}{}{5}{}{0}{}
-{110}{Merci. J'ai quelque chose qui pourrait vous intéresser.}{}{5}{}{43}{}
+{110}{Merci. J'ai quelque chose qui pourrait vous intÃ©resser.}{}{5}{}{43}{}
 {111}{Marsi. Ar'voir.}{}{-4}{}{0}{}
-{112}{Marsi. Moi avoir kék'chose pour vous.}{}{-4}{}{43}{}
+{112}{Marsi. Moi avoir kÃ©k'chose pour vous.}{}{-4}{}{43}{}
 {113}{E:}{}{1}{}{0}{}
-{114}{Oui. Je peux vous faire acquérir l'expertise de la discrétion. Il vous en coûtera 500 pièces d'or. Cela vous intéresse ?}{Oui. Je peux vous faire acquérir l'expertise de la discrétion. Il vous en coûtera 500 pièces d'or. Cela vous intéresse ?}{}{}{}{}
+{114}{Oui. Je peux vous faire acquÃ©rir l'expertise de la discrÃ©tion. Il vous en coÃ»tera 500 piÃ¨ces d'or. Cela vous intÃ©resse ?}{Oui. Je peux vous faire acquÃ©rir l'expertise de la discrÃ©tion. Il vous en coÃ»tera 500 piÃ¨ces d'or. Cela vous intÃ©resse ?}{}{}{}{}
 {115}{Oui. Tenez. [Vous le payez.]}{}{5}{$$500}{120}{}
-{116}{Je dois d'abord réunir la somme nécessaire. Je reviendrai.}{}{5}{$$-499}{0}{}
-{117}{Euh... Ouais. Voilà argent. [Vous le payez.]}{}{-4}{$$500}{120}{}
+{116}{Je dois d'abord rÃ©unir la somme nÃ©cessaire. Je reviendrai.}{}{5}{$$-499}{0}{}
+{117}{Euh... Ouais. VoilÃ  argent. [Vous le payez.]}{}{-4}{$$500}{120}{}
 {118}{Moi pas avoir argent. Moi revenir.}{}{-4}{$$-499}{0}{}
 {119}{F:}{}{1}{}{0}{}
-{120}{Merci, @pcname@. [Il prend le temps de faire le point sur vos compétences et de vous enseigner quelques nouvelles techniques.] Vous êtes désormais expert en discrétion. Tenez, prenez cette note. Si vous voulez devenir maître en la matière, vous devrez utiliser les indices qui y figurent pour trouver la personne capable de vous former. Bonne chance, @pcname@. Je suis persuadé que vos nouvelles compétences ne manqueront pas d'impressionner la Confrérie.}{Merci, @pcname@. [Il prend le temps de faire le point sur vos compétences et de vous enseigner quelques nouvelles techniques.] Vous êtes désormais expert en discrétion. Tenez, prenez cette note. Si vous voulez devenir maître en la matière, vous devrez utiliser les indices qui y figurent pour trouver la personne capable de vous former. Bonne chance, @pcname@. Je suis persuadé que vos nouvelles compétences ne manqueront pas d'impressionner la Confrérie.}{}{}{}{$$-500, tr6 2, ru2161, in-5233}
+{120}{Merci, @pcname@. [Il prend le temps de faire le point sur vos compÃ©tences et de vous enseigner quelques nouvelles techniques.] Vous Ãªtes dÃ©sormais expert en discrÃ©tion. Tenez, prenez cette note. Si vous voulez devenir maÃ®tre en la matiÃ¨re, vous devrez utiliser les indices qui y figurent pour trouver la personne capable de vous former. Bonne chance, @pcname@. Je suis persuadÃ© que vos nouvelles compÃ©tences ne manqueront pas d'impressionner la ConfrÃ©rie.}{Merci, @pcname@. [Il prend le temps de faire le point sur vos compÃ©tences et de vous enseigner quelques nouvelles techniques.] Vous Ãªtes dÃ©sormais expert en discrÃ©tion. Tenez, prenez cette note. Si vous voulez devenir maÃ®tre en la matiÃ¨re, vous devrez utiliser les indices qui y figurent pour trouver la personne capable de vous former. Bonne chance, @pcname@. Je suis persuadÃ© que vos nouvelles compÃ©tences ne manqueront pas d'impressionner la ConfrÃ©rie.}{}{}{}{$$-500, tr6 2, ru2161, in-5233}
 {121}{Merci. Au revoir.}{}{5}{}{0}{}
-{122}{Merci. J'ai quelque chose qui pourrait vous intéresser.}{}{5}{}{43}{}
+{122}{Merci. J'ai quelque chose qui pourrait vous intÃ©resser.}{}{5}{}{43}{}
 {123}{Marsi. Ar'voir.}{}{-4}{}{0}{}
-{124}{Marsi. Moi avoir kék'chose pour vous.}{}{-4}{}{43}{}
+{124}{Marsi. Moi avoir kÃ©k'chose pour vous.}{}{-4}{}{43}{}
 {125}{E:}{}{1}{}{0}{}
-{126}{Assassin ! Vous méritez la mort pour ce que vous avez fait à Monsieur Noir !}{Assassin ! Vous méritez la mort pour ce que vous avez fait à Monsieur Noir !}{}{}{}{}
-{127}{J'ignore de quoi vous parlez. Je ne " fabrique " pas de passeports ; c'est contraire à la loi.}{J'ignore de quoi vous parlez. Je ne " fabrique " pas de passeports ; c'est contraire à la loi.}{}{}{}{}
-{128}{Monsieur Priscillien Crêterousse ne serait certainement pas d'accord avec vous... [Vous lui montrez le passeport.]}{}{5}{in5701}{132}{}
-{129}{Allons, Monsieur Razzia... Je suis des vôtres...}{}{5}{rp1001, ni5701}{136}{}
-{130}{Le nom de Priscillien Crêterousse vous rafraîchirait-il la mémoire ?}{}{5}{ni5701}{154}{}
+{126}{Assassin ! Vous mÃ©ritez la mort pour ce que vous avez fait Ã  Monsieur Noir !}{Assassin ! Vous mÃ©ritez la mort pour ce que vous avez fait Ã  Monsieur Noir !}{}{}{}{}
+{127}{J'ignore de quoi vous parlez. Je ne " fabrique " pas de passeports ; c'est contraire Ã  la loi.}{J'ignore de quoi vous parlez. Je ne " fabrique " pas de passeports ; c'est contraire Ã  la loi.}{}{}{}{}
+{128}{Monsieur Priscillien CrÃªterousse ne serait certainement pas d'accord avec vous... [Vous lui montrez le passeport.]}{}{5}{in5701}{132}{}
+{129}{Allons, Monsieur Razzia... Je suis des vÃ´tres...}{}{5}{rp1001, ni5701}{136}{}
+{130}{Le nom de Priscillien CrÃªterousse vous rafraÃ®chirait-il la mÃ©moire ?}{}{5}{ni5701}{154}{}
 {131}{E:}{}{1}{}{0}{}
-{132}{[Il a l'air choqué et légèrement inquiet.] Où l'avez-vous trouvé ?}{[Il a l'air choqué et légèrement inquiet.] Où l'avez-vous trouvé ?}{}{}{}{}
-{133}{Je l'ai trouvé sur sa dépouille, à l'endroit de l'accident du Zéphyr.}{}{5}{}{136}{}
-{134}{Près du Zéphyr, sur le corps d'un homme mort  au sujet duquel je recherche des informations.}{}{5}{}{136}{}
+{132}{[Il a l'air choquÃ© et lÃ©gÃ¨rement inquiet.] OÃ¹ l'avez-vous trouvÃ© ?}{[Il a l'air choquÃ© et lÃ©gÃ¨rement inquiet.] OÃ¹ l'avez-vous trouvÃ© ?}{}{}{}{}
+{133}{Je l'ai trouvÃ© sur sa dÃ©pouille, Ã  l'endroit de l'accident du ZÃ©phyr.}{}{5}{}{136}{}
+{134}{PrÃ¨s du ZÃ©phyr, sur le corps d'un homme mort  au sujet duquel je recherche des informations.}{}{5}{}{136}{}
 {135}{E:}{}{1}{}{0}{}
-{136}{[Il vous observe avec méfiance.] Qui était cet homme, d'ailleurs ? Vous n'êtes pas le premier à venir m'interroger à son sujet.}{[Il vous observe avec méfiance.] Qui était cet homme, d'ailleurs ? Vous n'êtes pas le premier à venir m'interroger à son sujet.}{}{}{}{}
+{136}{[Il vous observe avec mÃ©fiance.] Qui Ã©tait cet homme, d'ailleurs ? Vous n'Ãªtes pas le premier Ã  venir m'interroger Ã  son sujet.}{[Il vous observe avec mÃ©fiance.] Qui Ã©tait cet homme, d'ailleurs ? Vous n'Ãªtes pas le premier Ã  venir m'interroger Ã  son sujet.}{}{}{}{}
 {137}{Qui d'autre est venu vous voir ?}{}{5}{}{140}{}
-{138}{D'autres personnes sont venues s'enquérir à son sujet ?}{}{5}{}{140}{}
+{138}{D'autres personnes sont venues s'enquÃ©rir Ã  son sujet ?}{}{5}{}{140}{}
 {139}{E:}{}{1}{}{0}{}
-{140}{Deux voyous sont venus me voir juste après le départ du Zéphyr pour Caladon. Ils voulaient obtenir des renseignements à son sujet. Voyant que je refusais de parler, ils ont décidé de me donner quelques... encouragements... [La douleur se lit dans son regard.] J'ignore qui étaient ces individus.}{Deux voyous sont venus me voir juste après le départ du Zéphyr pour Caladon. Ils voulaient obtenir des renseignements à son sujet. Voyant que je refusais de parler, ils ont décidé de me donner quelques... encouragements... [La douleur se lit dans son regard.] J'ignore qui étaient ces individus.}{}{}{}{}
+{140}{Deux voyous sont venus me voir juste aprÃ¨s le dÃ©part du ZÃ©phyr pour Caladon. Ils voulaient obtenir des renseignements Ã  son sujet. Voyant que je refusais de parler, ils ont dÃ©cidÃ© de me donner quelques... encouragements... [La douleur se lit dans son regard.] J'ignore qui Ã©taient ces individus.}{Deux voyous sont venus me voir juste aprÃ¨s le dÃ©part du ZÃ©phyr pour Caladon. Ils voulaient obtenir des renseignements Ã  son sujet. Voyant que je refusais de parler, ils ont dÃ©cidÃ© de me donner quelques... encouragements... [La douleur se lit dans son regard.] J'ignore qui Ã©taient ces individus.}{}{}{}{}
 {141}{Que leur avez-vous dit ?}{}{5}{}{144}{}
 {142}{Qu'ont-ils pu vous soutirer ?}{}{5}{}{144}{}
 {143}{E:}{}{1}{}{0}{}
-{144}{Je leur ai dit que j'avais fabriqué un passeport pour lui et qu'il avait choisi l'identité de Priscillien Crêterousse, gnome originaire de Tarante. Je leur ai également indiqué qu'ils arrivaient trop tard, car leur proie venait d'embarquer à bord du Zéphyr et qu'ils ne pouvaient plus rien faire... C'est du moins ce que je pensais...}{Je leur ai dit que j'avais fabriqué un passeport pour lui et qu'il avait choisi l'identité de Priscillien Crêterousse, gnome originaire de Tarante. Je leur ai également indiqué qu'ils arrivaient trop tard, car leur proie venait d'embarquer à bord du Zéphyr et qu'ils ne pouvaient plus rien faire... C'est du moins ce que je pensais...}{}{}{}{}
+{144}{Je leur ai dit que j'avais fabriquÃ© un passeport pour lui et qu'il avait choisi l'identitÃ© de Priscillien CrÃªterousse, gnome originaire de Tarante. Je leur ai Ã©galement indiquÃ© qu'ils arrivaient trop tard, car leur proie venait d'embarquer Ã  bord du ZÃ©phyr et qu'ils ne pouvaient plus rien faire... C'est du moins ce que je pensais...}{Je leur ai dit que j'avais fabriquÃ© un passeport pour lui et qu'il avait choisi l'identitÃ© de Priscillien CrÃªterousse, gnome originaire de Tarante. Je leur ai Ã©galement indiquÃ© qu'ils arrivaient trop tard, car leur proie venait d'embarquer Ã  bord du ZÃ©phyr et qu'ils ne pouvaient plus rien faire... C'est du moins ce que je pensais...}{}{}{}{}
 {145}{Qu'ont-ils fait ?}{}{5}{}{147}{}
 {146}{E:}{}{1}{}{0}{}
-{147}{Ils ont... " insisté " pour que je leur dise où se trouvait le Zéphyr. J'ai ri amèrement et je leur ai dit qu'ils avaient perdu l'esprit... Maxime, ce vieux dingue, avait construit le Zéphyr dans une usine située en dehors de la ville, et c'était quelque chose...}{Ils ont... " insisté " pour que je leur dise où se trouvait le Zéphyr. J'ai ri amèrement et je leur ai dit qu'ils avaient perdu l'esprit... Maxime, ce vieux dingue, avait construit le Zéphyr dans une usine située en dehors de la ville, et c'était quelque chose...}{}{}{}{}
-{148}{Vous leur avez dit où se trouvait l'usine ?}{}{5}{}{150}{}
+{147}{Ils ont... " insistÃ© " pour que je leur dise oÃ¹ se trouvait le ZÃ©phyr. J'ai ri amÃ¨rement et je leur ai dit qu'ils avaient perdu l'esprit... Maxime, ce vieux dingue, avait construit le ZÃ©phyr dans une usine situÃ©e en dehors de la ville, et c'Ã©tait quelque chose...}{Ils ont... " insistÃ© " pour que je leur dise oÃ¹ se trouvait le ZÃ©phyr. J'ai ri amÃ¨rement et je leur ai dit qu'ils avaient perdu l'esprit... Maxime, ce vieux dingue, avait construit le ZÃ©phyr dans une usine situÃ©e en dehors de la ville, et c'Ã©tait quelque chose...}{}{}{}{}
+{148}{Vous leur avez dit oÃ¹ se trouvait l'usine ?}{}{5}{}{150}{}
 {149}{E:}{}{1}{}{0}{}
-{150}{Je n'y ai même pas pensé. Tout le monde sait où se trouve l'usine de Maxime... C'est cette nuit-là qu'elle a été incendiée. C'est tout ce que je sais.}{Je n'y ai même pas pensé. Tout le monde sait où se trouve l'usine de Maxime... C'est cette nuit-là qu'elle a été incendiée. C'est tout ce que je sais.}{}{}{}{lf5 1}
-{151}{Merci. Vous m'avez été d'une très grande aide.}{}{5}{}{0}{}
+{150}{Je n'y ai mÃªme pas pensÃ©. Tout le monde sait oÃ¹ se trouve l'usine de Maxime... C'est cette nuit-lÃ  qu'elle a Ã©tÃ© incendiÃ©e. C'est tout ce que je sais.}{Je n'y ai mÃªme pas pensÃ©. Tout le monde sait oÃ¹ se trouve l'usine de Maxime... C'est cette nuit-lÃ  qu'elle a Ã©tÃ© incendiÃ©e. C'est tout ce que je sais.}{}{}{}{lf5 1}
+{151}{Merci. Vous m'avez Ã©tÃ© d'une trÃ¨s grande aide.}{}{5}{}{0}{}
 {152}{Merci.}{}{5}{}{0}{}
 {153}{E:}{}{1}{}{0}{}
-{154}{Comme je vous l'ai déjà dit, j'ignore de quoi vous parlez. J'apprécierais grandement que vous preniez congé.}{Comme je vous l'ai déjà dit, j'ignore de quoi vous parlez. J'apprécierais grandement que vous preniez congé.}{}{}{}{}
-{155}{[Prenant un air menaçant.] Ne m'obligez pas à avoir recours à la violence, " monsieur "...}{}{5}{}{136}{}
-{156}{[Prenant un air menaçant.] Je veux des réponses, et je les veux maintenant !}{}{5}{}{136}{}
+{154}{Comme je vous l'ai dÃ©jÃ  dit, j'ignore de quoi vous parlez. J'apprÃ©cierais grandement que vous preniez congÃ©.}{Comme je vous l'ai dÃ©jÃ  dit, j'ignore de quoi vous parlez. J'apprÃ©cierais grandement que vous preniez congÃ©.}{}{}{}{}
+{155}{[Prenant un air menaÃ§ant.] Ne m'obligez pas Ã  avoir recours Ã  la violence, " monsieur "...}{}{5}{}{136}{}
+{156}{[Prenant un air menaÃ§ant.] Je veux des rÃ©ponses, et je les veux maintenant !}{}{5}{}{136}{}
 {157}{E:}{}{1}{}{0}{}
-{158}{Oui. Je peux vous faire acquérir l'expertise en attaque sournoise. Il vous en coûtera 500 pièces d'or. Cela vous intéresse ?}{Oui. Je peux vous faire acquérir l'expertise en attaque sournoise. Il vous en coûtera 500 pièces d'or. Cela vous intéresse ?}{}{}{}{}
+{158}{Oui. Je peux vous faire acquÃ©rir l'expertise en attaque sournoise. Il vous en coÃ»tera 500 piÃ¨ces d'or. Cela vous intÃ©resse ?}{Oui. Je peux vous faire acquÃ©rir l'expertise en attaque sournoise. Il vous en coÃ»tera 500 piÃ¨ces d'or. Cela vous intÃ©resse ?}{}{}{}{}
 {159}{Oui. Tenez. [Vous le payez.]}{}{5}{$$500}{164}{}
-{160}{Je dois d'abord réunir la somme nécessaire. Je reviendrai.}{}{5}{$$-499}{0}{}
-{161}{Euh... Ouais. Voilà argent. [Vous le payez.]}{}{-4}{$$500}{164}{}
+{160}{Je dois d'abord rÃ©unir la somme nÃ©cessaire. Je reviendrai.}{}{5}{$$-499}{0}{}
+{161}{Euh... Ouais. VoilÃ  argent. [Vous le payez.]}{}{-4}{$$500}{164}{}
 {162}{Moi pas avoir argent. Moi revenir.}{}{-4}{$$-499}{0}{}
 {163}{F:}{}{1}{}{0}{}
-{164}{Merci, @pcname@. [Il prend le temps de faire le point sur vos compétences et de vous enseigner quelques nouvelles techniques.] Vous êtes désormais expert en attaque sournoise. Si vous souhaitez devenir maître en la matière, vous devrez trouver le Docteur Edmond Lefourbe. Il se terre Dieu sait où depuis un incident récent à Tarante. Je suis incapable de vous dire où il se trouve...}{Merci, @pcname@. [Il prend le temps de faire le point sur vos compétences et de vous enseigner quelques nouvelles techniques.] Vous êtes désormais expert en attaque sournoise. Si vous souhaitez devenir maître en la matière, vous devrez trouver le Docteur Edmond Lefourbe. Il se terre Dieu sait où depuis un incident récent à Tarante. Je suis incapable de vous dire où il se trouve...}{}{}{}{$$-500, tr4 2, ru2166}
+{164}{Merci, @pcname@. [Il prend le temps de faire le point sur vos compÃ©tences et de vous enseigner quelques nouvelles techniques.] Vous Ãªtes dÃ©sormais expert en attaque sournoise. Si vous souhaitez devenir maÃ®tre en la matiÃ¨re, vous devrez trouver le Docteur Edmond Lefourbe. Il se terre Dieu sait oÃ¹ depuis un incident rÃ©cent Ã  Tarante. Je suis incapable de vous dire oÃ¹ il se trouve...}{Merci, @pcname@. [Il prend le temps de faire le point sur vos compÃ©tences et de vous enseigner quelques nouvelles techniques.] Vous Ãªtes dÃ©sormais expert en attaque sournoise. Si vous souhaitez devenir maÃ®tre en la matiÃ¨re, vous devrez trouver le Docteur Edmond Lefourbe. Il se terre Dieu sait oÃ¹ depuis un incident rÃ©cent Ã  Tarante. Je suis incapable de vous dire oÃ¹ il se trouve...}{}{}{}{$$-500, tr4 2, ru2166}
 {165}{Merci. Au revoir.}{}{5}{}{0}{}
-{166}{Merci. J'ai quelque chose qui pourrait vous intéresser.}{}{5}{}{43}{}
+{166}{Merci. J'ai quelque chose qui pourrait vous intÃ©resser.}{}{5}{}{43}{}
 {167}{Marsi. Ar'voir.}{}{-4}{}{0}{}
-{168}{Marsi. Moi avoir kék'chose pour vous.}{}{-4}{}{43}{}
+{168}{Marsi. Moi avoir kÃ©k'chose pour vous.}{}{-4}{}{43}{}
 {169}{E:}{}{1}{}{0}{}
 

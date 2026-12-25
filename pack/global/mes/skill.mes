@@ -1,36 +1,36 @@
 {0}{Arc}
 {1}{Esquive}
-{2}{Corps à corps}
+{2}{Corps Ã  corps}
 {3}{Lancer}
 {4}{Attaque sournoise}
-{5}{Vol à la tire}
-{6}{Discrétion}
-{7}{Détection de pièges}
+{5}{Vol Ã  la tire}
+{6}{DiscrÃ©tion}
+{7}{DÃ©tection de piÃ¨ges}
 {8}{Jeu}
 {9}{Marchandage}
 {10}{Soins}
 {11}{Persuasion}
-{12}{Réparation}
-{13}{Armes à feu}
+{12}{RÃ©paration}
+{13}{Armes Ã  feu}
 {14}{Crochetage}
-{15}{Désamorçage}
+{15}{DÃ©samorÃ§age}
 {16}{}
 {17}{Apprenti}
 {18}{Expert}
-{19}{Maître}
-{20}{La capacité à se servir d'arcs courts et longs. Cette compétence dépend de votre dextérité (DX).}
-{21}{La capacité à esquiver une attaque ou l'effet d'un piège. Cette compétence dépend de votre dextérité (DX).}
-{22}{La probabilité de porter un coup décisif avec une arme manuelle ou sans arme. Cette compétence dépend de votre dextérité (DX).}
-{23}{La capacité à lancer des couteaux, des pierres, des grenades ou n'importe quel objet blessant. Cette compétence dépend de votre dextérité (DX).}
-{24}{La capacité à provoquer de plus grands dégâts lors d'une attaque par derrière. Cette compétence dépend de votre dextérité (DX).}
-{25}{L'art de voler et de cacher des objets sur d'autres personnes. Cette compétence dépend de votre dextérité (DX).}
-{26}{La capacité à se cacher et à se déplacer furtivement afin d'éviter d'être repéré. Cette compétence dépend de votre perception (PE).}
-{27}{La capacité de localiser des pièges mécaniques à proximité avant leur déclenchement. Cette compétence dépend de votre perception (PE).}
-{28}{La capacité à et la chance de gagner aux jeux de cartes, aux dés et aux autres jeux de hasard. Cette compétence dépend de votre intelligence (IN).}
-{29}{L'art de négocier, utile pour acheter des produits moins cher. Cette compétence dépend de votre volonté (VO).}
-{30}{La capacité à guérir des blessures et réduire des handicaps physiques. Cette compétence dépend de votre intelligence (IN).}
-{31}{La capacité à convaincre quelqu'un de faire quelque chose ou que vous dites la vérité. Cette compétence dépend de votre charisme (CH).}
-{32}{La capacité à réparer des objets. Cette compétence dépend de votre intelligence (IN).}
-{33}{L'adresse au tir avec des armes issues de la technologie. Cette compétence dépend de votre perception (PE).}
-{34}{La capacité à ouvrir des verrous sans clés. Cette compétence dépend de votre dextérité (DX).}
-{35}{La capacité à désamorcer des pièges mécaniques. Cette compétence dépend de votre perception (PE).}
+{19}{MaÃ®tre}
+{20}{La capacitÃ© Ã  se servir d'arcs courts et longs. Cette compÃ©tence dÃ©pend de votre dextÃ©ritÃ© (DX).}
+{21}{La capacitÃ© Ã  esquiver une attaque ou l'effet d'un piÃ¨ge. Cette compÃ©tence dÃ©pend de votre dextÃ©ritÃ© (DX).}
+{22}{La probabilitÃ© de porter un coup dÃ©cisif avec une arme manuelle ou sans arme. Cette compÃ©tence dÃ©pend de votre dextÃ©ritÃ© (DX).}
+{23}{La capacitÃ© Ã  lancer des couteaux, des pierres, des grenades ou n'importe quel objet blessant. Cette compÃ©tence dÃ©pend de votre dextÃ©ritÃ© (DX).}
+{24}{La capacitÃ© Ã  provoquer de plus grands dÃ©gÃ¢ts lors d'une attaque par derriÃ¨re. Cette compÃ©tence dÃ©pend de votre dextÃ©ritÃ© (DX).}
+{25}{L'art de voler et de cacher des objets sur d'autres personnes. Cette compÃ©tence dÃ©pend de votre dextÃ©ritÃ© (DX).}
+{26}{La capacitÃ© Ã  se cacher et Ã  se dÃ©placer furtivement afin d'Ã©viter d'Ãªtre repÃ©rÃ©. Cette compÃ©tence dÃ©pend de votre perception (PE).}
+{27}{La capacitÃ© de localiser des piÃ¨ges mÃ©caniques Ã  proximitÃ© avant leur dÃ©clenchement. Cette compÃ©tence dÃ©pend de votre perception (PE).}
+{28}{La capacitÃ© Ã  et la chance de gagner aux jeux de cartes, aux dÃ©s et aux autres jeux de hasard. Cette compÃ©tence dÃ©pend de votre intelligence (IN).}
+{29}{L'art de nÃ©gocier, utile pour acheter des produits moins cher. Cette compÃ©tence dÃ©pend de votre volontÃ© (VO).}
+{30}{La capacitÃ© Ã  guÃ©rir des blessures et rÃ©duire des handicaps physiques. Cette compÃ©tence dÃ©pend de votre intelligence (IN).}
+{31}{La capacitÃ© Ã  convaincre quelqu'un de faire quelque chose ou que vous dites la vÃ©ritÃ©. Cette compÃ©tence dÃ©pend de votre charisme (CH).}
+{32}{La capacitÃ© Ã  rÃ©parer des objets. Cette compÃ©tence dÃ©pend de votre intelligence (IN).}
+{33}{L'adresse au tir avec des armes issues de la technologie. Cette compÃ©tence dÃ©pend de votre perception (PE).}
+{34}{La capacitÃ© Ã  ouvrir des verrous sans clÃ©s. Cette compÃ©tence dÃ©pend de votre dextÃ©ritÃ© (DX).}
+{35}{La capacitÃ© Ã  dÃ©samorcer des piÃ¨ges mÃ©caniques. Cette compÃ©tence dÃ©pend de votre perception (PE).}

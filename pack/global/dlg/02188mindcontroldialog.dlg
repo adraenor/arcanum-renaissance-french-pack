@@ -1,5 +1,5 @@
-{1}{Oui, mon maître... }{Oui, mon maître}{}{}{}{}
-{5}{[Vous délivrez des instructions.]}{}{1}{}{22}{}
+{1}{Oui, mon maÃ®tre... }{Oui, mon maÃ®tre}{}{}{}{}
+{5}{[Vous dÃ©livrez des instructions.]}{}{1}{}{22}{}
 {6}{B:}{}{1}{}{0}{}
 {11}{E:}{}{1}{}{0}{}
 {22}{Oui....}{Oui....}{}{}{}{}
@@ -9,5 +9,5 @@
 {26}{Attendez ici.}{}{1}{wa 0}{0}{wa, fl 32}
 {27}{Regroupez-vous.}{}{1}{wa 1}{0}{uw1 32}
 {29}{[Retour]}{}{1}{}{1}{}
-{32}{Oui, mon maître... }{Oui, mon maître}{}{}{}{}
+{32}{Oui, mon maÃ®tre... }{Oui, mon maÃ®tre}{}{}{}{}
 
