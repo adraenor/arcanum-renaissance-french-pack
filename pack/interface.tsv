@@ -1127,3 +1127,6 @@ too many effects	Trop d’effets.
 unexpected text after number	Texte inattendu après le nombre.
 unknown attribute	Attribut inconnu.
 Edge scroll speed	Vitesse au bord de l’écran
+Points spent %d/5 · Rank %d/20 · Modifier %+d	Points investis %d/5 · Rang %d/20 · Modificateur %+d
+Next point · Requires %s %d · Gain %+d	Point suivant · %s %d minimum · Gain %+d
+No immediate gain. Repeat the action to spend the point.	Aucun gain immédiat. Répétez l’action pour dépenser le point.
