@@ -1,21 +1,21 @@
 {1}{G:}{G:}{}{}{}{}
 {2}{Bonjour aubergiste.}{}{5}{re 41}{25}{}
-{3}{[Vous hochez la tête en signe de reconnaissance]}{}{5}{re 41}{25}{}
+{3}{[Vous hochez la tÃªte en signe de reconnaissance]}{}{5}{re 41}{25}{}
 {4}{Euh... D'accord...}{}{5}{re-40}{25}{}
-{5}{[Vous lancez un regard mauvais à l'aubergiste]}{}{5}{re-40}{25}{}
+{5}{[Vous lancez un regard mauvais Ã  l'aubergiste]}{}{5}{re-40}{25}{}
 {6}{Je souhaite devenir un expert au jeu.}{}{5}{tr8-1}{43}{et8 94}
 {7}{Je souhaite devenir un expert en marchandage.}{}{5}{tr9-1}{43}{et9 104}
 {13}{Euh... 'jour.}{}{-4}{re 41}{25}{}
-{14}{[Vous hochez la tête en signe de reconnaissance]}{}{-4}{re 41}{25}{}
+{14}{[Vous hochez la tÃªte en signe de reconnaissance]}{}{-4}{re 41}{25}{}
 {15}{Euh...}{}{-4}{re-40}{25}{}
-{16}{[Vous lancez un regard mauvais à l'aubergiste]}{}{-4}{re-40}{25}{}
-{17}{Moi vouloir être espère en jeu.}{}{-4}{tr8-1}{43}{et8 94}
-{18}{Moi vouloir être espère en marchand dallage.}{}{-4}{tr9-1}{43}{et9 104}
+{16}{[Vous lancez un regard mauvais Ã  l'aubergiste]}{}{-4}{re-40}{25}{}
+{17}{Moi vouloir Ãªtre espÃ¨re en jeu.}{}{-4}{tr8-1}{43}{et8 94}
+{18}{Moi vouloir Ãªtre espÃ¨re en marchand dallage.}{}{-4}{tr9-1}{43}{et9 104}
 {24}{E:}{}{1}{}{0}{}
 {25}{Que puis-je faire pour vous ?}{Que puis-je faire pour vous ?}{}{}{}{}
 {26}{J'aimerais boire un verre, je vous prie.}{}{5}{}{79}{}
 {27}{Donnez-moi un verre.}{}{5}{}{79}{}
-{30}{Moi vouloir à boire, siou plaît.}{}{-4}{}{79}{}
+{30}{Moi vouloir Ã  boire, siou plaÃ®t.}{}{-4}{}{79}{}
 {31}{Donner moi verre.}{}{-4}{}{79}{}
 {32}{R:$0,1020-1033}{}{1}{lf1 1}{43}{}
 {33}{R:$0,1040-1049}{}{1}{lf2 1, ss-6}{43}{}
@@ -28,10 +28,10 @@
 {40}{R:$0,1110-1117}{}{1}{lf7 1}{43}{}
 {41}{C:}{}{1}{lf8 1}{43}{}
 {42}{E:}{}{1}{}{0}{}
-{43}{Vous désirez autre chose ?}{Vous désirez autre chose ?}{}{}{}{}
+{43}{Vous dÃ©sirez autre chose ?}{Vous dÃ©sirez autre chose ?}{}{}{}{}
 {44}{J'aimerais boire un verre, je vous prie.}{}{5}{}{79}{}
 {45}{Donnez-moi un verre.}{}{5}{}{79}{}
-{48}{Moi vouloir à boire, siou plaît.}{}{-4}{}{79}{}
+{48}{Moi vouloir Ã  boire, siou plaÃ®t.}{}{-4}{}{79}{}
 {49}{Donner moi verre.}{}{-4}{}{79}{}
 {50}{R:$0,1020-1033}{}{1}{lf1 1}{43}{}
 {51}{R:$0,1040-1049}{}{1}{lf2 1, ss-6}{43}{}
@@ -45,9 +45,9 @@
 {59}{C:}{}{1}{lf8 1}{43}{}
 {60}{E:}{}{1}{}{0}{}
 {61}{Autre chose ?}{Autre chose ?}{}{}{}{}
-{62}{J'aimerais boire un autre verre, s'il vous plaît.}{}{5}{}{79}{}
+{62}{J'aimerais boire un autre verre, s'il vous plaÃ®t.}{}{5}{}{79}{}
 {63}{Donnez-moi un... un autre.}{}{5}{}{79}{}
-{66}{Moi vouloir autre siou... siou plaît.}{}{-4}{}{79}{}
+{66}{Moi vouloir autre siou... siou plaÃ®t.}{}{-4}{}{79}{}
 {67}{N'autre.}{}{-4}{}{79}{}
 {68}{R:$0,1020-1033}{}{1}{lf1 1}{43}{}
 {69}{R:$0,1040-1049}{}{1}{lf2 1, ss-6}{43}{}
@@ -60,44 +60,44 @@
 {76}{R:$0,1110-1117}{}{1}{lf7 1}{43}{}
 {77}{C:}{}{1}{lf8 1}{43}{}
 {78}{E:}{}{1}{}{0}{}
-{79}{Ca fera 2 pièces.}{Ca fera 2 pièces.}{}{}{}{}
-{80}{Certainement. Voilà, monsieur. [Vous le payez.]}{}{5}{$$ 2}{84}{$$-2}
+{79}{Ca fera 2 piÃ¨ces.}{Ca fera 2 piÃ¨ces.}{}{}{}{}
+{80}{Certainement. VoilÃ , monsieur. [Vous le payez.]}{}{5}{$$ 2}{84}{$$-2}
 {81}{Euh... Accord... Vous prendre. [Vous le payez.]}{}{-4}{$$ 2}{84}{$$-2}
 {82}{[vous le payez]}{}{1}{$$ 2}{84}{$$-2}
 {83}{F:}{}{1}{}{0}{re-1}
-{84}{Voilà monsieur... Santé. [Il vous tend un verre.]}{Voilà mademoiselle...}{}{}{}{}
+{84}{VoilÃ  monsieur... SantÃ©. [Il vous tend un verre.]}{VoilÃ  mademoiselle...}{}{}{}{}
 {85}{Merci. [Vous videz le verre.]}{}{5}{}{-26}{}
-{86}{[Vous buvez jusqu'à la dernière goutte.]}{}{5}{}{-26}{}
+{86}{[Vous buvez jusqu'Ã  la derniÃ¨re goutte.]}{}{5}{}{-26}{}
 {87}{Euh... Marsi [Vous videz le verre]}{}{-4}{}{-26}{}
-{88}{[Vous buvez jusqu'à la dernière goutte.]}{}{-4}{}{-26}{}
-{89}{Hé ! Je ne veux pas de ça ici !}{Hé ! Je ne veux pas de ça ici !}{}{}{}{}
+{88}{[Vous buvez jusqu'Ã  la derniÃ¨re goutte.]}{}{-4}{}{-26}{}
+{89}{HÃ© ! Je ne veux pas de Ã§a ici !}{HÃ© ! Je ne veux pas de Ã§a ici !}{}{}{}{}
 {90}{Si vous continuez, je vais devoir vous demander de partir...}{Si vous continuez, je vais devoir vous demander de partir...}{}{}{}{}
-{91}{Arrêtez ! Vous voulez que j'appelle les gardes ?}{Arrêtez ! Vous voulez que j'appelle les gardes ?}{}{}{}{}
-{92}{Je vous préviens ! Laissez mes clients tranquilles !}{Je vous préviens ! Laissez mes clients tranquilles !}{}{}{}{}
-{93}{Hé ! Pas de ça ! Dans quel genre d'établissement vous croyez-vous ?}{Hé ! Pas de ça ! Dans quel genre d'établissement vous croyez-vous ?}{}{}{}{}
-{94}{Je peux vous enseigner cet art. Ca vous coûtera 500 pièces. Les avez-vous ?}{Je peux vous enseigner cet art. Ca vous coûtera 500 pièces. Les avez-vous ?}{}{}{}{}
-{95}{Oui. Voilà. [Vous lui donnez l'argent]}{}{5}{$$500}{100}{}
+{91}{ArrÃªtez ! Vous voulez que j'appelle les gardes ?}{ArrÃªtez ! Vous voulez que j'appelle les gardes ?}{}{}{}{}
+{92}{Je vous prÃ©viens ! Laissez mes clients tranquilles !}{Je vous prÃ©viens ! Laissez mes clients tranquilles !}{}{}{}{}
+{93}{HÃ© ! Pas de Ã§a ! Dans quel genre d'Ã©tablissement vous croyez-vous ?}{HÃ© ! Pas de Ã§a ! Dans quel genre d'Ã©tablissement vous croyez-vous ?}{}{}{}{}
+{94}{Je peux vous enseigner cet art. Ca vous coÃ»tera 500 piÃ¨ces. Les avez-vous ?}{Je peux vous enseigner cet art. Ca vous coÃ»tera 500 piÃ¨ces. Les avez-vous ?}{}{}{}{}
+{95}{Oui. VoilÃ . [Vous lui donnez l'argent]}{}{5}{$$500}{100}{}
 {96}{Je reviendrai quand j'aurai plus d'argent.}{}{5}{$$-499}{0}{}
 {97}{Euh... oui. Tenez [Vous lui donnez l'argent]}{}{-4}{$$500}{100}{}
 {98}{Moi aller chercher plus argent. Moi revenir.}{}{-4}{$$-499}{0}{}
 {99}{F:}{}{1}{}{0}{}
-{100}{Merci. [Il prend le temps de vous expliquer en détail les stratégies du jeu.] Vous êtes désormais un expert au jeu. Si vous souhaitez devenir maître, vous devrez vous adresser à Gurin Hersepierre. Il habite à Tarante mais, tel que je le connais, il sera sûrement au club des gentlemen, pas chez lui.}{Merci. [Il prend le temps de vous expliquer en détail les stratégies du jeu.] Vous êtes désormais un expert au jeu. Si vous souhaitez devenir maître, vous devrez vous adresser à Gurin Hersepierre. Il habite à Tarante mais, tel que je le connais, il sera sûrement au club des gentlemen, pas chez lui.}{}{}{}{tr8 2, ru2168, $$-500}
+{100}{Merci. [Il prend le temps de vous expliquer en dÃ©tail les stratÃ©gies du jeu.] Vous Ãªtes dÃ©sormais un expert au jeu. Si vous souhaitez devenir maÃ®tre, vous devrez vous adresser Ã  Gurin Hersepierre. Il habite Ã  Tarante mais, tel que je le connais, il sera sÃ»rement au club des gentlemen, pas chez lui.}{Merci. [Il prend le temps de vous expliquer en dÃ©tail les stratÃ©gies du jeu.] Vous Ãªtes dÃ©sormais un expert au jeu. Si vous souhaitez devenir maÃ®tre, vous devrez vous adresser Ã  Gurin Hersepierre. Il habite Ã  Tarante mais, tel que je le connais, il sera sÃ»rement au club des gentlemen, pas chez lui.}{}{}{}{tr8 2, ru2168, $$-500}
 {101}{Merci.}{}{5}{}{43}{}
 {102}{Marsi.}{}{-4}{}{43}{}
 {103}{E:}{}{1}{}{0}{}
-{104}{Je peux vous entraîner. Mais ça vous coûtera 500 pièces... Les avez-vous ?}{Je peux vous entraîner. Mais ça vous coûtera 500 pièces... Les avez-vous ?}{}{}{}{}
-{105}{Oui. Voilà. [Vous lui donnez l'argent]}{}{5}{$$500}{110}{}
+{104}{Je peux vous entraÃ®ner. Mais Ã§a vous coÃ»tera 500 piÃ¨ces... Les avez-vous ?}{Je peux vous entraÃ®ner. Mais Ã§a vous coÃ»tera 500 piÃ¨ces... Les avez-vous ?}{}{}{}{}
+{105}{Oui. VoilÃ . [Vous lui donnez l'argent]}{}{5}{$$500}{110}{}
 {106}{Je reviendrai quand j'aurai plus d'argent.}{}{5}{$$-499}{0}{}
 {107}{Euh... oui. Tenez [Vous lui donnez l'argent]}{}{-4}{$$500}{110}{}
 {108}{Moi aller chercher plus argent. Moi revenir.}{}{-4}{$$-499}{0}{}
 {109}{F:}{}{1}{}{0}{}
-{110}{Merci. [Il prend le temps d'évaluer vos techniques, vous prodiguant des astuces et des conseils.] Vous êtes désormais un expert en marchandage. Si vous souhaitez devenir maître, vous devrez vous adresser à Jules Michel Morat. Il habite à Tarante, mais, tel que je le connais, il sera sûrement dans l'une des tavernes de la ville.}{Merci. [Il prend le temps d'évaluer vos techniques, vous prodiguant des astuces et des conseils.] Vous êtes désormais un expert en marchandage. Si vous souhaitez devenir maître, vous devrez vous adresser à Jules Michel Morat. Il habite à Tarante, mais, tel que je le connais, il sera sûrement dans l'une des tavernes de la ville.}{}{}{}{tr9 2, ru2169, $$-500}
+{110}{Merci. [Il prend le temps d'Ã©valuer vos techniques, vous prodiguant des astuces et des conseils.] Vous Ãªtes dÃ©sormais un expert en marchandage. Si vous souhaitez devenir maÃ®tre, vous devrez vous adresser Ã  Jules Michel Morat. Il habite Ã  Tarante, mais, tel que je le connais, il sera sÃ»rement dans l'une des tavernes de la ville.}{Merci. [Il prend le temps d'Ã©valuer vos techniques, vous prodiguant des astuces et des conseils.] Vous Ãªtes dÃ©sormais un expert en marchandage. Si vous souhaitez devenir maÃ®tre, vous devrez vous adresser Ã  Jules Michel Morat. Il habite Ã  Tarante, mais, tel que je le connais, il sera sÃ»rement dans l'une des tavernes de la ville.}{}{}{}{tr9 2, ru2169, $$-500}
 {111}{Merci.}{}{5}{}{0}{}
 {112}{Marsi.}{}{-4}{}{0}{}
 {113}{E:}{}{1}{}{0}{}
 {114}{}{}{}{}{}{}
 {115}{}{}{}{}{}{}
 {116}{}{}{}{}{}{}
-{117}{Hé ! Je ne tolérerai pas ce genre de choses dans mon établissement !}{Hé ! Je ne tolérerai pas ce genre de choses dans mon établissement !}{}{}{}{}
-{118}{Assez ! Vous avez tué suffisamment de mes clients ! En garde !}{Assez ! Vous avez tué suffisamment de mes clients ! En garde !}{}{}{}{}
+{117}{HÃ© ! Je ne tolÃ©rerai pas ce genre de choses dans mon Ã©tablissement !}{HÃ© ! Je ne tolÃ©rerai pas ce genre de choses dans mon Ã©tablissement !}{}{}{}{}
+{118}{Assez ! Vous avez tuÃ© suffisamment de mes clients ! En garde !}{Assez ! Vous avez tuÃ© suffisamment de mes clients ! En garde !}{}{}{}{}
 

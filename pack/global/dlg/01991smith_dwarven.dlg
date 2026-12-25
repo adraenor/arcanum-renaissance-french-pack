@@ -3,10 +3,10 @@
 {3}{T:12, 2}{}{1}{}{29}{}
 {4}{Que vendez-vous ?}{}{5}{}{41}{}
 {5}{Argh... Vous avoir quoi ?}{}{-4}{}{41}{}
-{6}{Pouvez-vous effectuer une réparation pour moi ?}{}{5}{}{0}{ri}
-{7}{Euh... Vous réparer choses ?}{}{-4}{}{0}{ri}
+{6}{Pouvez-vous effectuer une rÃ©paration pour moi ?}{}{5}{}{0}{ri}
+{7}{Euh... Vous rÃ©parer choses ?}{}{-4}{}{0}{ri}
 {8}{E:}{}{1}{}{0}{}
-{9}{[Il vous regarde attentivement.] Arrêtez-vous là, mage ! Je sens que vous êtes très puissant. Je ne peux vous autoriser à pénétrer ici, j'ai travaillé trop dur pour que votre aura dévoyée vienne tout réduire en poussière.}{[Il vous regarde attentivement.] Arrêtez-vous là, mage ! Je sens que vous êtes très puissante. Je ne peux vous autoriser à pénétrer ici, j'ai travaillé trop dur pour que votre aura dévoyée vienne tout réduire en poussière.}{}{}{}{lf1 1}
+{9}{[Il vous regarde attentivement.] ArrÃªtez-vous lÃ , mage ! Je sens que vous Ãªtes trÃ¨s puissant. Je ne peux vous autoriser Ã  pÃ©nÃ©trer ici, j'ai travaillÃ© trop dur pour que votre aura dÃ©voyÃ©e vienne tout rÃ©duire en poussiÃ¨re.}{[Il vous regarde attentivement.] ArrÃªtez-vous lÃ , mage ! Je sens que vous Ãªtes trÃ¨s puissante. Je ne peux vous autoriser Ã  pÃ©nÃ©trer ici, j'ai travaillÃ© trop dur pour que votre aura dÃ©voyÃ©e vienne tout rÃ©duire en poussiÃ¨re.}{}{}{}{lf1 1}
 {10}{I:}{}{1}{}{0}{re -3}
 {11}{F:}{}{1}{}{0}{re -1}
 {12}{E:}{}{1}{}{0}{}
@@ -15,42 +15,42 @@
 {15}{C'est un plaisir de vous revoir. Que puis-je faire pour vous aujourd'hui ?}{C'est un plaisir de vous revoir. Que puis-je faire pour vous aujourd'hui ?}{}{}{}{}
 {16}{T:12, 2}{}{1}{}{29}{}
 {17}{B:}{}{1}{}{29}{}
-{18}{Pouvez-vous effectuer une réparation pour moi ?}{}{5}{}{0}{ri}
-{19}{Euh... Vous réparer choses ?}{}{-4}{}{0}{ri}
+{18}{Pouvez-vous effectuer une rÃ©paration pour moi ?}{}{5}{}{0}{ri}
+{19}{Euh... Vous rÃ©parer choses ?}{}{-4}{}{0}{ri}
 {20}{E:}{}{1}{}{0}{}
-{21}{Vous me semblez être un grand technologiste. C'est un honneur de faire votre connaissance, monsieur. Y a-t-il quelque chose que je puisse faire pour vous ?}{Vous me semblez être une grande technologiste. C'est un honneur de faire votre connaissance, madame. Y a-t-il quelque chose que je puisse faire pour vous ?}{}{}{}{}
+{21}{Vous me semblez Ãªtre un grand technologiste. C'est un honneur de faire votre connaissance, monsieur. Y a-t-il quelque chose que je puisse faire pour vous ?}{Vous me semblez Ãªtre une grande technologiste. C'est un honneur de faire votre connaissance, madame. Y a-t-il quelque chose que je puisse faire pour vous ?}{}{}{}{}
 {22}{T:12, 2}{}{1}{}{29}{}
 {23}{Que vendez-vous ?}{}{5}{}{41}{}
 {24}{Argh... Vous avoir quoi ?}{}{-4}{}{41}{}
-{25}{Pouvez-vous effectuer une réparation pour moi ?}{}{5}{}{0}{ri}
-{26}{Euh... Vous réparer choses ?}{}{-4}{}{0}{ri}
+{25}{Pouvez-vous effectuer une rÃ©paration pour moi ?}{}{5}{}{0}{ri}
+{26}{Euh... Vous rÃ©parer choses ?}{}{-4}{}{0}{ri}
 {27}{B:}{}{1}{}{29}{}
 {28}{E:}{}{1}{}{0}{}
 {29}{Y a-t-il autre chose ?}{Y a-t-il autre chose ?}{}{}{}{}
 {30}{T:12, 2}{}{1}{}{29}{}
-{31}{Pouvez-vous effectuer une réparation pour moi ?}{}{5}{}{0}{ri}
-{32}{Euh... Vous réparer choses ?}{}{-4}{}{0}{ri}
+{31}{Pouvez-vous effectuer une rÃ©paration pour moi ?}{}{5}{}{0}{ri}
+{32}{Euh... Vous rÃ©parer choses ?}{}{-4}{}{0}{ri}
 {33}{B:}{}{1}{}{29}{}
-{34}{Où puis-je trouver quelqu'un susceptible de me fournir un entraînement d'expert en matière de corps à corps ?}{}{5}{tr2 1, tr2 -1}{61}{}
-{35}{Où trouver 'traîneur coracor ? Pour entraîner moi !}{}{-4}{tr2 1, tr2 -1}{61}{}
+{34}{OÃ¹ puis-je trouver quelqu'un susceptible de me fournir un entraÃ®nement d'expert en matiÃ¨re de corps Ã  corps ?}{}{5}{tr2 1, tr2 -1}{61}{}
+{35}{OÃ¹ trouver 'traÃ®neur coracor ? Pour entraÃ®ner moi !}{}{-4}{tr2 1, tr2 -1}{61}{}
 {36}{E:}{}{1}{}{0}{}
 {37}{}{}{}{}{}{}
 {38}{}{}{}{}{}{}
 {39}{}{}{}{}{}{}
 {40}{}{}{}{}{}{}
-{41}{Je fabrique des armures et des armes artisanales en employant les techniques de l'artisanat nain les plus évoluées. Jetez donc un coup d'oeil... Vous ne pourrez être qu'impressionné devant la qualité de mes articles.}{Je fabrique des armures et des armes artisanales en employant les techniques de l'artisanat nain les plus évoluées. Jetez donc un coup d'oeil... Vous ne pourrez être qu'impressionnée devant la qualité de mes articles.}{}{}{}{}
+{41}{Je fabrique des armures et des armes artisanales en employant les techniques de l'artisanat nain les plus Ã©voluÃ©es. Jetez donc un coup d'oeil... Vous ne pourrez Ãªtre qu'impressionnÃ© devant la qualitÃ© de mes articles.}{Je fabrique des armures et des armes artisanales en employant les techniques de l'artisanat nain les plus Ã©voluÃ©es. Jetez donc un coup d'oeil... Vous ne pourrez Ãªtre qu'impressionnÃ©e devant la qualitÃ© de mes articles.}{}{}{}{}
 {42}{T:12, 2}{}{1}{}{29}{}
-{43}{Pouvez-vous effectuer une réparation pour moi ?}{}{5}{}{0}{ri}
-{44}{Euh... Vous réparer choses ?}{}{-4}{}{0}{ri}
+{43}{Pouvez-vous effectuer une rÃ©paration pour moi ?}{}{5}{}{0}{ri}
+{44}{Euh... Vous rÃ©parer choses ?}{}{-4}{}{0}{ri}
 {45}{B:}{}{1}{}{29}{}
 {46}{E:}{}{1}{}{0}{}
 {47}{Qu'est-ce que vous voulez encore, @pcname@ ?}{Qu'est-ce que vous voulez encore, @pcname@ ?}{}{}{}{}
 {48}{T:12, 2}{}{1}{}{29}{}
 {49}{B:}{}{1}{}{29}{}
-{50}{Pouvez-vous effectuer une réparation pour moi ?}{}{5}{}{0}{ri}
-{51}{Euh... Vous réparer choses ?}{}{-4}{}{0}{ri}
+{50}{Pouvez-vous effectuer une rÃ©paration pour moi ?}{}{5}{}{0}{ri}
+{51}{Euh... Vous rÃ©parer choses ?}{}{-4}{}{0}{ri}
 {52}{E:}{}{1}{}{0}{}
-{53}{Ecoutez, il y a des engins technologiques fragiles ici ! Veuillez sortir immédiatement !}{Ecoutez, il y a des engins technologiques fragiles ici ! Veuillez sortir immédiatement !}{}{}{}{lf2 1}
+{53}{Ecoutez, il y a des engins technologiques fragiles ici ! Veuillez sortir immÃ©diatement !}{Ecoutez, il y a des engins technologiques fragiles ici ! Veuillez sortir immÃ©diatement !}{}{}{}{lf2 1}
 {54}{I:}{}{1}{}{0}{re -3}
 {55}{F:}{}{1}{}{0}{re -1}
 {56}{E:}{}{1}{}{0}{}
@@ -58,7 +58,7 @@
 {58}{I:}{}{1}{}{0}{re -3}
 {59}{F:}{}{1}{}{0}{re -1}
 {60}{E:}{}{1}{}{0}{}
-{61}{Vous trouverez un expert en matière de corps à corps sur l'Ile du Désespoir ou bien à Racine Noire.}{Vous trouverez un expert en matière de corps à corps sur l'Ile du Désespoir ou bien à Racine Noire.}{}{}{}{ru 2179}
+{61}{Vous trouverez un expert en matiÃ¨re de corps Ã  corps sur l'Ile du DÃ©sespoir ou bien Ã  Racine Noire.}{Vous trouverez un expert en matiÃ¨re de corps Ã  corps sur l'Ile du DÃ©sespoir ou bien Ã  Racine Noire.}{}{}{}{ru 2179}
 {62}{Merci.}{}{5}{}{29}{}
 {63}{Marsi.}{}{-4}{}{29}{}
 {64}{E:}{}{1}{}{0}{}

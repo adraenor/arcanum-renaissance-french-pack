@@ -1,4 +1,4 @@
-{1}{Au nom de Nasrudin, les Panarii vous souhaitent la bienvenue dans leur temple. En quoi puis-je vous être utile aujourd'hui, mon ami ?}{Au nom de Nasrudin, les Panarii vous souhaitent la bienvenue dans leur temple. En quoi puis-je vous être utile aujourd'hui, mon amie ?}{}{}{}{}
+{1}{Au nom de Nasrudin, les Panarii vous souhaitent la bienvenue dans leur temple. En quoi puis-je vous Ãªtre utile aujourd'hui, mon ami ?}{Au nom de Nasrudin, les Panarii vous souhaitent la bienvenue dans leur temple. En quoi puis-je vous Ãªtre utile aujourd'hui, mon amie ?}{}{}{}{}
 {2}{Que savez-vous des Panarii ?}{}{5}{}{27}{}
 {3}{J'ai besoin de vos services...}{}{5}{}{9}{}
 {5}{Quoi Pa-na-r-i ?}{}{-4}{}{27}{}
@@ -16,91 +16,91 @@
 {20}{Moi encore questions sur Pa-na-ri...}{}{-4}{gf2269 1}{35}{}
 {21}{Moi encore avoir besoin d'aide !}{}{-4}{}{9}{}
 {22}{E:}{}{1}{}{134}{}
-{27}{La religion des Panarii repose sur les enseignements de Nasrudin, un elfe qui vivait au temps de l'Ere des légendes. En tant que chef du Conseil Elfique, Nasrudin jouait le rôle de guide pour toutes les races, jusqu'à l'arrivée au pouvoir d'Arronax et de ses terribles acolytes. Nasrudin déclara la guerre à Arronax et finit par le vaincre... L'église Panarii fut fondée peu de temps après.}{La religion des Panarii repose sur les enseignements de Nasrudin, un elfe qui vivait au temps de l'Ere des légendes. En tant que chef du Conseil Elfique, Nasrudin jouait le rôle de guide pour toutes les races, jusqu'à l'arrivée au pouvoir d'Arronax et de ses terribles acolytes. Nasrudin déclara la guerre à Arronax et finit par le vaincre... L'église Panarii fut fondée peu de temps après.}{}{}{}{}
+{27}{La religion des Panarii repose sur les enseignements de Nasrudin, un elfe qui vivait au temps de l'Ere des lÃ©gendes. En tant que chef du Conseil Elfique, Nasrudin jouait le rÃ´le de guide pour toutes les races, jusqu'Ã  l'arrivÃ©e au pouvoir d'Arronax et de ses terribles acolytes. Nasrudin dÃ©clara la guerre Ã  Arronax et finit par le vaincre... L'Ã©glise Panarii fut fondÃ©e peu de temps aprÃ¨s.}{La religion des Panarii repose sur les enseignements de Nasrudin, un elfe qui vivait au temps de l'Ere des lÃ©gendes. En tant que chef du Conseil Elfique, Nasrudin jouait le rÃ´le de guide pour toutes les races, jusqu'Ã  l'arrivÃ©e au pouvoir d'Arronax et de ses terribles acolytes. Nasrudin dÃ©clara la guerre Ã  Arronax et finit par le vaincre... L'Ã©glise Panarii fut fondÃ©e peu de temps aprÃ¨s.}{}{}{}{}
 {28}{Puis-je vous poser d'autres questions sur les Panarii ?}{}{5}{}{35}{}
-{29}{Encore quelques questions d'ordre général...}{}{5}{}{14}{}
+{29}{Encore quelques questions d'ordre gÃ©nÃ©ral...}{}{5}{}{14}{}
 {31}{Moi encore questions sur Pa-na-ri...}{}{-4}{}{35}{}
 {32}{Moi toujours avoir questions...}{}{-4}{}{14}{}
 {33}{E:}{}{1}{}{134}{}
-{35}{Mais bien sûr...}{Mais bien sûr...}{}{}{}{}
-{36}{Qu'est-ce que l'Ere des légendes ?}{}{5}{}{47}{}
-{37}{Qu'était le Conseil Elfique ?}{}{5}{}{55}{}
+{35}{Mais bien sÃ»r...}{Mais bien sÃ»r...}{}{}{}{}
+{36}{Qu'est-ce que l'Ere des lÃ©gendes ?}{}{5}{}{47}{}
+{37}{Qu'Ã©tait le Conseil Elfique ?}{}{5}{}{55}{}
 {38}{Que pouvez-vous me dire de plus au sujet de Nasrudin ?}{}{5}{}{63}{}
 {39}{Que pouvez-vous me dire de plus au sujet d'Arronax ?}{}{5}{}{98}{}
-{40}{Encore quelques questions d'ordre général...}{}{5}{}{14}{}
-{41}{Quoi Ere des légendes ?}{}{-4}{}{47}{}
+{40}{Encore quelques questions d'ordre gÃ©nÃ©ral...}{}{5}{}{14}{}
+{41}{Quoi Ere des lÃ©gendes ?}{}{-4}{}{47}{}
 {42}{Quoi Con-ci-ile E-e-fi-que ?}{}{-4}{}{55}{}
 {43}{Qui Nass-rou-dine ?}{}{-4}{}{63}{}
 {44}{Qui A-r-o-naxe ?}{}{-4}{}{98}{}
 {45}{Moi toujours avoir questions...}{}{-4}{}{14}{}
-{47}{Pendant l'Ere des légendes, mille cinq cents à deux mille ans plus tôt, la magie occupait une place bien plus importante qu'aujourd'hui, avant que les mages ne partent pour Tulla. C'était au temps des dragons, des chevaliers et des royaumes. Au temps du Conseil Elfique...}{Pendant l'Ere des légendes, mille cinq cents à deux mille ans plus tôt, la magie occupait une place bien plus importante qu'aujourd'hui, avant que les mages ne partent pour Tulla. C'était au temps des dragons, des chevaliers et des royaumes. Au temps du Conseil Elfique...}{}{}{}{}
+{47}{Pendant l'Ere des lÃ©gendes, mille cinq cents Ã  deux mille ans plus tÃ´t, la magie occupait une place bien plus importante qu'aujourd'hui, avant que les mages ne partent pour Tulla. C'Ã©tait au temps des dragons, des chevaliers et des royaumes. Au temps du Conseil Elfique...}{Pendant l'Ere des lÃ©gendes, mille cinq cents Ã  deux mille ans plus tÃ´t, la magie occupait une place bien plus importante qu'aujourd'hui, avant que les mages ne partent pour Tulla. C'Ã©tait au temps des dragons, des chevaliers et des royaumes. Au temps du Conseil Elfique...}{}{}{}{}
 {48}{J'ai d'autres questions sur les Panarii...}{}{5}{}{35}{}
-{49}{Encore quelques questions d'ordre général...}{}{5}{}{14}{}
+{49}{Encore quelques questions d'ordre gÃ©nÃ©ral...}{}{5}{}{14}{}
 {51}{Moi encore questions sur Pa-na-ri...}{}{-4}{}{35}{}
 {52}{Moi toujours avoir questions...}{}{-4}{}{14}{}
 {53}{E:}{}{1}{}{134}{}
-{55}{Le Conseil Elfique était un groupe d'elfes et de mages qui veillaient au bien-être de toutes les races d'Arcanum,  et obéissaient à Nasrudin, un elfe sage et puissant qui demeura à la tête du Conseil pendant plus de mille ans. }{Le Conseil Elfique était un groupe d'elfes et de mages qui veillaient au bien-être de toutes les races d'Arcanum,  et obéissaient à Nasrudin, un elfe sage et puissant qui demeura à la tête du Conseil pendant plus de mille ans. }{}{}{}{}
+{55}{Le Conseil Elfique Ã©tait un groupe d'elfes et de mages qui veillaient au bien-Ãªtre de toutes les races d'Arcanum,  et obÃ©issaient Ã  Nasrudin, un elfe sage et puissant qui demeura Ã  la tÃªte du Conseil pendant plus de mille ans. }{Le Conseil Elfique Ã©tait un groupe d'elfes et de mages qui veillaient au bien-Ãªtre de toutes les races d'Arcanum,  et obÃ©issaient Ã  Nasrudin, un elfe sage et puissant qui demeura Ã  la tÃªte du Conseil pendant plus de mille ans. }{}{}{}{}
 {56}{J'ai d'autres questions sur les Panarii...}{}{5}{}{35}{}
-{57}{Encore quelques questions d'ordre général...}{}{5}{}{14}{}
+{57}{Encore quelques questions d'ordre gÃ©nÃ©ral...}{}{5}{}{14}{}
 {59}{Moi encore questions sur Pa-na-ri...}{}{-4}{}{35}{}
 {60}{Moi toujours avoir questions...}{}{-4}{}{14}{}
 {61}{E:}{}{1}{}{134}{}
-{63}{Nasrudin était le bienveillant chef du Conseil Elfique. Pendant toute la durée de son règne millénaire, toutes les races connurent paix et prospérité. Ses enseignements, regroupés dans l'Archéon sacré, forment la pierre angulaire de la religion Panarii.}{Nasrudin était le bienveillant chef du Conseil Elfique. Pendant toute la durée de son règne millénaire, toutes les races connurent paix et prospérité. Ses enseignements, regroupés dans l'Archéon sacré, forment la pierre angulaire de la religion Panarii.}{}{}{}{ru 2189}
-{64}{Y a-t-il des prophéties qui prévoient son retour ?}{}{5}{}{124}{}
-{65}{L'Archéon ? Où puis-je en trouver un exemplaire ?}{}{5}{}{75}{}
+{63}{Nasrudin Ã©tait le bienveillant chef du Conseil Elfique. Pendant toute la durÃ©e de son rÃ¨gne millÃ©naire, toutes les races connurent paix et prospÃ©ritÃ©. Ses enseignements, regroupÃ©s dans l'ArchÃ©on sacrÃ©, forment la pierre angulaire de la religion Panarii.}{Nasrudin Ã©tait le bienveillant chef du Conseil Elfique. Pendant toute la durÃ©e de son rÃ¨gne millÃ©naire, toutes les races connurent paix et prospÃ©ritÃ©. Ses enseignements, regroupÃ©s dans l'ArchÃ©on sacrÃ©, forment la pierre angulaire de la religion Panarii.}{}{}{}{ru 2189}
+{64}{Y a-t-il des prophÃ©ties qui prÃ©voient son retour ?}{}{5}{}{124}{}
+{65}{L'ArchÃ©on ? OÃ¹ puis-je en trouver un exemplaire ?}{}{5}{}{75}{}
 {66}{J'ai d'autres questions sur les Panarii...}{}{5}{}{35}{}
-{67}{Encore quelques questions d'ordre général...}{}{5}{}{14}{}
+{67}{Encore quelques questions d'ordre gÃ©nÃ©ral...}{}{5}{}{14}{}
 {69}{Euh... Nass-rou-dine revenir ?}{}{-4}{}{124}{}
-{70}{Ar-k-ké-on ? Où moi voir ça ?}{}{-4}{}{75}{}
+{70}{Ar-k-kÃ©-on ? OÃ¹ moi voir Ã§a ?}{}{-4}{}{75}{}
 {71}{Moi encore questions sur Pa-na-ri...}{}{-4}{}{35}{}
 {72}{Moi toujours avoir questions...}{}{-4}{}{14}{}
 {73}{E:}{}{1}{}{134}{}
-{75}{Le livre sacré qui regroupe les enseignements de Nasrudin ? Il se trouve dans le premier temple Panarii à Caladon. C'est là que vous pourrez le consulter...}{Le livre sacré qui regroupe les enseignements de Nasrudin ? Il se trouve dans le premier temple Panarii à Caladon. C'est là que vous pourrez le consulter...}{}{}{}{ru 2190}
+{75}{Le livre sacrÃ© qui regroupe les enseignements de Nasrudin ? Il se trouve dans le premier temple Panarii Ã  Caladon. C'est lÃ  que vous pourrez le consulter...}{Le livre sacrÃ© qui regroupe les enseignements de Nasrudin ? Il se trouve dans le premier temple Panarii Ã  Caladon. C'est lÃ  que vous pourrez le consulter...}{}{}{}{ru 2190}
 {77}{J'ai d'autres questions sur les Panarii...}{}{5}{}{35}{}
-{78}{Encore quelques questions d'ordre général...}{}{5}{}{14}{}
+{78}{Encore quelques questions d'ordre gÃ©nÃ©ral...}{}{5}{}{14}{}
 {81}{Moi encore questions sur Pa-na-ri...}{}{-4}{}{35}{}
 {82}{Moi toujours avoir questions...}{}{-4}{}{14}{}
 {83}{E:}{}{1}{}{134}{}
 {84}{}{}{}{}{}{}
-{85}{Bien sûr. [Il marque la carte.] Si vous souhaitez vous y rendre, je vous conseille de réserver une place sur un bateau. J'ai entendu dire qu'on pouvait également y aller par la montagne, mais ce n'est certainement pas le moyen le plus sûr...}{Bien sûr. [Il marque la carte.] Si vous souhaitez vous y rendre, je vous conseille de réserver une place sur un bateau. J'ai entendu dire qu'on pouvait également y aller par la montagne, mais ce n'est certainement pas le moyen le plus sûr...}{}{}{}{mm 4}
+{85}{Bien sÃ»r. [Il marque la carte.] Si vous souhaitez vous y rendre, je vous conseille de rÃ©server une place sur un bateau. J'ai entendu dire qu'on pouvait Ã©galement y aller par la montagne, mais ce n'est certainement pas le moyen le plus sÃ»r...}{Bien sÃ»r. [Il marque la carte.] Si vous souhaitez vous y rendre, je vous conseille de rÃ©server une place sur un bateau. J'ai entendu dire qu'on pouvait Ã©galement y aller par la montagne, mais ce n'est certainement pas le moyen le plus sÃ»r...}{}{}{}{mm 4}
 {86}{J'ai d'autres questions sur les Panarii...}{}{5}{}{35}{}
-{87}{Encore quelques questions d'ordre général...}{}{5}{}{14}{}
+{87}{Encore quelques questions d'ordre gÃ©nÃ©ral...}{}{5}{}{14}{}
 {89}{Moi encore questions sur Pa-na-ri...}{}{-4}{}{35}{}
 {90}{Moi toujours avoir questions...}{}{-4}{}{14}{}
 {91}{E:}{}{1}{}{134}{}
 {92}{}{}{}{}{}{}
-{98}{Arronax était un elfe maléfique qui s'empara du pouvoir pendant l'Ere des légendes. Persuadé que seuls lui et ses compagnons étaient aptes à régner, il décida d'exterminer toutes les autres races. Nasrudin, dans sa miséricorde, vola à notre secours et, selon les termes de l'Archéon, " ... il vainquit Arronax et le bannit pour toujours dans le Néant ".}{Arronax était un elfe maléfique qui s'empara du pouvoir pendant l'Ere des légendes. Persuadé que seuls lui et ses compagnons étaient aptes à régner, il décida d'exterminer toutes les autres races. Nasrudin, dans sa miséricorde, vola à notre secours et, selon les termes de l'Archéon, " ... il vainquit Arronax et le bannit pour toujours dans le Néant ".}{}{}{}{gf2344 1, ru 2188}
+{98}{Arronax Ã©tait un elfe malÃ©fique qui s'empara du pouvoir pendant l'Ere des lÃ©gendes. PersuadÃ© que seuls lui et ses compagnons Ã©taient aptes Ã  rÃ©gner, il dÃ©cida d'exterminer toutes les autres races. Nasrudin, dans sa misÃ©ricorde, vola Ã  notre secours et, selon les termes de l'ArchÃ©on, " ... il vainquit Arronax et le bannit pour toujours dans le NÃ©ant ".}{Arronax Ã©tait un elfe malÃ©fique qui s'empara du pouvoir pendant l'Ere des lÃ©gendes. PersuadÃ© que seuls lui et ses compagnons Ã©taient aptes Ã  rÃ©gner, il dÃ©cida d'exterminer toutes les autres races. Nasrudin, dans sa misÃ©ricorde, vola Ã  notre secours et, selon les termes de l'ArchÃ©on, " ... il vainquit Arronax et le bannit pour toujours dans le NÃ©ant ".}{}{}{}{gf2344 1, ru 2188}
 {99}{Qu'entendez-vous par " bannir " ?}{}{5}{}{110}{}
-{100}{Qu'est-ce que l'Archéon ?}{}{5}{}{75}{}
+{100}{Qu'est-ce que l'ArchÃ©on ?}{}{5}{}{75}{}
 {101}{J'ai d'autres questions sur les Panarii...}{}{5}{}{35}{}
-{102}{Encore quelques questions d'ordre général...}{}{5}{}{14}{}
-{104}{Quoi ça veut dire " bannir " ?}{}{-4}{}{110}{}
-{105}{Ar-k-ké-on ? Quoi ça ?}{}{-4}{}{75}{}
+{102}{Encore quelques questions d'ordre gÃ©nÃ©ral...}{}{5}{}{14}{}
+{104}{Quoi Ã§a veut dire " bannir " ?}{}{-4}{}{110}{}
+{105}{Ar-k-kÃ©-on ? Quoi Ã§a ?}{}{-4}{}{75}{}
 {106}{Moi encore questions sur Pa-na-ri...}{}{-4}{}{35}{}
 {107}{Moi toujours avoir questions...}{}{-4}{}{14}{}
 {108}{E:}{}{1}{}{134}{}
-{110}{Nous ne savons pas exactement... Il n'y a plus de bannissements de nos jours. Nous pensons que cette opération exigeait une puissante magie, et qu'une fois banni, l'individu en question ne pouvait plus revenir. C'est du moins ce que raconte l'Archéon, et c'est ce que nous croyons...}{Nous ne savons pas exactement... Il n'y a plus de bannissements de nos jours. Nous pensons que cette opération exigeait une puissante magie, et qu'une fois banni, l'individu en question ne pouvait plus revenir. " Le Néant " désigne le lieu où sont envoyés les bannis, mais personne ne sait si cet endroit existe réellement. C'est du moins ce que raconte l'Archéon, et c'est ce que nous croyons...}{}{}{}{}
+{110}{Nous ne savons pas exactement... Il n'y a plus de bannissements de nos jours. Nous pensons que cette opÃ©ration exigeait une puissante magie, et qu'une fois banni, l'individu en question ne pouvait plus revenir. C'est du moins ce que raconte l'ArchÃ©on, et c'est ce que nous croyons...}{Nous ne savons pas exactement... Il n'y a plus de bannissements de nos jours. Nous pensons que cette opÃ©ration exigeait une puissante magie, et qu'une fois banni, l'individu en question ne pouvait plus revenir. " Le NÃ©ant " dÃ©signe le lieu oÃ¹ sont envoyÃ©s les bannis, mais personne ne sait si cet endroit existe rÃ©ellement. C'est du moins ce que raconte l'ArchÃ©on, et c'est ce que nous croyons...}{}{}{}{}
 {111}{Y a-t-il eu d'autres bannissements ?}{}{5}{}{114}{}
-{112}{Autres personnes être b-a-n-n-i-es ?}{}{-4}{}{114}{}
-{114}{Oui... L'Archéon mentionne d'autres individus qui ont connu le même sort qu'Arronax. Ils étaient quatre : Gorgoth, Kraka-tur, Kerghan et le Fléau de Kree. C'étaient tous des êtres maléfiques, mais pas autant qu'Arronax. Si vous accédez un jour à l'Archéon, vous en découvrirez plus à leur sujet...}{Oui... L'Archéon mentionne d'autres individus qui ont connu le même sort qu'Arronax. Ils étaient quatre : Gorgoth, Kraka-tur, Kerghan et le Fléau de Kree. C'étaient tous des êtres maléfiques, mais pas autant qu'Arronax. Si vous accédez un jour à l'Archéon, vous en découvrirez plus à leur sujet...}{}{}{}{}
-{115}{Qu'est-ce que l'Archéon ?}{}{5}{}{75}{}
+{112}{Autres personnes Ãªtre b-a-n-n-i-es ?}{}{-4}{}{114}{}
+{114}{Oui... L'ArchÃ©on mentionne d'autres individus qui ont connu le mÃªme sort qu'Arronax. Ils Ã©taient quatre : Gorgoth, Kraka-tur, Kerghan et le FlÃ©au de Kree. C'Ã©taient tous des Ãªtres malÃ©fiques, mais pas autant qu'Arronax. Si vous accÃ©dez un jour Ã  l'ArchÃ©on, vous en dÃ©couvrirez plus Ã  leur sujet...}{Oui... L'ArchÃ©on mentionne d'autres individus qui ont connu le mÃªme sort qu'Arronax. Ils Ã©taient quatre : Gorgoth, Kraka-tur, Kerghan et le FlÃ©au de Kree. C'Ã©taient tous des Ãªtres malÃ©fiques, mais pas autant qu'Arronax. Si vous accÃ©dez un jour Ã  l'ArchÃ©on, vous en dÃ©couvrirez plus Ã  leur sujet...}{}{}{}{}
+{115}{Qu'est-ce que l'ArchÃ©on ?}{}{5}{}{75}{}
 {116}{J'ai d'autres questions sur les Panarii...}{}{5}{}{35}{}
-{117}{Encore quelques questions d'ordre général...}{}{5}{}{14}{}
-{119}{Ar-k-ké-on ? Quoi ça ?}{}{-4}{}{75}{}
+{117}{Encore quelques questions d'ordre gÃ©nÃ©ral...}{}{5}{}{14}{}
+{119}{Ar-k-kÃ©-on ? Quoi Ã§a ?}{}{-4}{}{75}{}
 {120}{Moi encore questions sur Pa-na-ri...}{}{-4}{}{35}{}
 {121}{Moi toujours avoir questions...}{}{-4}{}{14}{}
 {122}{E:}{}{1}{}{134}{}
-{124}{Oui... Il s'agit de la Prophétie de l'Etre Réincarné. Il est écrit dans l'Archéon qu'un jour Nasrudin et Arronax reviendront à Arcanum pour se livrer une ultime bataille...}{Oui... Il s'agit de la Prophétie de l'Etre Réincarné. Il est écrit dans l'Archéon qu'un jour Nasrudin et Arronax reviendront à Arcanum pour se livrer une ultime bataille...}{}{}{}{gf2344 1, gf2004 1}
+{124}{Oui... Il s'agit de la ProphÃ©tie de l'Etre RÃ©incarnÃ©. Il est Ã©crit dans l'ArchÃ©on qu'un jour Nasrudin et Arronax reviendront Ã  Arcanum pour se livrer une ultime bataille...}{Oui... Il s'agit de la ProphÃ©tie de l'Etre RÃ©incarnÃ©. Il est Ã©crit dans l'ArchÃ©on qu'un jour Nasrudin et Arronax reviendront Ã  Arcanum pour se livrer une ultime bataille...}{}{}{}{gf2344 1, gf2004 1}
 {125}{Je ne comprends pas. Nasrudin n'est-il pas mort ?}{}{5}{}{131}{}
-{126}{Ar-k-ké-on ? Où moi voir ça ?}{}{-4}{}{75}{}
+{126}{Ar-k-kÃ©-on ? OÃ¹ moi voir Ã§a ?}{}{-4}{}{75}{}
 {127}{Moi encore questions sur Pa-na-ri...}{}{-4}{}{35}{}
 {128}{Moi toujours avoir questions...}{}{-4}{}{14}{}
 {129}{E:}{}{-4}{}{134}{}
-{131}{Si... Il est mort depuis longtemps... Le sens littéral de la prophétie demeure inconnu... Certains pensent qu'ils seront tous deux réincarnés, d'autres croient que la prophétie n'est qu'une métaphore pour désigner quelque chose de plus moderne. La vérité est que nous ne savons rien...}{Si... Il est mort depuis longtemps... Le sens littéral de la prophétie demeure inconnu... Certains pensent qu'ils seront tous deux réincarnés, d'autres croient que la prophétie n'est qu'une métaphore pour désigner quelque chose de plus moderne. La vérité est que nous ne savons rien...}{}{}{}{}
+{131}{Si... Il est mort depuis longtemps... Le sens littÃ©ral de la prophÃ©tie demeure inconnu... Certains pensent qu'ils seront tous deux rÃ©incarnÃ©s, d'autres croient que la prophÃ©tie n'est qu'une mÃ©taphore pour dÃ©signer quelque chose de plus moderne. La vÃ©ritÃ© est que nous ne savons rien...}{Si... Il est mort depuis longtemps... Le sens littÃ©ral de la prophÃ©tie demeure inconnu... Certains pensent qu'ils seront tous deux rÃ©incarnÃ©s, d'autres croient que la prophÃ©tie n'est qu'une mÃ©taphore pour dÃ©signer quelque chose de plus moderne. La vÃ©ritÃ© est que nous ne savons rien...}{}{}{}{}
 {132}{Et qui est Arronax ?}{}{5}{}{98}{}
-{134}{Je me réjouis de vous voir, mon ami. Voulez-vous un opuscule avant de partir ?}{Je me réjouis de vous voir, mon amie. Voulez-vous un opuscule avant de partir ?}{}{}{}{}
+{134}{Je me rÃ©jouis de vous voir, mon ami. Voulez-vous un opuscule avant de partir ?}{Je me rÃ©jouis de vous voir, mon amie. Voulez-vous un opuscule avant de partir ?}{}{}{}{}
 {135}{Avec plaisir.}{}{5}{}{-2}{}
-{136}{Je préfère poursuivre ma route, merci. Bonne journée...}{}{5}{}{}{fl 145}
+{136}{Je prÃ©fÃ¨re poursuivre ma route, merci. Bonne journÃ©e...}{}{5}{}{}{fl 145}
 {137}{Ouais !}{}{-4}{}{-2}{}
 {141}{Euh... non. Ar'voir.}{}{-4}{}{}{fl 145}
 {143}{Tenez. Au nom de Nasrudin, je vous souhaite bonne route !}{Tenez. Au nom de Nasrudin, je vous souhaite bonne route !}{}{}{}{}

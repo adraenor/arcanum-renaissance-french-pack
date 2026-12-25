@@ -5,18 +5,18 @@
 {5}{Euh... Quoi vous vendre ?}{}{-4}{}{30}{}
 {6}{C:}{}{1}{}{25}{}
 {7}{E:}{}{1}{}{0}{}
-{8}{Hé ! Vous êtes un puissant mage, c'est ça ? Oh ! Je suis si content d'en rencontrer un en vrai ! En quoi puis-je vous être utile, monsieur ?}{Hé ! Vous êtes une puissante mage, c'est ça ? Oh ! Je suis si content d'en rencontrer une en vrai ! En quoi puis-je vous être utile, madame ?}{}{}{}{}
+{8}{HÃ© ! Vous Ãªtes un puissant mage, c'est Ã§a ? Oh ! Je suis si content d'en rencontrer un en vrai ! En quoi puis-je vous Ãªtre utile, monsieur ?}{HÃ© ! Vous Ãªtes une puissante mage, c'est Ã§a ? Oh ! Je suis si content d'en rencontrer une en vrai ! En quoi puis-je vous Ãªtre utile, madame ?}{}{}{}{}
 {9}{T:9, 11}{}{1}{}{25}{}
 {10}{Que vendez-vous ?}{}{5}{}{30}{}
 {11}{Euh... Quoi vous vendre ?}{}{-4}{}{30}{}
 {12}{B:}{}{1}{}{25}{}
 {13}{E:}{}{1}{}{0}{}
-{14}{Vous êtes de retour ? Si vous continuez, @pcname@, ils pourront plus m'arrêter au pub. J'ai bien trop de choses à raconter, avec vos visites régulières dans mon magasin et tout. Quoi qu'il en soit, que puis-je faire pour vous ?}{Vous êtes de retour ? Si vous continuez, @pcname@, ils pourront plus m'arrêter au pub. J'ai bien trop de choses à raconter, avec vos visites régulières dans mon magasin et tout. Quoi qu'il en soit, que puis-je faire pour vous ?}{}{}{}{}
+{14}{Vous Ãªtes de retour ? Si vous continuez, @pcname@, ils pourront plus m'arrÃªter au pub. J'ai bien trop de choses Ã  raconter, avec vos visites rÃ©guliÃ¨res dans mon magasin et tout. Quoi qu'il en soit, que puis-je faire pour vous ?}{Vous Ãªtes de retour ? Si vous continuez, @pcname@, ils pourront plus m'arrÃªter au pub. J'ai bien trop de choses Ã  raconter, avec vos visites rÃ©guliÃ¨res dans mon magasin et tout. Quoi qu'il en soit, que puis-je faire pour vous ?}{}{}{}{}
 {15}{T:9, 11}{}{1}{}{25}{}
 {16}{B:}{}{1}{}{25}{}
 {17}{C:}{}{1}{}{25}{}
 {18}{E:}{}{1}{}{0}{}
-{19}{Eh bien ! Vous semblez être l'un de ces technologistes dont on ne cesse de parler... C'est un honneur de vous rencontrer, monsieur. Oui, un grand privilège ! Un véritable technologiste... chez moi ! Qui l'eût cru ? Et que puis-je bien faire pour vous ?}{Eh bien ! Vous semblez être l'une de ces technologistes dont on ne cesse de parler... C'est un honneur de vous rencontrer, madame. Oui, un grand privilège ! Une véritable technologiste... chez moi ! Qui l'eût cru ? Et que puis-je bien faire pour vous ?}{}{}{}{}
+{19}{Eh bien ! Vous semblez Ãªtre l'un de ces technologistes dont on ne cesse de parler... C'est un honneur de vous rencontrer, monsieur. Oui, un grand privilÃ¨ge ! Un vÃ©ritable technologiste... chez moi ! Qui l'eÃ»t cru ? Et que puis-je bien faire pour vous ?}{Eh bien ! Vous semblez Ãªtre l'une de ces technologistes dont on ne cesse de parler... C'est un honneur de vous rencontrer, madame. Oui, un grand privilÃ¨ge ! Une vÃ©ritable technologiste... chez moi ! Qui l'eÃ»t cru ? Et que puis-je bien faire pour vous ?}{}{}{}{}
 {20}{T:9, 11}{}{1}{}{25}{}
 {21}{Que vendez-vous ?}{}{5}{}{30}{}
 {22}{Euh... Quoi vous vendre ?}{}{-4}{}{30}{}
@@ -27,7 +27,7 @@
 {27}{C:}{}{1}{}{25}{}
 {28}{B:}{}{1}{}{25}{}
 {29}{E:}{}{1}{}{0}{}
-{30}{Eh bien, nous avons ici des indispensables qui sauront répondre à vos exigences, j'en suis sûr. Je vous conseille vivement la laine... Elle est de très bonne qualité et très confortable à cette époque de l'année. Nous avons aussi des bijoux si vous avez l'habitude d'en porter.}{Eh bien, nous avons ici des indispensables qui sauront répondre à vos exigences, j'en suis sûr. Je vous conseille vivement la laine... Elle est de très bonne qualité et très confortable à cette époque de l'année. Nous avons aussi des bijoux si vous avez l'habitude d'en porter.}{}{}{}{}
+{30}{Eh bien, nous avons ici des indispensables qui sauront rÃ©pondre Ã  vos exigences, j'en suis sÃ»r. Je vous conseille vivement la laine... Elle est de trÃ¨s bonne qualitÃ© et trÃ¨s confortable Ã  cette Ã©poque de l'annÃ©e. Nous avons aussi des bijoux si vous avez l'habitude d'en porter.}{Eh bien, nous avons ici des indispensables qui sauront rÃ©pondre Ã  vos exigences, j'en suis sÃ»r. Je vous conseille vivement la laine... Elle est de trÃ¨s bonne qualitÃ© et trÃ¨s confortable Ã  cette Ã©poque de l'annÃ©e. Nous avons aussi des bijoux si vous avez l'habitude d'en porter.}{}{}{}{}
 {31}{T:9, 11}{}{1}{}{25}{}
 {32}{C:}{}{1}{}{25}{}
 {33}{B:}{}{1}{}{25}{}

@@ -1,375 +1,375 @@
 // This file contains game-defined background descriptions
 // Must start at 1000
 
-{1000}{Aucun antécédent notable
+{1000}{Aucun antÃ©cÃ©dent notable
 
-Il n'est rien arrivé de particulier à ce personnage.}
+Il n'est rien arrivÃ© de particulier Ã  ce personnage.}
 
 {1001}{Enfance parmi les reptiles
 
-Des dresseurs de serpents ont veillé à votre éducation. Votre résistance au poison est augmentée de 20 % mais votre beauté (-1) s'en ressent à cause des nombreuses cicatrices de morsures sur vos bras et vos jambes.}
+Des dresseurs de serpents ont veillÃ© Ã  votre Ã©ducation. Votre rÃ©sistance au poison est augmentÃ©e de 20 % mais votre beautÃ© (-1) s'en ressent Ã  cause des nombreuses cicatrices de morsures sur vos bras et vos jambes.}
 
 {1002}{Apprenti forgeron
 
-Votre maître est un homme dur. Votre compétence en réparation s'en voit accrue, ainsi que votre force (+1), toutefois le travail pénible et répétitif a amoindri votre dextérité (-2).}
+Votre maÃ®tre est un homme dur. Votre compÃ©tence en rÃ©paration s'en voit accrue, ainsi que votre force (+1), toutefois le travail pÃ©nible et rÃ©pÃ©titif a amoindri votre dextÃ©ritÃ© (-2).}
 
 {1003}{Enfance chez les elfes
 
-Vous commencez le jeu avec une merveilleuse cotte de mailles de magie elfique, mais vos compétences technologiques s'en ressentent légèrement.}
+Vous commencez le jeu avec une merveilleuse cotte de mailles de magie elfique, mais vos compÃ©tences technologiques s'en ressentent lÃ©gÃ¨rement.}
 
 {1004}{Enfance chez les moines
 
-La piété a ses avantages et ses inconvénients. Vous bénéficiez d'une perception améliorée (+1) mais, puisque que vous avez renoncé aux biens matériels, vous ne disposez que d'un quart de la somme de départ habituelle.}
+La piÃ©tÃ© a ses avantages et ses inconvÃ©nients. Vous bÃ©nÃ©ficiez d'une perception amÃ©liorÃ©e (+1) mais, puisque que vous avez renoncÃ© aux biens matÃ©riels, vous ne disposez que d'un quart de la somme de dÃ©part habituelle.}
 
-{1005}{Enfant d'un héros
+{1005}{Enfant d'un hÃ©ros
 
-Vous commencez avec l'épée (+1) de votre père et vous avez la réputation d'être un enfant de héros. Malheureusement, cette réputation vous dessert et vous serez en butte à de fortes réactions négatives si vous commettez un acte maléfique.}
+Vous commencez avec l'Ã©pÃ©e (+1) de votre pÃ¨re et vous avez la rÃ©putation d'Ãªtre un enfant de hÃ©ros. Malheureusement, cette rÃ©putation vous dessert et vous serez en butte Ã  de fortes rÃ©actions nÃ©gatives si vous commettez un acte malÃ©fique.}
 
-{1006}{Héritage
+{1006}{HÃ©ritage
 
-Vos parents ayant disparu dès votre plus jeune âge, vous avez hérité de beaucoup d'argent. La vie facile a amoindri votre volonté (-1). Vous avez déjà dépensé une grosse partie de l'héritage, mais vous commencez toutefois avec le double de la somme de départ habituelle.}
+Vos parents ayant disparu dÃ¨s votre plus jeune Ã¢ge, vous avez hÃ©ritÃ© de beaucoup d'argent. La vie facile a amoindri votre volontÃ© (-1). Vous avez dÃ©jÃ  dÃ©pensÃ© une grosse partie de l'hÃ©ritage, mais vous commencez toutefois avec le double de la somme de dÃ©part habituelle.}
 
 {1007}{Dandy elfe
 
-N'ayant toujours connu que la ville, vous perdez le bonus de dextérité des elfes, mais vous bénéficiez d'un avantage en persuasion.}
+N'ayant toujours connu que la ville, vous perdez le bonus de dextÃ©ritÃ© des elfes, mais vous bÃ©nÃ©ficiez d'un avantage en persuasion.}
 
 {1008}{Nain orphelin de clan
 
-Vos parents n'appartenaient à aucun clan et ils ne vous ont jamais dit pourquoi. Vous ne bénéficiez pas des talents technologiques exceptionnels dont les nains sont habituellement dotés, mais vous commencez avec un excellent marteau de guerre.}
+Vos parents n'appartenaient Ã  aucun clan et ils ne vous ont jamais dit pourquoi. Vous ne bÃ©nÃ©ficiez pas des talents technologiques exceptionnels dont les nains sont habituellement dotÃ©s, mais vous commencez avec un excellent marteau de guerre.}
 
-{1009}{Privé de ses droits civiques
+{1009}{PrivÃ© de ses droits civiques
 
-La bourgeoisie capitaliste gnome n'est pas votre milieu, vous avez plutôt grandi parmi la classe ouvrière. Vos aptitudes au marchandage s'en voient réduites, mais vous bénéficiez d'une force supérieure (+1).}
+La bourgeoisie capitaliste gnome n'est pas votre milieu, vous avez plutÃ´t grandi parmi la classe ouvriÃ¨re. Vos aptitudes au marchandage s'en voient rÃ©duites, mais vous bÃ©nÃ©ficiez d'une force supÃ©rieure (+1).}
 
 {1010}{Orphelin halfelin
 
-Vos parents vous abandonnèrent dans une grande cité lorsque vous étiez enfant. Vous avez survécu grâce aux larcins et vous n'avez reçu aucune éducation. Vos aptitudes au vol à la tire sont supérieures à la normale, mais votre intelligence (-1) s'en voit réduite.}
+Vos parents vous abandonnÃ¨rent dans une grande citÃ© lorsque vous Ã©tiez enfant. Vous avez survÃ©cu grÃ¢ce aux larcins et vous n'avez reÃ§u aucune Ã©ducation. Vos aptitudes au vol Ã  la tire sont supÃ©rieures Ã  la normale, mais votre intelligence (-1) s'en voit rÃ©duite.}
 
-{1011}{Personne spéciale
+{1011}{Personne spÃ©ciale
 
-Vous avez subi des dommages congénitaux au cerveau. Votre intelligence a souffert (-2), mais vous recevez plus d'éloges lorsque vous effectuez de bonnes actions (de manière générale, les gens ont des réactions plus favorables envers vous).}
+Vous avez subi des dommages congÃ©nitaux au cerveau. Votre intelligence a souffert (-2), mais vous recevez plus d'Ã©loges lorsque vous effectuez de bonnes actions (de maniÃ¨re gÃ©nÃ©rale, les gens ont des rÃ©actions plus favorables envers vous).}
 
 {1012}{Lanceur de couteaux
 
-Vous travailliez comme lanceur de couteaux dans un cirque jusqu'à ce que vous perdiez un oeil au cours d'un malheureux accident. Votre aptitude au lancer s'en voit améliorée, malheureusement au détriment de votre perception (-1).}
+Vous travailliez comme lanceur de couteaux dans un cirque jusqu'Ã  ce que vous perdiez un oeil au cours d'un malheureux accident. Votre aptitude au lancer s'en voit amÃ©liorÃ©e, malheureusement au dÃ©triment de votre perception (-1).}
 
 {1013}{Apprenti camelot
 
-Etant donné que vous avez passé votre enfance dans un commerce, vos compétences en marchandage sont bien au-dessus de la normale, mais votre dextérité est amoindrie (-1).}
+Etant donnÃ© que vous avez passÃ© votre enfance dans un commerce, vos compÃ©tences en marchandage sont bien au-dessus de la normale, mais votre dextÃ©ritÃ© est amoindrie (-1).}
 
 {1014}{Ecole d'enchantements
 
-Au lieu d'avoir reçu une éducation ordinaire, vous avez suivi le cursus d'une école d'enchantements. Votre beauté (+1) et votre charisme (+2) sont bien au-dessus de la normale, mais votre intelligence (-1) et votre force (-2) sont amoindries.}
+Au lieu d'avoir reÃ§u une Ã©ducation ordinaire, vous avez suivi le cursus d'une Ã©cole d'enchantements. Votre beautÃ© (+1) et votre charisme (+2) sont bien au-dessus de la normale, mais votre intelligence (-1) et votre force (-2) sont amoindries.}
 
-{1015}{Prédestination
+{1015}{PrÃ©destination
 
-Votre naissance correspond à un événement astrologique. En conséquence, les attaques qui vous sont portées se soldent rarement en coups ou échecs critiques, mais quand cela arrive, le résultat est généralement spectaculaire.}
+Votre naissance correspond Ã  un Ã©vÃ©nement astrologique. En consÃ©quence, les attaques qui vous sont portÃ©es se soldent rarement en coups ou Ã©checs critiques, mais quand cela arrive, le rÃ©sultat est gÃ©nÃ©ralement spectaculaire.}
 
-{1016}{Personnalité extrême
+{1016}{PersonnalitÃ© extrÃªme
 
-Votre personnalité est extrême. Les réactions des gens sont plus tranchées à votre égard et ils ont tendance soit à vous adorer, soit à vous détester.}
+Votre personnalitÃ© est extrÃªme. Les rÃ©actions des gens sont plus tranchÃ©es Ã  votre Ã©gard et ils ont tendance soit Ã  vous adorer, soit Ã  vous dÃ©tester.}
 
 {1017}{Esclave d'une usine
 
-Vous étiez esclave dans une usine jusqu'à votre récente évasion. Vous avez peu d'argent, mais vous bénéficiez d'une force supérieure (+1).}
+Vous Ã©tiez esclave dans une usine jusqu'Ã  votre rÃ©cente Ã©vasion. Vous avez peu d'argent, mais vous bÃ©nÃ©ficiez d'une force supÃ©rieure (+1).}
 
 {1018}{Garde du corps affranchi
 
-Votre maître gnome vient de mourir et vous a affranchi, non sans vous laisser un peu d'argent. Vous n'êtes cependant pas une lumière, ce qui se manifeste par une intelligence inférieure à la normale (-1).}
+Votre maÃ®tre gnome vient de mourir et vous a affranchi, non sans vous laisser un peu d'argent. Vous n'Ãªtes cependant pas une lumiÃ¨re, ce qui se manifeste par une intelligence infÃ©rieure Ã  la normale (-1).}
 
-{1019}{Rat de bibliothèque
+{1019}{Rat de bibliothÃ¨que
 
-Vous avez passé la plupart de votre vie à lire. Vous bénéficiez d'une intelligence supérieure (+1). Malheureusement, la myopie dont vous souffrez porte préjudice à votre perception (-1).}
+Vous avez passÃ© la plupart de votre vie Ã  lire. Vous bÃ©nÃ©ficiez d'une intelligence supÃ©rieure (+1). Malheureusement, la myopie dont vous souffrez porte prÃ©judice Ã  votre perception (-1).}
 
 {1020}{Brute
 
-A l'école, vous étiez la grosse brute de la classe. Les exactions et les intimidations répétées vous font bénéficier d'une force supérieure (+1), mais le chantage que vous fîtes subir à vos petits camarades pour qu'ils fassent vos devoirs à votre place vous coûte un point d'intelligence (-1).}
+A l'Ã©cole, vous Ã©tiez la grosse brute de la classe. Les exactions et les intimidations rÃ©pÃ©tÃ©es vous font bÃ©nÃ©ficier d'une force supÃ©rieure (+1), mais le chantage que vous fÃ®tes subir Ã  vos petits camarades pour qu'ils fassent vos devoirs Ã  votre place vous coÃ»te un point d'intelligence (-1).}
 
 {1021}{Demi-ogre sauvage
 
-Votre mère était une ogre et vous avez vécu avec un clan ogre jusqu'à récemment. A côté de vos frères plus civilisés, vous bénéficiez d'une volonté supérieure (+1), assortie d'un charisme légèrement au-dessous de la normale (-1).}
+Votre mÃ¨re Ã©tait une ogre et vous avez vÃ©cu avec un clan ogre jusqu'Ã  rÃ©cemment. A cÃ´tÃ© de vos frÃ¨res plus civilisÃ©s, vous bÃ©nÃ©ficiez d'une volontÃ© supÃ©rieure (+1), assortie d'un charisme lÃ©gÃ¨rement au-dessous de la normale (-1).}
 
-{1022}{Rare progéniture demi-ogre
+{1022}{Rare progÃ©niture demi-ogre
 
-Vous êtes la progéniture d'une mère humaine qui a miraculeusement survécu. Ayant toujours vécu en ville, vous bénéficiez d'une intelligence bien supérieure à la normale (+2). La vie en ville a estompé votre férocité et amoindri votre force (-1) et votre constitution (-1).}
+Vous Ãªtes la progÃ©niture d'une mÃ¨re humaine qui a miraculeusement survÃ©cu. Ayant toujours vÃ©cu en ville, vous bÃ©nÃ©ficiez d'une intelligence bien supÃ©rieure Ã  la normale (+2). La vie en ville a estompÃ© votre fÃ©rocitÃ© et amoindri votre force (-1) et votre constitution (-1).}
 
-{1023}{Apparence orque atténuée
+{1023}{Apparence orque attÃ©nuÃ©e
 
-Vous n'avez pas vraiment un faciès d'orque, mais vous n'en avez pas moins l'air renfrogné. Votre beauté s'en voit légèrement améliorée (+2), mais votre charisme en pâtit (-2).}
+Vous n'avez pas vraiment un faciÃ¨s d'orque, mais vous n'en avez pas moins l'air renfrognÃ©. Votre beautÃ© s'en voit lÃ©gÃ¨rement amÃ©liorÃ©e (+2), mais votre charisme en pÃ¢tit (-2).}
 
 {1024}{Sang elfique
 
-L'arrière-grand-mère de votre père était une elfe. Votre aptitude magique est augmentée (5 %), mais vos compétences technologiques s'en ressentent légèrement.}
+L'arriÃ¨re-grand-mÃ¨re de votre pÃ¨re Ã©tait une elfe. Votre aptitude magique est augmentÃ©e (5 %), mais vos compÃ©tences technologiques s'en ressentent lÃ©gÃ¨rement.}
 
-{1025}{Hyperactivité
+{1025}{HyperactivitÃ©
 
-Vous êtes toujours en pleine effervescence. Votre vitesse est supérieure à la normale (+1), mais vous agacez la plupart des gens et votre charisme en souffre (-1).}
+Vous Ãªtes toujours en pleine effervescence. Votre vitesse est supÃ©rieure Ã  la normale (+1), mais vous agacez la plupart des gens et votre charisme en souffre (-1).}
 
-{1026}{Entraînement militaire
+{1026}{EntraÃ®nement militaire
 
-Vous avez suivi un entraînement militaire pendant votre jeunesse, mais on a dû vous réformer car vous aviez les pieds plats. Vous bénéficiez d'une force supérieure (+1) et d'aptitudes légèrement améliorées au tir à l'arc et au combat au corps à corps, mais votre dextérité s'en voit amoindrie (-1).}
+Vous avez suivi un entraÃ®nement militaire pendant votre jeunesse, mais on a dÃ» vous rÃ©former car vous aviez les pieds plats. Vous bÃ©nÃ©ficiez d'une force supÃ©rieure (+1) et d'aptitudes lÃ©gÃ¨rement amÃ©liorÃ©es au tir Ã  l'arc et au combat au corps Ã  corps, mais votre dextÃ©ritÃ© s'en voit amoindrie (-1).}
 
-{1027}{Dur à cuire
+{1027}{Dur Ã  cuire
 
-Dès la naissance, vous aviez une peau épaisse et rugueuse. Bien que vous résistiez mieux aux dommages (10 %), votre beauté en souffre (-1).}
+DÃ¨s la naissance, vous aviez une peau Ã©paisse et rugueuse. Bien que vous rÃ©sistiez mieux aux dommages (10 %), votre beautÃ© en souffre (-1).}
 
-{1028}{Enfance protégée
+{1028}{Enfance protÃ©gÃ©e
 
-Pendant votre enfance, vos parents vous dorlotaient en permanence. A cause de cette surprotection, votre force est particulièrement réduite (-6), mais comme vous êtes plus sensible, votre intelligence (+2), votre volonté (+2) ainsi que votre perception (+1) s'en voient accrues.}
+Pendant votre enfance, vos parents vous dorlotaient en permanence. A cause de cette surprotection, votre force est particuliÃ¨rement rÃ©duite (-6), mais comme vous Ãªtes plus sensible, votre intelligence (+2), votre volontÃ© (+2) ainsi que votre perception (+1) s'en voient accrues.}
 
-{1029}{Progéniture de troll
+{1029}{ProgÃ©niture de troll
 
-Les dieux n'ont pas approuvé votre naissance. Etant donné que vous avez hérité de l'aspect et des manières trolls, votre beauté (-4) et votre charisme (-4) s'en ressentent. Comme tout le monde semble penser que vous êtes le produit d'un accouplement de monstres, ou bien pire encore, il vous faut souvent repousser des chasseurs ou des hommes de religion. Par conséquent, votre force (+2), votre constitution (+2) et votre dextérité (+1) s'en voient accrues.}
+Les dieux n'ont pas approuvÃ© votre naissance. Etant donnÃ© que vous avez hÃ©ritÃ© de l'aspect et des maniÃ¨res trolls, votre beautÃ© (-4) et votre charisme (-4) s'en ressentent. Comme tout le monde semble penser que vous Ãªtes le produit d'un accouplement de monstres, ou bien pire encore, il vous faut souvent repousser des chasseurs ou des hommes de religion. Par consÃ©quent, votre force (+2), votre constitution (+2) et votre dextÃ©ritÃ© (+1) s'en voient accrues.}
 
 {1030}{Fugue avec un cirque
 
-Etant donné que vous avez fugué avec les artistes d'un cirque local, vous avez considérablement augmenté votre force (+6), mais, à cause de votre manque d'éducation, cela s'est fait au détriment de votre intelligence (-2), de votre volonté (-3) et de votre perception (-1).}
+Etant donnÃ© que vous avez fuguÃ© avec les artistes d'un cirque local, vous avez considÃ©rablement augmentÃ© votre force (+6), mais, Ã  cause de votre manque d'Ã©ducation, cela s'est fait au dÃ©triment de votre intelligence (-2), de votre volontÃ© (-3) et de votre perception (-1).}
 
-{1031}{Enfance dans l'arène
+{1031}{Enfance dans l'arÃ¨ne
 
-Les combats d'arène n'ayant plus aucun secret pour vous, vous bénéficiez d'une force (+2) et d'une dextérité (+2) supérieures, et vos aptitudes au combat s'en voient accrues. Mais ces affrontements répétés ont un prix. En effet, des traumatismes crâniens réduisent sévèrement votre intelligence (-6). De ce fait, vous ne savez pas très bien gérer votre argent. La totalité de vos économies s'élèvent à 100 misérables pièces d'or.}
+Les combats d'arÃ¨ne n'ayant plus aucun secret pour vous, vous bÃ©nÃ©ficiez d'une force (+2) et d'une dextÃ©ritÃ© (+2) supÃ©rieures, et vos aptitudes au combat s'en voient accrues. Mais ces affrontements rÃ©pÃ©tÃ©s ont un prix. En effet, des traumatismes crÃ¢niens rÃ©duisent sÃ©vÃ¨rement votre intelligence (-6). De ce fait, vous ne savez pas trÃ¨s bien gÃ©rer votre argent. La totalitÃ© de vos Ã©conomies s'Ã©lÃ¨vent Ã  100 misÃ©rables piÃ¨ces d'or.}
 
 {1032}{Enfant sauvage
 
-Vos parents vous abandonnèrent en pleine forêt lorsque vous étiez enfant. Ayant grandi parmi une meute de loups, vous bénéficiez d'une dextérité supérieure (+3), et vos compétences en discrétion et en vol à la tire s'en voient légèrement accrues. Toutefois, les bons usages et les règles de bienséance vous ayant échappé, votre intelligence s'en ressent (-6) de façon significative, et vos aptitudes à la persuasion et au marchandage sont légèrement amoindries. Votre fortune initiale est réduite de moitié par rapport à la normale.}
+Vos parents vous abandonnÃ¨rent en pleine forÃªt lorsque vous Ã©tiez enfant. Ayant grandi parmi une meute de loups, vous bÃ©nÃ©ficiez d'une dextÃ©ritÃ© supÃ©rieure (+3), et vos compÃ©tences en discrÃ©tion et en vol Ã  la tire s'en voient lÃ©gÃ¨rement accrues. Toutefois, les bons usages et les rÃ¨gles de biensÃ©ance vous ayant Ã©chappÃ©, votre intelligence s'en ressent (-6) de faÃ§on significative, et vos aptitudes Ã  la persuasion et au marchandage sont lÃ©gÃ¨rement amoindries. Votre fortune initiale est rÃ©duite de moitiÃ© par rapport Ã  la normale.}
 
 {1033}{Maladie
 
-Mère nature est parfois ingrate. Votre système immunitaire étant déficient depuis la naissance, votre force (-2), votre constitution (-4) et votre dextérité (-1) s'en ressentent incontestablement. Mais tout n'est pas perdu. Les journées passées au lit avec de la fièvre et un bon livre vous ont permis de développer votre intelligence de façon significative (+6).}
+MÃ¨re nature est parfois ingrate. Votre systÃ¨me immunitaire Ã©tant dÃ©ficient depuis la naissance, votre force (-2), votre constitution (-4) et votre dextÃ©ritÃ© (-1) s'en ressentent incontestablement. Mais tout n'est pas perdu. Les journÃ©es passÃ©es au lit avec de la fiÃ¨vre et un bon livre vous ont permis de dÃ©velopper votre intelligence de faÃ§on significative (+6).}
 
 {1034}{Laideur abominable
 
-Vous êtes d'une incroyable laideur. Il n'y a pas d'autre terme pour vous qualifier, vous êtes vraiment d'une monstruosité extrême. Vous terrorisez les enfants et même les âmes les plus charitables ont du mal à supporter longtemps votre présence. En conséquence, votre beauté (-6) est sévèrement affectée et, comme vous avez souvent dû vous défendre, toutes vos compétences de combat sont légèrement accrues, quant à votre force (+2) et votre dextérité (+2), elles sont désormais d'une supériorité indéniable.}
+Vous Ãªtes d'une incroyable laideur. Il n'y a pas d'autre terme pour vous qualifier, vous Ãªtes vraiment d'une monstruositÃ© extrÃªme. Vous terrorisez les enfants et mÃªme les Ã¢mes les plus charitables ont du mal Ã  supporter longtemps votre prÃ©sence. En consÃ©quence, votre beautÃ© (-6) est sÃ©vÃ¨rement affectÃ©e et, comme vous avez souvent dÃ» vous dÃ©fendre, toutes vos compÃ©tences de combat sont lÃ©gÃ¨rement accrues, quant Ã  votre force (+2) et votre dextÃ©ritÃ© (+2), elles sont dÃ©sormais d'une supÃ©rioritÃ© indÃ©niable.}
 
-{1035}{Homme à femmes
+{1035}{Homme Ã  femmes
 
-Les femmes se pâment quand elles s'approchent de vous. Plutôt séduisant, vous êtes un être d'une exceptionnelle beauté (+6). Malheureusement, vos belles manières vous ont fait oublier les disciplines plus viriles... Par conséquent, votre constitution (-2), votre force (-2) et votre dextérité (-1) s'en ressentent.}
+Les femmes se pÃ¢ment quand elles s'approchent de vous. PlutÃ´t sÃ©duisant, vous Ãªtes un Ãªtre d'une exceptionnelle beautÃ© (+6). Malheureusement, vos belles maniÃ¨res vous ont fait oublier les disciplines plus viriles... Par consÃ©quent, votre constitution (-2), votre force (-2) et votre dextÃ©ritÃ© (-1) s'en ressentent.}
 
-{1036}{Ingénue
+{1036}{IngÃ©nue
 
-Votre famille est l'une des plus influentes d'Arcanum. En tant que jeune ingénue, vous êtes dotée d'une beauté (+3) et d'un charisme (+3) exceptionnels. Bien entendu, la vie facile que vous menez vous a amollie physiquement et moralement. Votre force (-1), votre dextérité (-1) et toutes vos compétences de combat s'en trouvent amoindries.}
+Votre famille est l'une des plus influentes d'Arcanum. En tant que jeune ingÃ©nue, vous Ãªtes dotÃ©e d'une beautÃ© (+3) et d'un charisme (+3) exceptionnels. Bien entendu, la vie facile que vous menez vous a amollie physiquement et moralement. Votre force (-1), votre dextÃ©ritÃ© (-1) et toutes vos compÃ©tences de combat s'en trouvent amoindries.}
 
 {1037}{Enfance chez les orques
 
-Vous étiez à l'abandon, sans foyer et famélique quand une famille d'orques se prit d'affection pour vous et vous accueillit parmi les siens. Leurs manières brutales vous ont permis d'aiguiser votre force (+2), votre perception (+2), ainsi que votre aptitude au combat. Malheureusement, cela s'est fait au détriment de votre personnalité, ce qui entache sérieusement votre charisme (-6).}
+Vous Ã©tiez Ã  l'abandon, sans foyer et famÃ©lique quand une famille d'orques se prit d'affection pour vous et vous accueillit parmi les siens. Leurs maniÃ¨res brutales vous ont permis d'aiguiser votre force (+2), votre perception (+2), ainsi que votre aptitude au combat. Malheureusement, cela s'est fait au dÃ©triment de votre personnalitÃ©, ce qui entache sÃ©rieusement votre charisme (-6).}
 
 {1038}{Acolyte d'un charlatan
 
-Après avoir décidé de suivre un marchand itinérant afin qu'il vous enseigne les rudiments de son métier, vous avez renoncé à votre engagement à l'académie militaire. Vous bénéficiez ainsi d'un charisme (+6) bien supérieur à la moyenne, mais votre force (-2), votre constitution (-2) et toutes vos compétences de combat s'en ressentent légèrement.}
+AprÃ¨s avoir dÃ©cidÃ© de suivre un marchand itinÃ©rant afin qu'il vous enseigne les rudiments de son mÃ©tier, vous avez renoncÃ© Ã  votre engagement Ã  l'acadÃ©mie militaire. Vous bÃ©nÃ©ficiez ainsi d'un charisme (+6) bien supÃ©rieur Ã  la moyenne, mais votre force (-2), votre constitution (-2) et toutes vos compÃ©tences de combat s'en ressentent lÃ©gÃ¨rement.}
 
 {1039}{Erwin Torrenfougueux
 
-	Erwin Torrenfougueux a été élevé dans une petite ville halfeline où il a fait preuve d'une grande maîtrise dans diverses disciplines technologiques, mais également dans le vol et le chapardage. Bien qu'il n'ait pas été un enfant doté d'une mauvaise nature, son armoire recelait de nombreux objets volés à ses amis et à ses voisins, ainsi que des reliques dérobées occasionnellement dans le temple d'un proche village humain. Quand les goûts du jeune Erwin s'orientèrent vers les explosifs et vers le contenu du trésor local, ses parents décidèrent d'agir.
-	Erwin embarque à bord du Zéphyr, à destination de Tarante où il a été enrôlé pour le premier semestre à l'Académie Militaire de Westrel pour les Jeunes Gens Pleins d'Avenir. Inutile de dire qu'il n'est pas très enthousiaste.}
+	Erwin Torrenfougueux a Ã©tÃ© Ã©levÃ© dans une petite ville halfeline oÃ¹ il a fait preuve d'une grande maÃ®trise dans diverses disciplines technologiques, mais Ã©galement dans le vol et le chapardage. Bien qu'il n'ait pas Ã©tÃ© un enfant dotÃ© d'une mauvaise nature, son armoire recelait de nombreux objets volÃ©s Ã  ses amis et Ã  ses voisins, ainsi que des reliques dÃ©robÃ©es occasionnellement dans le temple d'un proche village humain. Quand les goÃ»ts du jeune Erwin s'orientÃ¨rent vers les explosifs et vers le contenu du trÃ©sor local, ses parents dÃ©cidÃ¨rent d'agir.
+	Erwin embarque Ã  bord du ZÃ©phyr, Ã  destination de Tarante oÃ¹ il a Ã©tÃ© enrÃ´lÃ© pour le premier semestre Ã  l'AcadÃ©mie Militaire de Westrel pour les Jeunes Gens Pleins d'Avenir. Inutile de dire qu'il n'est pas trÃ¨s enthousiaste.}
 
-{1040}{Godefroy Châteaulecreux
+{1040}{Godefroy ChÃ¢teaulecreux
 
-	Godefroy Châteaulecreux a grandi dans les collines du domaine familial. Fils d'un riche et influent industriel, Godefroy a reçu l'enseignement des meilleurs professeurs et il excellait en économie et en dialectique. Pendant son temps libre, il fut entraîné par un expert en armurerie technologique, il est donc très compétent dans l'art de la fabrication des armes et espère devenir un tireur d'élite.
-	Après avoir terminé son éducation, Godefroy est envoyé à Tarante à bord du Zéphyr pour élargir ainsi ses connaissances du monde nouveau et se déniaiser avant de revenir prendre la direction des affaires familiales.}
+	Godefroy ChÃ¢teaulecreux a grandi dans les collines du domaine familial. Fils d'un riche et influent industriel, Godefroy a reÃ§u l'enseignement des meilleurs professeurs et il excellait en Ã©conomie et en dialectique. Pendant son temps libre, il fut entraÃ®nÃ© par un expert en armurerie technologique, il est donc trÃ¨s compÃ©tent dans l'art de la fabrication des armes et espÃ¨re devenir un tireur d'Ã©lite.
+	AprÃ¨s avoir terminÃ© son Ã©ducation, Godefroy est envoyÃ© Ã  Tarante Ã  bord du ZÃ©phyr pour Ã©largir ainsi ses connaissances du monde nouveau et se dÃ©niaiser avant de revenir prendre la direction des affaires familiales.}
 
 {1041}{Horace Maley
 
-	Horace Maley est né sous une mauvaise étoile. Orphelin de naissance, il a dû lutter quotidiennement pour survivre. Après s'être enfui de nombreuses maisons et institutions, Horace s'est retrouvé à la rue, sans foyer et affamé. Se faire une place dans de telles circonstances n'est pas chose aisée, mais Horace était déterminé. Après s'être acoquiné avec une bande de voyous des rues, il se mit à apprendre l'art du combat et du vol ainsi que celui de la magie.
-	Avec l'argent de quelques larcins, il s'est payé un voyage à bord du Zéphyr, à destination de Tarante. Pour lui, ce n'est pas que la vie ne veuille rien vous donner, tout est dans la manière de lui demander.}
+	Horace Maley est nÃ© sous une mauvaise Ã©toile. Orphelin de naissance, il a dÃ» lutter quotidiennement pour survivre. AprÃ¨s s'Ãªtre enfui de nombreuses maisons et institutions, Horace s'est retrouvÃ© Ã  la rue, sans foyer et affamÃ©. Se faire une place dans de telles circonstances n'est pas chose aisÃ©e, mais Horace Ã©tait dÃ©terminÃ©. AprÃ¨s s'Ãªtre acoquinÃ© avec une bande de voyous des rues, il se mit Ã  apprendre l'art du combat et du vol ainsi que celui de la magie.
+	Avec l'argent de quelques larcins, il s'est payÃ© un voyage Ã  bord du ZÃ©phyr, Ã  destination de Tarante. Pour lui, ce n'est pas que la vie ne veuille rien vous donner, tout est dans la maniÃ¨re de lui demander.}
 
 {1042}{Lucife Mauvaisoeil
 
-	Lucife Mauvaisoeil est né dans un lointain village ogre, rejeton d'une union assez particulière entre un homme et Histreg La Pansue, une ogre aux appétits plutôt exotiques. Lucife a grandi comme un paria, rejeté par les ogres en raison de son héritage humain. Il a dû se battre fréquemment à cause des médisances dont sa famille et lui-même faisaient l'objet ; avec le temps, il devint alors le guerrier le plus redouté et le plus méprisé du village.
-	Lucife, à cause du sang humain qui coule dans ses veines, est un peu plus intelligent que les ogres ordinaires. Après avoir entendu parler de la possibilité pour un demi-ogre de trouver un emploi en tant que garde du corps dans le nouveau monde, il a décroché un boulot à la salle des machines du Zéphyr, en échange de son voyage vers Tarante.}
+	Lucife Mauvaisoeil est nÃ© dans un lointain village ogre, rejeton d'une union assez particuliÃ¨re entre un homme et Histreg La Pansue, une ogre aux appÃ©tits plutÃ´t exotiques. Lucife a grandi comme un paria, rejetÃ© par les ogres en raison de son hÃ©ritage humain. Il a dÃ» se battre frÃ©quemment Ã  cause des mÃ©disances dont sa famille et lui-mÃªme faisaient l'objet ; avec le temps, il devint alors le guerrier le plus redoutÃ© et le plus mÃ©prisÃ© du village.
+	Lucife, Ã  cause du sang humain qui coule dans ses veines, est un peu plus intelligent que les ogres ordinaires. AprÃ¨s avoir entendu parler de la possibilitÃ© pour un demi-ogre de trouver un emploi en tant que garde du corps dans le nouveau monde, il a dÃ©crochÃ© un boulot Ã  la salle des machines du ZÃ©phyr, en Ã©change de son voyage vers Tarante.}
 
 {1043}{D'ren Le'lor
 
-	D'ren Le'lor est un rêveur. Fils d'un chasseur elfe, D'ren a découvert qu'il était plus intéressé par l'histoire d'Arcanum que par l'archerie, bien qu'il soit doué pour cette discipline ; il se rendait donc souvent dans les bibliothèques pour consulter les textes anciens et les manuscrits. La magie s'est imposée naturellement à lui et il a passé beaucoup de temps à étudier les anciennes runes tandis que ses amis se livraient à des joutes physiques.
-	Pour D'ren le monde est vaste et merveilleux. Ainsi, ce soir, après avoir laissé un mot à ses parents pour les prévenir qu'il reviendra bientôt, il s'est enfui vers la ville la plus proche où il a acheté un billet à bord du Zéphyr en partance pour Tarante.}
+	D'ren Le'lor est un rÃªveur. Fils d'un chasseur elfe, D'ren a dÃ©couvert qu'il Ã©tait plus intÃ©ressÃ© par l'histoire d'Arcanum que par l'archerie, bien qu'il soit douÃ© pour cette discipline ; il se rendait donc souvent dans les bibliothÃ¨ques pour consulter les textes anciens et les manuscrits. La magie s'est imposÃ©e naturellement Ã  lui et il a passÃ© beaucoup de temps Ã  Ã©tudier les anciennes runes tandis que ses amis se livraient Ã  des joutes physiques.
+	Pour D'ren le monde est vaste et merveilleux. Ainsi, ce soir, aprÃ¨s avoir laissÃ© un mot Ã  ses parents pour les prÃ©venir qu'il reviendra bientÃ´t, il s'est enfui vers la ville la plus proche oÃ¹ il a achetÃ© un billet Ã  bord du ZÃ©phyr en partance pour Tarante.}
 
 {1044}{Salomon Donatien
 
-	Salomon Donatien est le treizième enfant de Derzine Donatien, le nécromancien le plus maléfique d'une longue lignée de nécromanciens maléfiques. C'était une nuit de pleine lune et la mère de Salomon, une terrible sorcière dont le corps était couvert d'étranges marques de naissance aux configurations et aux formes maléfiques, mourut à minuit en le mettant au monde. Gertrude Latordue, l'informe sage-femme manchote qui mit l'enfant au monde, remarqua que Faust, le chat noir des Donatien, avait franchi le seuil de la chambre juste après que Salomon eut poussé son premier cri.
-	Il arrive que le destin ne se montre guère délicat. Après une querelle familiale qui laissa la plupart des membres du clan Donatien méconnaissables ou immobilisés, Salomon a acheté un billet pour Tarante, à bord du Zéphyr. Il ne s'est pas soucié du numéro de sa place.}
+	Salomon Donatien est le treiziÃ¨me enfant de Derzine Donatien, le nÃ©cromancien le plus malÃ©fique d'une longue lignÃ©e de nÃ©cromanciens malÃ©fiques. C'Ã©tait une nuit de pleine lune et la mÃ¨re de Salomon, une terrible sorciÃ¨re dont le corps Ã©tait couvert d'Ã©tranges marques de naissance aux configurations et aux formes malÃ©fiques, mourut Ã  minuit en le mettant au monde. Gertrude Latordue, l'informe sage-femme manchote qui mit l'enfant au monde, remarqua que Faust, le chat noir des Donatien, avait franchi le seuil de la chambre juste aprÃ¨s que Salomon eut poussÃ© son premier cri.
+	Il arrive que le destin ne se montre guÃ¨re dÃ©licat. AprÃ¨s une querelle familiale qui laissa la plupart des membres du clan Donatien mÃ©connaissables ou immobilisÃ©s, Salomon a achetÃ© un billet pour Tarante, Ã  bord du ZÃ©phyr. Il ne s'est pas souciÃ© du numÃ©ro de sa place.}
 
 {1045}{Merik Lougret
 
-	L'histoire de Merik Lougret n'a rien d'exceptionnel. Né dans la misère la plus noire, Merik a vécu avec sa famille dans une baraque d'une seule pièce, en faisant de nombreux petits boulots dans le quartier industriel de sa ville. Les salaires des orques étant ce qu'ils sont, la famille avait beaucoup de mal à joindre les deux bouts.
-	Comme dans de nombreux ghettos orques, la demande en lutteurs était importante et les rixes entre jeunes demi-orques bien bâtis attiraient nombre de parieurs. Une nuit, Merik se retrouva dans l'arène et, en remportant la victoire, toucha plus d'un mois de salaire.
-	Merik combattait et Merik gagnait. Après avoir mis sa famille à l'abri du besoin, il acheta un billet à bord du Zéphyr, dans l'espoir de trouver une vie meilleure dans la grande cité de Tarante.}
+	L'histoire de Merik Lougret n'a rien d'exceptionnel. NÃ© dans la misÃ¨re la plus noire, Merik a vÃ©cu avec sa famille dans une baraque d'une seule piÃ¨ce, en faisant de nombreux petits boulots dans le quartier industriel de sa ville. Les salaires des orques Ã©tant ce qu'ils sont, la famille avait beaucoup de mal Ã  joindre les deux bouts.
+	Comme dans de nombreux ghettos orques, la demande en lutteurs Ã©tait importante et les rixes entre jeunes demi-orques bien bÃ¢tis attiraient nombre de parieurs. Une nuit, Merik se retrouva dans l'arÃ¨ne et, en remportant la victoire, toucha plus d'un mois de salaire.
+	Merik combattait et Merik gagnait. AprÃ¨s avoir mis sa famille Ã  l'abri du besoin, il acheta un billet Ã  bord du ZÃ©phyr, dans l'espoir de trouver une vie meilleure dans la grande citÃ© de Tarante.}
 
 {1046}{Edgard Sanguain
 
-	Edgard Sanguain est le fils d'un mineur et sur le fronton de sa demeure on peut lire : Rien Ne Vaut Le Travail Accompli De Ses Propres Mains. Malheureusement, enfant, Edgard semblait exceller dans ce que son père considérait comme 'du bricolage absurde', et le cadeau d'anniversaire que fit Edgard à son père, une pelleteuse à vapeur, ne fut pas très apprécié. Cependant, malgré son père, Edgard étudia longuement et durement en attendant le jour où il pourrait côtoyer les grands inventeurs et scientifiques de Tarante.
-	Le père d'Edgard est vieux jeu mais il est sage. Après avoir accompli les rites nains de passage à l'âge adulte, Edgard reçut la permission de s'inscrire à l'Université de Tarante et il prit son billet pour voyager à bord du Zéphyr vers la plus grande cité industrielle d'Arcanum.}
+	Edgard Sanguain est le fils d'un mineur et sur le fronton de sa demeure on peut lire : Rien Ne Vaut Le Travail Accompli De Ses Propres Mains. Malheureusement, enfant, Edgard semblait exceller dans ce que son pÃ¨re considÃ©rait comme 'du bricolage absurde', et le cadeau d'anniversaire que fit Edgard Ã  son pÃ¨re, une pelleteuse Ã  vapeur, ne fut pas trÃ¨s apprÃ©ciÃ©. Cependant, malgrÃ© son pÃ¨re, Edgard Ã©tudia longuement et durement en attendant le jour oÃ¹ il pourrait cÃ´toyer les grands inventeurs et scientifiques de Tarante.
+	Le pÃ¨re d'Edgard est vieux jeu mais il est sage. AprÃ¨s avoir accompli les rites nains de passage Ã  l'Ã¢ge adulte, Edgard reÃ§ut la permission de s'inscrire Ã  l'UniversitÃ© de Tarante et il prit son billet pour voyager Ã  bord du ZÃ©phyr vers la plus grande citÃ© industrielle d'Arcanum.}
 
-{1047}{Victoire Chevalière
+{1047}{Victoire ChevaliÃ¨re
 
-	Victoire Chevalière était une fille de la noblesse, membre d'une de ces familles subalternes qui ont perdu terres et pouvoirs après les grandes guerres. Au fil des ans, le nom de Chevalière perdit son prestige mais la famille a survécu et s'accroche à tout ce qui lui reste de sa gloire passée. Victoire est la plus jeune des trois filles, belle et vive d'esprit. Eduquée dans les écoles les plus prestigieuses dans le domaine de la connaissance et de la magie, elle est l'incarnation d'un tempérament fort et d'une bonne éducation.
-	Mais Victoire a soif d'aventures. Il lui arrive souvent, la nuit, de se déguiser pour se rendre dans les tavernes locales, car elle est friande d'histoires, d'un bon verre de bière et d'une partie de dés. Ce soir, elle a eu de la chance et son malheureux adversaire a perdu tout ce qui lui restait... un billet à bord du Zéphyr à destination de Tarante...}
+	Victoire ChevaliÃ¨re Ã©tait une fille de la noblesse, membre d'une de ces familles subalternes qui ont perdu terres et pouvoirs aprÃ¨s les grandes guerres. Au fil des ans, le nom de ChevaliÃ¨re perdit son prestige mais la famille a survÃ©cu et s'accroche Ã  tout ce qui lui reste de sa gloire passÃ©e. Victoire est la plus jeune des trois filles, belle et vive d'esprit. EduquÃ©e dans les Ã©coles les plus prestigieuses dans le domaine de la connaissance et de la magie, elle est l'incarnation d'un tempÃ©rament fort et d'une bonne Ã©ducation.
+	Mais Victoire a soif d'aventures. Il lui arrive souvent, la nuit, de se dÃ©guiser pour se rendre dans les tavernes locales, car elle est friande d'histoires, d'un bon verre de biÃ¨re et d'une partie de dÃ©s. Ce soir, elle a eu de la chance et son malheureux adversaire a perdu tout ce qui lui restait... un billet Ã  bord du ZÃ©phyr Ã  destination de Tarante...}
 
 {1048}{Bel'an T'Seraa
 
-	Le nom de la famille T'Seraa est un patronyme ancien et Bel'an a été éduquée dans le respect de l'honneur elfe par-dessus tout. Depuis la naissance, on lui a inculqué les véritables valeurs elfes qu'elle considère aussi précieuses que la prunelle de ses yeux. La magie et l'art de la guerre lui sont aussi familiers que les rayons du soleil filtrant au travers des feuilles de l'arbre qui abrite sa famille ; elle se sent très liée à Dame Nature et à ses mystères...
-	Mais tout n'est pas rose à Arcanum et Bel'an a été choisie par son peuple pour se hasarder dans le monde et voir ce qui doit être vu. Et, bien qu'elle ait le coeur brisé de devoir quitter la profonde forêt elfe qu'elle a toujours connue, elle se sent étrangement excitée en embarquant à bord de ce... navire aérien ? ... le Zéphyr, ainsi qu'à l'idée de voyager vers cet endroit qu'on appelle Tarante...}
+	Le nom de la famille T'Seraa est un patronyme ancien et Bel'an a Ã©tÃ© Ã©duquÃ©e dans le respect de l'honneur elfe par-dessus tout. Depuis la naissance, on lui a inculquÃ© les vÃ©ritables valeurs elfes qu'elle considÃ¨re aussi prÃ©cieuses que la prunelle de ses yeux. La magie et l'art de la guerre lui sont aussi familiers que les rayons du soleil filtrant au travers des feuilles de l'arbre qui abrite sa famille ; elle se sent trÃ¨s liÃ©e Ã  Dame Nature et Ã  ses mystÃ¨res...
+	Mais tout n'est pas rose Ã  Arcanum et Bel'an a Ã©tÃ© choisie par son peuple pour se hasarder dans le monde et voir ce qui doit Ãªtre vu. Et, bien qu'elle ait le coeur brisÃ© de devoir quitter la profonde forÃªt elfe qu'elle a toujours connue, elle se sent Ã©trangement excitÃ©e en embarquant Ã  bord de ce... navire aÃ©rien ? ... le ZÃ©phyr, ainsi qu'Ã  l'idÃ©e de voyager vers cet endroit qu'on appelle Tarante...}
 
 {1049}{Clarisse Vorak
 
-	Jusqu'à récemment, Clarisse Vorak avait un brillant avenir. Arrivée il y a peu d'une petite ville, elle est devenue l'élève d'un médecin réputé de la cité et avait tout pour décrocher ses diplômes en anatomie et thérapeutique. C'était une étudiante douée et elle apprenait vite.
-	Tout cela a changé quand on découvrit que la petite ville d'où elle venait abritait en fait une tribu orque. Les habitudes étant ce qu'elles sont, on l'a priée de renoncer à sa formation.   Tous ses amis l'ont abandonnée et son propriétaire l'a chassée pour raisons sociales. En espérant que le nouveau monde se soit affranchi de tels préjugés, elle a pris un billet à bord du Zéphyr à destination de Tarante...}
+	Jusqu'Ã  rÃ©cemment, Clarisse Vorak avait un brillant avenir. ArrivÃ©e il y a peu d'une petite ville, elle est devenue l'Ã©lÃ¨ve d'un mÃ©decin rÃ©putÃ© de la citÃ© et avait tout pour dÃ©crocher ses diplÃ´mes en anatomie et thÃ©rapeutique. C'Ã©tait une Ã©tudiante douÃ©e et elle apprenait vite.
+	Tout cela a changÃ© quand on dÃ©couvrit que la petite ville d'oÃ¹ elle venait abritait en fait une tribu orque. Les habitudes Ã©tant ce qu'elles sont, on l'a priÃ©e de renoncer Ã  sa formation.   Tous ses amis l'ont abandonnÃ©e et son propriÃ©taire l'a chassÃ©e pour raisons sociales. En espÃ©rant que le nouveau monde se soit affranchi de tels prÃ©jugÃ©s, elle a pris un billet Ã  bord du ZÃ©phyr Ã  destination de Tarante...}
 
-{1050}{Ke'ree Métis
+{1050}{Ke'ree MÃ©tis
 
-	Ke'ree Métis a toujours vécu entre deux mondes. Son père était un politicien humain et sa mère une sorcière elfe ; elle a appris à être un peu des deux. Ayant grandi à la fois dans des villages elfes et des cités animées, elle a appris à développer ses facultés d'adaptation et de persuasion. Elle a toujours excellé dans tout ce qu'elle a entrepris.
-	Ke'ree se souvient aussi des disputes entre son père et sa mère au sujet de la magie et de la technologie. Après avoir étudié ces deux disciplines en parallèle, elle en a déduit que toutes deux étaient utiles et qu'elles avaient chacune leur place. Après tout, estime-t-elle, si vous n'êtes pas capable de vivre entre deux mondes, c'est que vous êtes prisonnier de l'un des deux.
-	Cette après-midi même elle a donc acheté un billet pour embarquer à bord du Zéphyr à destination de Tarante. S'il existe un nouveau monde, elle veut en faire partie...}
+	Ke'ree MÃ©tis a toujours vÃ©cu entre deux mondes. Son pÃ¨re Ã©tait un politicien humain et sa mÃ¨re une sorciÃ¨re elfe ; elle a appris Ã  Ãªtre un peu des deux. Ayant grandi Ã  la fois dans des villages elfes et des citÃ©s animÃ©es, elle a appris Ã  dÃ©velopper ses facultÃ©s d'adaptation et de persuasion. Elle a toujours excellÃ© dans tout ce qu'elle a entrepris.
+	Ke'ree se souvient aussi des disputes entre son pÃ¨re et sa mÃ¨re au sujet de la magie et de la technologie. AprÃ¨s avoir Ã©tudiÃ© ces deux disciplines en parallÃ¨le, elle en a dÃ©duit que toutes deux Ã©taient utiles et qu'elles avaient chacune leur place. AprÃ¨s tout, estime-t-elle, si vous n'Ãªtes pas capable de vivre entre deux mondes, c'est que vous Ãªtes prisonnier de l'un des deux.
+	Cette aprÃ¨s-midi mÃªme elle a donc achetÃ© un billet pour embarquer Ã  bord du ZÃ©phyr Ã  destination de Tarante. S'il existe un nouveau monde, elle veut en faire partie...}
 
 {1051}{Enseignant
 
-Vous avez le don d'enseigner. En vous exerçant, vous pouvez enseigner à vos compagnons le précédent niveau d'entraînement. Ainsi, en tant qu'expert, vous pouvez enseigner à vos compagnons le niveau d'apprenti, s'ils en sont capables. Cependant, puisque vous passez plus de temps avec chaque compagnon, vous en avez moins que la normale (-1 au nombre maximum de compagnons).}
+Vous avez le don d'enseigner. En vous exerÃ§ant, vous pouvez enseigner Ã  vos compagnons le prÃ©cÃ©dent niveau d'entraÃ®nement. Ainsi, en tant qu'expert, vous pouvez enseigner Ã  vos compagnons le niveau d'apprenti, s'ils en sont capables. Cependant, puisque vous passez plus de temps avec chaque compagnon, vous en avez moins que la normale (-1 au nombre maximum de compagnons).}
 
 {1052}{Top model
 
-Vous êtes une femme splendide et on vous a choyée et dorlotée toute votre vie. Vous êtes dotée d'une beauté incroyable (+6) mais votre force (-2) et votre intelligence (-4) s'en ressentent.}
+Vous Ãªtes une femme splendide et on vous a choyÃ©e et dorlotÃ©e toute votre vie. Vous Ãªtes dotÃ©e d'une beautÃ© incroyable (+6) mais votre force (-2) et votre intelligence (-4) s'en ressentent.}
 
-{1053}{Lunatique en liberté
+{1053}{Lunatique en libertÃ©
 
-Vous avez réussi à vous échapper d'un asile de fous pour vous glisser à bord du Zéphyr. Vous avez une résistance extrême aux dégâts (+25 % à la résistance normale, au feu, à l'électricité et au poison) mais vous n'avez pas d'argent, vous portez des guenilles volées, et la plupart des gens ont peur de vous ou vous trouvent immonde (-25 en réaction).}
+Vous avez rÃ©ussi Ã  vous Ã©chapper d'un asile de fous pour vous glisser Ã  bord du ZÃ©phyr. Vous avez une rÃ©sistance extrÃªme aux dÃ©gÃ¢ts (+25 % Ã  la rÃ©sistance normale, au feu, Ã  l'Ã©lectricitÃ© et au poison) mais vous n'avez pas d'argent, vous portez des guenilles volÃ©es, et la plupart des gens ont peur de vous ou vous trouvent immonde (-25 en rÃ©action).}
 
-{1054}{Génie malhabile
+{1054}{GÃ©nie malhabile
 
-Très jeune, on vous place dans un institut médical, car on a jugé que vous étiez victime d'un lourd handicap mental.  Après plusieurs années, l'institut a perdu ses subventions et vous a remis à la rue avec vos seuls vêtements sur le dos. Vous faites preuve d'une intelligence extraordinaire et vous maniez les mathématiques et les chiffres avec aisance, mais vous êtes à peine capable de parler. Votre intelligence (+6) est par conséquent considérablement accrue, mais ce n'est rien comparé à vos aptitudes au jeu. Cependant, des années d'enfermement ont amoindri vos capacités physiques et émotionnelles. Votre éloquence très limitée est loin de refléter vos capacités intellectuelles. En outre, votre force et votre constitution sont diminuées (-1), ainsi que votre dextérité et votre volonté (-2).}
+TrÃ¨s jeune, on vous place dans un institut mÃ©dical, car on a jugÃ© que vous Ã©tiez victime d'un lourd handicap mental.  AprÃ¨s plusieurs annÃ©es, l'institut a perdu ses subventions et vous a remis Ã  la rue avec vos seuls vÃªtements sur le dos. Vous faites preuve d'une intelligence extraordinaire et vous maniez les mathÃ©matiques et les chiffres avec aisance, mais vous Ãªtes Ã  peine capable de parler. Votre intelligence (+6) est par consÃ©quent considÃ©rablement accrue, mais ce n'est rien comparÃ© Ã  vos aptitudes au jeu. Cependant, des annÃ©es d'enfermement ont amoindri vos capacitÃ©s physiques et Ã©motionnelles. Votre Ã©loquence trÃ¨s limitÃ©e est loin de reflÃ©ter vos capacitÃ©s intellectuelles. En outre, votre force et votre constitution sont diminuÃ©es (-1), ainsi que votre dextÃ©ritÃ© et votre volontÃ© (-2).}
 
-{1055}{Garçon manqué
+{1055}{GarÃ§on manquÃ©
 
-Quand vous étiez petite fille, vous passiez votre temps à jouer avec les garçons. En tant que femme, vous pouvez tenir tête à n'importe quel homme et vous avez refusé le rôle stéréotypé de la femme imposé par la société. Cet antécédent annule l'effet du choix du sexe : votre force (+1) s'en voit augmentée, alors que votre constitution (-1) est amoindrie.}
+Quand vous Ã©tiez petite fille, vous passiez votre temps Ã  jouer avec les garÃ§ons. En tant que femme, vous pouvez tenir tÃªte Ã  n'importe quel homme et vous avez refusÃ© le rÃ´le stÃ©rÃ©otypÃ© de la femme imposÃ© par la sociÃ©tÃ©. Cet antÃ©cÃ©dent annule l'effet du choix du sexe : votre force (+1) s'en voit augmentÃ©e, alors que votre constitution (-1) est amoindrie.}
 
 {1056}{Barbare
 
-Vous avez grandi dans une tribu de barbares sauvages d'une contrée lointaine. Personne ne connaît les raisons de votre embarquement à bord du Zéphyr, mais comme vous êtes assez féroce, personne n'a essayé d'en savoir plus. Vous bénéficiez d'une force (+2) et d'une constitution (+1) supérieures, ainsi que de compétences légèrement supérieures lors des combats au corps à corps (+1), tandis que votre intelligence (-1), votre charisme (-2) et vos aptitudes au marchandage (-1) sont amoindries. Vous possédez aussi une armure barbare, mais votre fortune est réduite par rapport à celle des autres personnages.}
+Vous avez grandi dans une tribu de barbares sauvages d'une contrÃ©e lointaine. Personne ne connaÃ®t les raisons de votre embarquement Ã  bord du ZÃ©phyr, mais comme vous Ãªtes assez fÃ©roce, personne n'a essayÃ© d'en savoir plus. Vous bÃ©nÃ©ficiez d'une force (+2) et d'une constitution (+1) supÃ©rieures, ainsi que de compÃ©tences lÃ©gÃ¨rement supÃ©rieures lors des combats au corps Ã  corps (+1), tandis que votre intelligence (-1), votre charisme (-2) et vos aptitudes au marchandage (-1) sont amoindries. Vous possÃ©dez aussi une armure barbare, mais votre fortune est rÃ©duite par rapport Ã  celle des autres personnages.}
 
 {1057}{Rejeton de Nietzsche
 
-Lorsque Nietzsche disait : " Ce qui ne nous tue pas nous rend plus fort ", il devait sans doute faire référence à vous. Vous avez fait des erreurs toute votre vie, mais il semble qu'à chaque fois vous parveniez à en retirer quelque chose. En d'autres termes, vos attaques se soldent par un échec critique plus fréquemment que la normale, mais vos points d'expérience augmentent de 10 %.}
+Lorsque Nietzsche disait : " Ce qui ne nous tue pas nous rend plus fort ", il devait sans doute faire rÃ©fÃ©rence Ã  vous. Vous avez fait des erreurs toute votre vie, mais il semble qu'Ã  chaque fois vous parveniez Ã  en retirer quelque chose. En d'autres termes, vos attaques se soldent par un Ã©chec critique plus frÃ©quemment que la normale, mais vos points d'expÃ©rience augmentent de 10 %.}
 
-{1058}{Mentalité d'elfe noir
+{1058}{MentalitÃ© d'elfe noir
 
-Comme les elfes noirs, vous pensez que la technologie doit être anéantie à tout prix. Cette croyance a renforcé votre détermination, ce qui affermit votre volonté (+2), mais la récente révolution technologique a fait s'accroître votre amertume et votre charisme s'en ressent (-2).}
+Comme les elfes noirs, vous pensez que la technologie doit Ãªtre anÃ©antie Ã  tout prix. Cette croyance a renforcÃ© votre dÃ©termination, ce qui affermit votre volontÃ© (+2), mais la rÃ©cente rÃ©volution technologique a fait s'accroÃ®tre votre amertume et votre charisme s'en ressent (-2).}
 
 {1059}{Pacte diabolique
 
-Vous avez fait un pacte avec un démon. En échange d'une plus grande puissance magique, vous consacrez votre vie au mal. Vos aptitudes à la magie se voient augmentées de +20 %, mais la réaction des gens à votre égard en est affectée (-20), ainsi que votre alignement (-20). En outre, votre alignement ne peut en aucun cas s'accroître.}
+Vous avez fait un pacte avec un dÃ©mon. En Ã©change d'une plus grande puissance magique, vous consacrez votre vie au mal. Vos aptitudes Ã  la magie se voient augmentÃ©es de +20 %, mais la rÃ©action des gens Ã  votre Ã©gard en est affectÃ©e (-20), ainsi que votre alignement (-20). En outre, votre alignement ne peut en aucun cas s'accroÃ®tre.}
 
 {1060}{Mage diurne
 
-Votre aptitude magique est étroitement liée au soleil depuis votre naissance. Le jour (entre 6 heures et 18 heures), votre aptitude à la magie se voit augmentée de +20 %, en revanche la nuit, celle-ci est affectée d'une pénalité de -20 %.}
+Votre aptitude magique est Ã©troitement liÃ©e au soleil depuis votre naissance. Le jour (entre 6 heures et 18 heures), votre aptitude Ã  la magie se voit augmentÃ©e de +20 %, en revanche la nuit, celle-ci est affectÃ©e d'une pÃ©nalitÃ© de -20 %.}
 
 {1061}{Mage nocturne
 
-Votre aptitude magique est étroitement liée à la nuit depuis votre naissance. La nuit (entre 18 heures et 6 heures), votre aptitude à la magie se voit augmentée de +20 %, en revanche le jour, celle-ci est affectée d'une pénalité de -20 %.}
+Votre aptitude magique est Ã©troitement liÃ©e Ã  la nuit depuis votre naissance. La nuit (entre 18 heures et 6 heures), votre aptitude Ã  la magie se voit augmentÃ©e de +20 %, en revanche le jour, celle-ci est affectÃ©e d'une pÃ©nalitÃ© de -20 %.}
 
-{1062}{Mage céleste
+{1062}{Mage cÃ©leste
 
-Votre aptitude magique est étroitement liée au ciel depuis votre naissance. A l'extérieur et lorsque rien ne vous sépare du ciel, votre aptitude à la magie se voit augmentée de +20 %. Mais sous terre, à l'intérieur ou même dans une forêt dense, votre aptitude à la magie est amoindrie de -20 %.}
+Votre aptitude magique est Ã©troitement liÃ©e au ciel depuis votre naissance. A l'extÃ©rieur et lorsque rien ne vous sÃ©pare du ciel, votre aptitude Ã  la magie se voit augmentÃ©e de +20 %. Mais sous terre, Ã  l'intÃ©rieur ou mÃªme dans une forÃªt dense, votre aptitude Ã  la magie est amoindrie de -20 %.}
 
 {1063}{Mage de la Nature
 
-Votre aptitude magique est étroitement liée à la nature depuis votre naissance. Quand vous vous trouvez sur une surface naturelle, votre aptitude à la magie se voit augmentée de +20 %. Mais, sur une surface artificielle, votre aptitude à la magie est amoindrie de -20 %.}
+Votre aptitude magique est Ã©troitement liÃ©e Ã  la nature depuis votre naissance. Quand vous vous trouvez sur une surface naturelle, votre aptitude Ã  la magie se voit augmentÃ©e de +20 %. Mais, sur une surface artificielle, votre aptitude Ã  la magie est amoindrie de -20 %.}
 
 {1064}{Agoraphobe
 
-Les grands espaces vous terrifient. Enfant, vous alliez rarement à l'extérieur et vous passiez votre temps à lire et à étudier, ce qui vous fait bénéficier d'une intelligence supérieure (+2). En intérieur ou même dans une forêt touffue, vous vous sentez à l'abri mais, si vous vous aventurez dans de grands espaces, vous cédez à la panique : votre intellect retombe à la normale, votre dextérité, votre intelligence et votre volonté (-2) s'en voient affectées, mais votre force augmente (+2) à cause de la peur qui vous habite.}
+Les grands espaces vous terrifient. Enfant, vous alliez rarement Ã  l'extÃ©rieur et vous passiez votre temps Ã  lire et Ã  Ã©tudier, ce qui vous fait bÃ©nÃ©ficier d'une intelligence supÃ©rieure (+2). En intÃ©rieur ou mÃªme dans une forÃªt touffue, vous vous sentez Ã  l'abri mais, si vous vous aventurez dans de grands espaces, vous cÃ©dez Ã  la panique : votre intellect retombe Ã  la normale, votre dextÃ©ritÃ©, votre intelligence et votre volontÃ© (-2) s'en voient affectÃ©es, mais votre force augmente (+2) Ã  cause de la peur qui vous habite.}
 
 {1065}{Hydrophobe
 
-Vous avez une peur panique de l'eau et de la noyade. Enfant, vous trouviez toujours une raison pour éviter d'entrer dans l'eau même peu profonde, ce qui a aiguisé vos capacités de persuasion. Si vous vous retrouvez dans l'eau, vous cédez à la panique la plus totale : votre dextérité, votre intelligence et votre volonté (-2) s'en voient affectées, mais votre force augmente (+2) à cause de la peur qui vous habite.}
+Vous avez une peur panique de l'eau et de la noyade. Enfant, vous trouviez toujours une raison pour Ã©viter d'entrer dans l'eau mÃªme peu profonde, ce qui a aiguisÃ© vos capacitÃ©s de persuasion. Si vous vous retrouvez dans l'eau, vous cÃ©dez Ã  la panique la plus totale : votre dextÃ©ritÃ©, votre intelligence et votre volontÃ© (-2) s'en voient affectÃ©es, mais votre force augmente (+2) Ã  cause de la peur qui vous habite.}
 
-{1066}{Peur de l'obscurité
+{1066}{Peur de l'obscuritÃ©
 
-Vous ne supportez pas de vous retrouver dans le noir. Vous êtes toujours aux aguets, à observer les sombres recoins et les ombres de crainte que quelque chose s'y trouve. Bien que votre perception en soit améliorée (+2), vous subirez les effets de la panique si vous vous retrouvez dans un endroit trop sombre : votre dextérité, votre intelligence et votre volonté (-2) s'en voient affectées, mais votre force augmente (+2) à cause de la peur qui vous habite.}
+Vous ne supportez pas de vous retrouver dans le noir. Vous Ãªtes toujours aux aguets, Ã  observer les sombres recoins et les ombres de crainte que quelque chose s'y trouve. Bien que votre perception en soit amÃ©liorÃ©e (+2), vous subirez les effets de la panique si vous vous retrouvez dans un endroit trop sombre : votre dextÃ©ritÃ©, votre intelligence et votre volontÃ© (-2) s'en voient affectÃ©es, mais votre force augmente (+2) Ã  cause de la peur qui vous habite.}
 
-{1067}{Allergie aux sortilèges
+{1067}{Allergie aux sortilÃ¨ges
 
-Vous êtes allergique à tous les objets magiques, à tel point que le simple fait de les toucher vous fait mal. Aussi, vous vous consacrez à la technologie depuis votre plus jeune âge et vous vous débrouillez plutôt bien. Vous bénéficiez d'une aptitude supérieure à la technologie (+10 %), mais vous ne pouvez manipuler absolument aucun objet magique.}
+Vous Ãªtes allergique Ã  tous les objets magiques, Ã  tel point que le simple fait de les toucher vous fait mal. Aussi, vous vous consacrez Ã  la technologie depuis votre plus jeune Ã¢ge et vous vous dÃ©brouillez plutÃ´t bien. Vous bÃ©nÃ©ficiez d'une aptitude supÃ©rieure Ã  la technologie (+10 %), mais vous ne pouvez manipuler absolument aucun objet magique.}
 
 {1068}{Pyromane
 
-Vous aimez bien le feu. Je dirais même plus, vous adorez le feu ! le feu, le feu, le feu ! Enfant, on se moquait toujours de vous parce que vous étiez famélique et votre force et votre constitution s'en voient affectées (-1), mais vous avez bien pris votre revanche !  Comme vous avez étudié les explosifs, votre expertise en la matière est largement améliorée (+20) et... vous avez brûlé les maisons de vos détracteurs ! Vous les avez réduites en cendre ! Ha ha ! Puis, vous avez fui pour vous glisser à bord du Zéphyr, qui semble être une cible de choix hautement inflammable. Vous l'auriez certainement incendié s'il n'avait pas été abattu.}
+Vous aimez bien le feu. Je dirais mÃªme plus, vous adorez le feu ! le feu, le feu, le feu ! Enfant, on se moquait toujours de vous parce que vous Ã©tiez famÃ©lique et votre force et votre constitution s'en voient affectÃ©es (-1), mais vous avez bien pris votre revanche !  Comme vous avez Ã©tudiÃ© les explosifs, votre expertise en la matiÃ¨re est largement amÃ©liorÃ©e (+20) et... vous avez brÃ»lÃ© les maisons de vos dÃ©tracteurs ! Vous les avez rÃ©duites en cendre ! Ha ha ! Puis, vous avez fui pour vous glisser Ã  bord du ZÃ©phyr, qui semble Ãªtre une cible de choix hautement inflammable. Vous l'auriez certainement incendiÃ© s'il n'avait pas Ã©tÃ© abattu.}
 
 {1069}{Bandit
 
-Vous êtes un véritable bandit. Votre style de vie vous vaut une compétence accrue dans le maniement des armes, assortie d'un charisme légèrement au-dessous de la normale (-1). Vous fuyez les autorités et vous avez embarqué à bord du Zéphyr au nez et à la barbe des forces de l'ordre. Vous avez votre arme et quelques munitions, mais pas d'argent.}
+Vous Ãªtes un vÃ©ritable bandit. Votre style de vie vous vaut une compÃ©tence accrue dans le maniement des armes, assortie d'un charisme lÃ©gÃ¨rement au-dessous de la normale (-1). Vous fuyez les autoritÃ©s et vous avez embarquÃ© Ã  bord du ZÃ©phyr au nez et Ã  la barbe des forces de l'ordre. Vous avez votre arme et quelques munitions, mais pas d'argent.}
 
 {1070}{Technophobie
 
-Vous avez grandi dans une exploitation de pommes de terre, dans un trou perdu d'une région lointaine. Vous avez travaillé dur, ce qui vous fait bénéficier d'une force et d'une constitution améliorées (+1), mais vous n'avez absolument aucune expérience de la technologie. Vous avez une telle phobie des objets technologiques que vous n'arrivez même pas à en saisir un.}
+Vous avez grandi dans une exploitation de pommes de terre, dans un trou perdu d'une rÃ©gion lointaine. Vous avez travaillÃ© dur, ce qui vous fait bÃ©nÃ©ficier d'une force et d'une constitution amÃ©liorÃ©es (+1), mais vous n'avez absolument aucune expÃ©rience de la technologie. Vous avez une telle phobie des objets technologiques que vous n'arrivez mÃªme pas Ã  en saisir un.}
 
 {1071}{Enfant unique
 
-Vous avez grandi comme l'unique enfant de parents très permissifs et, généralement, vous n'en faisiez qu'à votre tête. En tant qu'adulte, vous attendez des autres une obéissance aveugle, ce qui vous fait bénéficier d'une volonté supérieure (+6), mais votre tempérament amoindrit votre charisme (-4), ainsi que votre persuasion et votre aptitude au marchandage (-2).}
+Vous avez grandi comme l'unique enfant de parents trÃ¨s permissifs et, gÃ©nÃ©ralement, vous n'en faisiez qu'Ã  votre tÃªte. En tant qu'adulte, vous attendez des autres une obÃ©issance aveugle, ce qui vous fait bÃ©nÃ©ficier d'une volontÃ© supÃ©rieure (+6), mais votre tempÃ©rament amoindrit votre charisme (-4), ainsi que votre persuasion et votre aptitude au marchandage (-2).}
 
 {1072}{Monstre de Frankenstein
 
-Assemblé par un scientifique fou à partir de divers morceaux de cadavres recueillis dans les cimetières, vous avez malgré tout réussi à vous échapper du laboratoire. Vous êtes très bien bâti (Force +4, Constitution +4, Résistance à l'électricité +30 %, Résistance au poison +20 %), mais très lent (Dextérité -6), souffrant d'une connexion cerveau-larynx endommagée (votre conversation s'en ressent) et d'une grande vulnérabilité au feu (Résistance au feu -20 %). De plus, vous commencez sans argent.}
+AssemblÃ© par un scientifique fou Ã  partir de divers morceaux de cadavres recueillis dans les cimetiÃ¨res, vous avez malgrÃ© tout rÃ©ussi Ã  vous Ã©chapper du laboratoire. Vous Ãªtes trÃ¨s bien bÃ¢ti (Force +4, Constitution +4, RÃ©sistance Ã  l'Ã©lectricitÃ© +30 %, RÃ©sistance au poison +20 %), mais trÃ¨s lent (DextÃ©ritÃ© -6), souffrant d'une connexion cerveau-larynx endommagÃ©e (votre conversation s'en ressent) et d'une grande vulnÃ©rabilitÃ© au feu (RÃ©sistance au feu -20 %). De plus, vous commencez sans argent.}
 
-{1073}{Fiancée de Frankenstein
+{1073}{FiancÃ©e de Frankenstein
 
-Vous avez été réanimée par un scientifique fou pour être la compagne de son autre création, mais vous avez réussi à vous échapper avant votre mariage.  Vous êtes très bien bâtie (Beauté +4, Constitution +4, Résistance à l'électricité +20 %, Résistance au poison +10 %), mais très lente (Dextérité -4), souffrant d'une connexion cerveau-larynx endommagée (votre conversation s'en ressent) et d'une grande vulnérabilité au feu (Résistance au feu -10 %). De plus, vous commencez sans argent.}
+Vous avez Ã©tÃ© rÃ©animÃ©e par un scientifique fou pour Ãªtre la compagne de son autre crÃ©ation, mais vous avez rÃ©ussi Ã  vous Ã©chapper avant votre mariage.  Vous Ãªtes trÃ¨s bien bÃ¢tie (BeautÃ© +4, Constitution +4, RÃ©sistance Ã  l'Ã©lectricitÃ© +20 %, RÃ©sistance au poison +10 %), mais trÃ¨s lente (DextÃ©ritÃ© -4), souffrant d'une connexion cerveau-larynx endommagÃ©e (votre conversation s'en ressent) et d'une grande vulnÃ©rabilitÃ© au feu (RÃ©sistance au feu -10 %). De plus, vous commencez sans argent.}
 
 {1074}{Docteur fou
 
-Vous avez pratiqué de nombreuses expériences médicales dangereuses sur vous-même et vous en subissez les effets. Votre intelligence et votre perception s'en voient améliorées (+2), ainsi que votre résistance au poison et à l'électricité (+20 %) et votre aptitude aux soins (+1), mais votre beauté et votre charisme s'en ressentent (-1), ainsi que votre dextérité (-2) et votre constitution (-3).}
+Vous avez pratiquÃ© de nombreuses expÃ©riences mÃ©dicales dangereuses sur vous-mÃªme et vous en subissez les effets. Votre intelligence et votre perception s'en voient amÃ©liorÃ©es (+2), ainsi que votre rÃ©sistance au poison et Ã  l'Ã©lectricitÃ© (+20 %) et votre aptitude aux soins (+1), mais votre beautÃ© et votre charisme s'en ressentent (-1), ainsi que votre dextÃ©ritÃ© (-2) et votre constitution (-3).}
 
-{1075}{Opération miracle
+{1075}{OpÃ©ration miracle
 
-Bien que venant d'une très riche famille, vous avez mystérieusement perdu la vue. On a découvert que vous aviez contracté une maladie dégénérative et fatale. Enfant aveugle, vous avez privilégié les activités intérieures qui conviennent aux gens les plus riches de la société. Votre intelligence et votre charisme s'en voient améliorés (+3). Votre ouïe, votre toucher et votre odorat compensent votre cécité et votre perception augmente considérablement (+5). Cependant, vous souffrez physiquement, ce qui amoindrit votre force (-3), votre dextérité (-3) et votre constitution (-5). Devenu adulte, vos parents, désespérés, ont payé les services d'un médecin renommé, bien que peu orthodoxe, qui vous a mystérieusement rendu la vue. Cette opération a coûté une fortune à votre famille, vous partez donc pour bâtir la vôtre.}
+Bien que venant d'une trÃ¨s riche famille, vous avez mystÃ©rieusement perdu la vue. On a dÃ©couvert que vous aviez contractÃ© une maladie dÃ©gÃ©nÃ©rative et fatale. Enfant aveugle, vous avez privilÃ©giÃ© les activitÃ©s intÃ©rieures qui conviennent aux gens les plus riches de la sociÃ©tÃ©. Votre intelligence et votre charisme s'en voient amÃ©liorÃ©s (+3). Votre ouÃ¯e, votre toucher et votre odorat compensent votre cÃ©citÃ© et votre perception augmente considÃ©rablement (+5). Cependant, vous souffrez physiquement, ce qui amoindrit votre force (-3), votre dextÃ©ritÃ© (-3) et votre constitution (-5). Devenu adulte, vos parents, dÃ©sespÃ©rÃ©s, ont payÃ© les services d'un mÃ©decin renommÃ©, bien que peu orthodoxe, qui vous a mystÃ©rieusement rendu la vue. Cette opÃ©ration a coÃ»tÃ© une fortune Ã  votre famille, vous partez donc pour bÃ¢tir la vÃ´tre.}
 
 {1076}{Nyctalopie
 
-Vos yeux sont ultrasensibles à la lumière. En plein jour, vous êtes presque aveugle mais, dans les ténèbres, vous y voyez parfaitement. En conséquence, toutes les pénalités liées à l'éclairage sont inversées pour vous.}
+Vos yeux sont ultrasensibles Ã  la lumiÃ¨re. En plein jour, vous Ãªtes presque aveugle mais, dans les tÃ©nÃ¨bres, vous y voyez parfaitement. En consÃ©quence, toutes les pÃ©nalitÃ©s liÃ©es Ã  l'Ã©clairage sont inversÃ©es pour vous.}
 
 {1077}{Ogre des montagnes
 
-Vous avez toujours vécu en solitaire dans les montagnes. Vous n'étiez même pas à bord du dirigeable : il s'est simplement écrasé près de votre caverne. Votre beauté, votre intelligence et votre charisme ne peuvent jamais dépasser 1, mais vous gagnez +4 en force, constitution et dextérité, ainsi que 4 rangs dans toutes les compétences de combat. Vous commencez sans argent, vêtu de haillons.}
+Vous avez toujours vÃ©cu en solitaire dans les montagnes. Vous n'Ã©tiez mÃªme pas Ã  bord du dirigeable : il s'est simplement Ã©crasÃ© prÃ¨s de votre caverne. Votre beautÃ©, votre intelligence et votre charisme ne peuvent jamais dÃ©passer 1, mais vous gagnez +4 en force, constitution et dextÃ©ritÃ©, ainsi que 4 rangs dans toutes les compÃ©tences de combat. Vous commencez sans argent, vÃªtu de haillons.}
 
-{1078}{Ogre cultivé
+{1078}{Ogre cultivÃ©
 
-Vous faites partie des rares ogres de sang pur employés par l'élite gnome. Élevé en ville, vous avez reçu une éducation et des soins bien supérieurs à ceux d'un ogre sauvage. Vous occupiez vos loisirs à lire et à imiter les bonnes manières de votre maître et de ses pairs. Votre maître périt dans le dirigeable, mais vous survivez. Vous gagnez +4 en intelligence et +2 en beauté et en charisme, mais votre vie sédentaire vous coûte 4 points de constitution et de dextérité.}
+Vous faites partie des rares ogres de sang pur employÃ©s par l'Ã©lite gnome. Ã‰levÃ© en ville, vous avez reÃ§u une Ã©ducation et des soins bien supÃ©rieurs Ã  ceux d'un ogre sauvage. Vous occupiez vos loisirs Ã  lire et Ã  imiter les bonnes maniÃ¨res de votre maÃ®tre et de ses pairs. Votre maÃ®tre pÃ©rit dans le dirigeable, mais vous survivez. Vous gagnez +4 en intelligence et +2 en beautÃ© et en charisme, mais votre vie sÃ©dentaire vous coÃ»te 4 points de constitution et de dextÃ©ritÃ©.}
 
-{1079}{Gentil géant
+{1079}{Gentil gÃ©ant
 
-Fort comme un bœuf et bête comme une pierre, vous avez pourtant un cœur d'or (alignement +50), et cela se voit dans vos yeux. Les gens passent outre votre apparence : le modificateur de réaction lié à votre beauté ne sera jamais négatif. Vous obtenez en outre +10 à toutes les réactions. Mais chacun attend beaucoup de vous : toute pénalité de réaction est multipliée par cinq, ce qui peut ruiner votre réputation.}
+Fort comme un bÅ“uf et bÃªte comme une pierre, vous avez pourtant un cÅ“ur d'or (alignement +50), et cela se voit dans vos yeux. Les gens passent outre votre apparence : le modificateur de rÃ©action liÃ© Ã  votre beautÃ© ne sera jamais nÃ©gatif. Vous obtenez en outre +10 Ã  toutes les rÃ©actions. Mais chacun attend beaucoup de vous : toute pÃ©nalitÃ© de rÃ©action est multipliÃ©e par cinq, ce qui peut ruiner votre rÃ©putation.}
 
 {1080}{Orque psychopathe
 
-Vous êtes une véritable ordure. Vous incarnez tous les préjugés sur la sauvagerie des orques. Le meurtre et le pillage sont votre mode de vie, ou plutôt de survie. Vous subissez une pénalité supplémentaire de -20 aux réactions, votre alignement ne peut jamais dépasser -40 et vous ne pouvez pas investir en persuasion. Ironiquement, vous êtes redoutablement intelligent et habile : vous gagnez +3 en intelligence et en perception, ainsi que 4 rangs dans toutes les compétences de voleur.}
+Vous Ãªtes une vÃ©ritable ordure. Vous incarnez tous les prÃ©jugÃ©s sur la sauvagerie des orques. Le meurtre et le pillage sont votre mode de vie, ou plutÃ´t de survie. Vous subissez une pÃ©nalitÃ© supplÃ©mentaire de -20 aux rÃ©actions, votre alignement ne peut jamais dÃ©passer -40 et vous ne pouvez pas investir en persuasion. Ironiquement, vous Ãªtes redoutablement intelligent et habile : vous gagnez +3 en intelligence et en perception, ainsi que 4 rangs dans toutes les compÃ©tences de voleur.}
 
 {1081}{Orque humaniste
 
-Vous avez toujours été le mouton noir de votre tribu. Vous lisiez les livres au lieu de les brûler. Vous rêviez que les orques deviennent meilleurs, ce qui vous a valu l'exil. Vous gagnez +2 en intelligence et en charisme, mais perdez 2 points de force et de constitution. Contrairement aux autres orques, vous n'obtenez aucun bonus aux compétences de combat.}
+Vous avez toujours Ã©tÃ© le mouton noir de votre tribu. Vous lisiez les livres au lieu de les brÃ»ler. Vous rÃªviez que les orques deviennent meilleurs, ce qui vous a valu l'exil. Vous gagnez +2 en intelligence et en charisme, mais perdez 2 points de force et de constitution. Contrairement aux autres orques, vous n'obtenez aucun bonus aux compÃ©tences de combat.}
 
 {1082}{Chaman orque
 
-Vous étiez le chaman et le guide spirituel de votre tribu avant qu'une guerre de territoire ne l'anéantisse. Votre magie vous a tout juste permis de fuir. Sorcier superstitieux, proche de la nature et de ses mystères, vous gagnez +20 % d'aptitude en magie et +2 en volonté, mais perdez 2 points de force. Contrairement aux autres orques, vous n'obtenez aucun bonus aux compétences de combat.}
+Vous Ã©tiez le chaman et le guide spirituel de votre tribu avant qu'une guerre de territoire ne l'anÃ©antisse. Votre magie vous a tout juste permis de fuir. Sorcier superstitieux, proche de la nature et de ses mystÃ¨res, vous gagnez +20 % d'aptitude en magie et +2 en volontÃ©, mais perdez 2 points de force. Contrairement aux autres orques, vous n'obtenez aucun bonus aux compÃ©tences de combat.}
 
 {1083}{Malek
 
-Malek est un chasseur bédokien solitaire. Depuis deux mois, il traverse les montagnes vers le sud, loin de sa patrie. Alors qu'il allait déboucher dans une clairière, une détonation retentit et le ciel s'embrasa : le Zéphyr venait de s'écraser. Il semble que cette histoire ne puisse se poursuivre sans lui.
+Malek est un chasseur bÃ©dokien solitaire. Depuis deux mois, il traverse les montagnes vers le sud, loin de sa patrie. Alors qu'il allait dÃ©boucher dans une clairiÃ¨re, une dÃ©tonation retentit et le ciel s'embrasa : le ZÃ©phyr venait de s'Ã©craser. Il semble que cette histoire ne puisse se poursuivre sans lui.
 
-Membre du peuple bédokien, farouche et isolé, Malek ne peut porter aucune armure et ne manie que les épées, les arcs et les bâtons. Ses écailles lui assurent toutefois une protection naturelle, et ses griffes acérées lui permettent toujours de combattre.
+Membre du peuple bÃ©dokien, farouche et isolÃ©, Malek ne peut porter aucune armure et ne manie que les Ã©pÃ©es, les arcs et les bÃ¢tons. Ses Ã©cailles lui assurent toutefois une protection naturelle, et ses griffes acÃ©rÃ©es lui permettent toujours de combattre.
 
-[Les dégâts physiques des griffes augmentent avec la force, et leurs dégâts de poison avec le niveau.]}
+[Les dÃ©gÃ¢ts physiques des griffes augmentent avec la force, et leurs dÃ©gÃ¢ts de poison avec le niveau.]}
 
 
 
 // Antecedents personnalises - integration UAP - v1.0
-{1084}{La Balafrée de cendre
-Enfant, vous avez vu votre foyer incendié et votre famille massacrée par des pillards. Réfugiée dans les décombres, votre vie n'a tenu qu'à l'explosion d'un baril de poudre et au vieux tromblon de votre père. Ce fracas vous a appris une vérité brutale : face à la sauvagerie du monde, seule la technologie du plomb égalise les chances. Marquée par les flammes et le deuil, vous ne vivez plus que pour traquer les assassins, le doigt sur la détente.
+{1084}{La BalafrÃ©e de cendre
+Enfant, vous avez vu votre foyer incendiÃ© et votre famille massacrÃ©e par des pillards. RÃ©fugiÃ©e dans les dÃ©combres, votre vie n'a tenu qu'Ã  l'explosion d'un baril de poudre et au vieux tromblon de votre pÃ¨re. Ce fracas vous a appris une vÃ©ritÃ© brutale : face Ã  la sauvagerie du monde, seule la technologie du plomb Ã©galise les chances. MarquÃ©e par les flammes et le deuil, vous ne vivez plus que pour traquer les assassins, le doigt sur la dÃ©tente.
 
-Les primes récoltées sur les routes financent désormais votre vengeance.
+Les primes rÃ©coltÃ©es sur les routes financent dÃ©sormais votre vengeance.
 
-BE -2, CH +3, PE +6, DX +4, IN +4, CN -1. Armes à feu +16, crochetage +12, persuasion +8 (échelle de 0 à 20, limitée par les caractéristiques). Expertise en Explosifs +10.
+BE -2, CH +3, PE +6, DX +4, IN +4, CN -1. Armes Ã  feu +16, crochetage +12, persuasion +8 (Ã©chelle de 0 Ã  20, limitÃ©e par les caractÃ©ristiques). Expertise en Explosifs +10.
 
-Départ : 50 000 pièces, revolver de choix, 500 balles, passe-partout automatique, schéma des balles, 3 salpêtres et 3 charbons de bois. Lisez le schéma pour fabriquer vos balles.}
-{1085}{Gardien des oubliés
+DÃ©part : 50 000 piÃ¨ces, revolver de choix, 500 balles, passe-partout automatique, schÃ©ma des balles, 3 salpÃªtres et 3 charbons de bois. Lisez le schÃ©ma pour fabriquer vos balles.}
+{1085}{Gardien des oubliÃ©s
 
-Né entre deux peuples sans trouver votre place dans aucun, vous avez grandi au gré des portes closes et des promesses oubliées. La faim vous a affaibli, et vos premiers élans de magie vous ont valu davantage de coups que de réconfort. Une ancienne aventurière vous a pourtant offert un foyer. Elle vous a appris à maîtriser vos dons et à tenir une épée, puis vous a confié une tâche autrement difficile : ne pas devenir cruel à votre tour. Aujourd'hui, vous parcourez les routes avec ses enseignements et l'héritage qu'elle vous a laissé. Vous connaissez le prix de l'indifférence, et vous refusez de le faire payer aux autres.
+NÃ© entre deux peuples sans trouver votre place dans aucun, vous avez grandi au grÃ© des portes closes et des promesses oubliÃ©es. La faim vous a affaibli, et vos premiers Ã©lans de magie vous ont valu davantage de coups que de rÃ©confort. Une ancienne aventuriÃ¨re vous a pourtant offert un foyer. Elle vous a appris Ã  maÃ®triser vos dons et Ã  tenir une Ã©pÃ©e, puis vous a confiÃ© une tÃ¢che autrement difficile : ne pas devenir cruel Ã  votre tour. Aujourd'hui, vous parcourez les routes avec ses enseignements et l'hÃ©ritage qu'elle vous a laissÃ©. Vous connaissez le prix de l'indiffÃ©rence, et vous refusez de le faire payer aux autres.
 
-Demi-elfe uniquement. FO +4, DX +4, IN +4, VO +6, CH +3, CN -1. Corps à corps +16/20, esquive +12/20, fatigue maximale +50. Les compétences restent limitées par les caractéristiques. Alignement libre.
+Demi-elfe uniquement. FO +4, DX +4, IN +4, VO +6, CH +3, CN -1. Corps Ã  corps +16/20, esquive +12/20, fatigue maximale +50. Les compÃ©tences restent limitÃ©es par les caractÃ©ristiques. Alignement libre.
 
-Vous héritez de 50 000 pièces, une épée enchantée, une robe, 10 soins majeurs et 10 revigorants majeurs. Choisissez vos sorts avec les points de création : cet antécédent ne les apprend pas automatiquement.}
+Vous hÃ©ritez de 50 000 piÃ¨ces, une Ã©pÃ©e enchantÃ©e, une robe, 10 soins majeurs et 10 revigorants majeurs. Choisissez vos sorts avec les points de crÃ©ation : cet antÃ©cÃ©dent ne les apprend pas automatiquement.}

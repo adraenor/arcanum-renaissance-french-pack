@@ -1,23 +1,23 @@
-{1}{Halte là ! Que faites-vous ici, mon ami ?}{Halte là ! Que faites-vous ici, mon amie ?}{}{}{}{}
-{2}{J'étais en train de me demander où cette porte pouvait bien mener...}{}{5}{lf1 0}{10}{lf1 1}
-{3}{Où cette porte aller ?}{}{-4}{lf1 0}{10}{lf1 1}
+{1}{Halte lÃ  ! Que faites-vous ici, mon ami ?}{Halte lÃ  ! Que faites-vous ici, mon amie ?}{}{}{}{}
+{2}{J'Ã©tais en train de me demander oÃ¹ cette porte pouvait bien mener...}{}{5}{lf1 0}{10}{lf1 1}
+{3}{OÃ¹ cette porte aller ?}{}{-4}{lf1 0}{10}{lf1 1}
 {4}{J'aimerais voir le tombeau de Nasrudin...}{}{5}{lf1 1}{-2}{}
 {5}{Moi vouloir voir tombeau de Nase Routine !}{}{-4}{lf1 1}{-2}{}
 {6}{E:}{}{1}{}{0}{}
-{10}{Cette porte mène tout droit au tombeau de Nasrudin.}{Cette porte mène tout droit au tombeau de Nasrudin.}{}{}{}{}
+{10}{Cette porte mÃ¨ne tout droit au tombeau de Nasrudin.}{Cette porte mÃ¨ne tout droit au tombeau de Nasrudin.}{}{}{}{}
 {11}{Je vois. Puis-je entrer jeter un coup d'oeil ?}{}{5}{}{20}{}
 {12}{Oh ! Moi vouloir voir !}{}{-4}{}{20}{}
 {13}{E:}{}{1}{}{0}{}
-{20}{Je regrette. Hormis les doyens de l'Eglise, seuls les pèlerins Panarii sont autorisés à contempler les reliques, et cela fait quelques temps qu'on n'en a vu.}{Je regrette. Hormis les doyens de l'Eglise, seuls les pèlerins Panarii sont autorisés à contempler les reliques, et cela fait quelques temps qu'on n'en a vu.}{}{}{}{}
-{21}{Ah... Eh bien, moi, je suis un pèlerin ! Je suis venu vénérer les reliques...}{}{5}{}{-2}{}
-{22}{Euh... Moi aussi être pet levain !}{}{-4}{}{-2}{}
+{20}{Je regrette. Hormis les doyens de l'Eglise, seuls les pÃ¨lerins Panarii sont autorisÃ©s Ã  contempler les reliques, et cela fait quelques temps qu'on n'en a vu.}{Je regrette. Hormis les doyens de l'Eglise, seuls les pÃ¨lerins Panarii sont autorisÃ©s Ã  contempler les reliques, et cela fait quelques temps qu'on n'en a vu.}{}{}{}{}
+{21}{Ah... Eh bien, moi, je suis un pÃ¨lerin ! Je suis venu vÃ©nÃ©rer les reliques...}{}{5}{}{-2}{}
+{22}{Euh... Moi aussi Ãªtre pet levain !}{}{-4}{}{-2}{}
 {23}{E:}{}{1}{}{0}{}
-{50}{[Il vous observe attentivement.] Bien sûr, mon frère ! Cela faisait si longtemps que nous n'avions pas vu quelqu'un en tunique de pèlerin ! Soyez le bienvenu en ces lieux. Nous vous demandons simplement de ne pas toucher les reliques du maître... Mais vous pouvez passer le temps que vous voudrez à l'intérieur du tombeau...}{[Il vous observe attentivement.] Bien sûr, ma soeur ! Cela faisait si longtemps que nous n'avions pas vu quelqu'un en tunique de pèlerin ! Soyez la bienvenue en ces lieux. Nous vous demandons simplement de ne pas toucher les reliques du maître... Mais vous pouvez passer le temps que vous voudrez à l'intérieur du tombeau...}{}{}{}{gf2730 1}
+{50}{[Il vous observe attentivement.] Bien sÃ»r, mon frÃ¨re ! Cela faisait si longtemps que nous n'avions pas vu quelqu'un en tunique de pÃ¨lerin ! Soyez le bienvenu en ces lieux. Nous vous demandons simplement de ne pas toucher les reliques du maÃ®tre... Mais vous pouvez passer le temps que vous voudrez Ã  l'intÃ©rieur du tombeau...}{[Il vous observe attentivement.] Bien sÃ»r, ma soeur ! Cela faisait si longtemps que nous n'avions pas vu quelqu'un en tunique de pÃ¨lerin ! Soyez la bienvenue en ces lieux. Nous vous demandons simplement de ne pas toucher les reliques du maÃ®tre... Mais vous pouvez passer le temps que vous voudrez Ã  l'intÃ©rieur du tombeau...}{}{}{}{gf2730 1}
 {51}{Merci.}{}{5}{}{-14}{}
 {52}{Marsi !}{}{-4}{}{-14}{}
 {55}{Que l'esprit de Nasrudin soit avec vous...}{Que l'esprit de Nasrudin soit avec vous...}{}{}{}{}
-{100}{Je regrette, mais vous ne portez pas la tunique de pèlerin. Et je n'apprécie guère le mensonge, étranger. Je vous conseille de quitter les lieux. Bonne journée...}{Je regrette, mais vous ne portez pas la tunique de pèlerin. Et je n'apprécie guère le mensonge, étrangère. Je vous conseille de quitter les lieux. Bonne journée...}{}{}{}{}
+{100}{Je regrette, mais vous ne portez pas la tunique de pÃ¨lerin. Et je n'apprÃ©cie guÃ¨re le mensonge, Ã©tranger. Je vous conseille de quitter les lieux. Bonne journÃ©e...}{Je regrette, mais vous ne portez pas la tunique de pÃ¨lerin. Et je n'apprÃ©cie guÃ¨re le mensonge, Ã©trangÃ¨re. Je vous conseille de quitter les lieux. Bonne journÃ©e...}{}{}{}{}
 {101}{E:}{}{1}{}{0}{}
-{150}{Je regrette, mais vous ne portez pas la tunique de pèlerin. Et comme je vous l'ai dit, seuls les pèlerins sont autorisés à pénétrer dans le tombeau. Bonne journée...}{Je regrette, mais vous ne portez pas la tunique de pèlerin. Et comme je vous l'ai dit, seuls les pèlerins sont autorisés à pénétrer dans le tombeau. Bonne journée...}{}{}{}{}
+{150}{Je regrette, mais vous ne portez pas la tunique de pÃ¨lerin. Et comme je vous l'ai dit, seuls les pÃ¨lerins sont autorisÃ©s Ã  pÃ©nÃ©trer dans le tombeau. Bonne journÃ©e...}{Je regrette, mais vous ne portez pas la tunique de pÃ¨lerin. Et comme je vous l'ai dit, seuls les pÃ¨lerins sont autorisÃ©s Ã  pÃ©nÃ©trer dans le tombeau. Bonne journÃ©e...}{}{}{}{}
 {151}{E:}{}{1}{}{0}{}
 

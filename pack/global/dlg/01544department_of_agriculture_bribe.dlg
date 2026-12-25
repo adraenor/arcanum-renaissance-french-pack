@@ -1,27 +1,27 @@
-{1}{Bonjour ‡ vous, mon bon monsieur. Avez-vous quelques minutes ‡ m'accorder ?}{Bonjour ‡ vous, madame. Avez-vous quelques minutes ‡ m'accorder ?}{}{}{}{}
+{1}{Bonjour √† vous, mon bon monsieur. Avez-vous quelques minutes √† m'accorder ?}{Bonjour √† vous, madame. Avez-vous quelques minutes √† m'accorder ?}{}{}{}{}
 {2}{Bien entendu...}{}{5}{}{5}{}
-{3}{Non... Je dois me rendre sur-le-champ ‡ la Chambre du Conseil...}{}{5}{}{8}{}
+{3}{Non... Je dois me rendre sur-le-champ √† la Chambre du Conseil...}{}{5}{}{8}{}
 {4}{}{}{}{}{}{}
-{5}{Cela ne sera pas trËs long. Je suis un membre Èminent du Service de l'Agriculture...}{Cela ne sera pas trËs long. Je suis un membre Èminent du Service de l'Agriculture...}{}{}{}{}
+{5}{Cela ne sera pas tr√®s long. Je suis un membre √©minent du Service de l'Agriculture...}{Cela ne sera pas tr√®s long. Je suis un membre √©minent du Service de l'Agriculture...}{}{}{}{}
 {6}{En quoi puis-je vous aider ?}{}{5}{}{15}{}
 {7}{}{}{}{}{}{}
-{8}{Euh... Je crois que vous devriez Ècouter ce que j'ai ‡ vous dire, monsieur. AprËs tout, cela fait partie de votre travail de connaÓtre les tenants et les aboutissants d'une situation avant de vous asseoir ‡ la table des nÈgociations...}{Euh... Je crois que vous devriez Ècouter ce que j'ai ‡ vous dire, madame. AprËs tout, cela fait partie de votre travail de connaÓtre les tenants et les aboutissants d'une situation avant de vous asseoir ‡ la table des nÈgociations...}{}{}{}{}
-{9}{TrËs bien. Continuez...}{}{5}{}{5}{}
-{10}{Comme je vous l'ai dit... Je n'ai pas de temps ‡ vous accorder...}{}{5}{}{12}{}
+{8}{Euh... Je crois que vous devriez √©couter ce que j'ai √† vous dire, monsieur. Apr√®s tout, cela fait partie de votre travail de conna√Ætre les tenants et les aboutissants d'une situation avant de vous asseoir √† la table des n√©gociations...}{Euh... Je crois que vous devriez √©couter ce que j'ai √† vous dire, madame. Apr√®s tout, cela fait partie de votre travail de conna√Ætre les tenants et les aboutissants d'une situation avant de vous asseoir √† la table des n√©gociations...}{}{}{}{}
+{9}{Tr√®s bien. Continuez...}{}{5}{}{5}{}
+{10}{Comme je vous l'ai dit... Je n'ai pas de temps √† vous accorder...}{}{5}{}{12}{}
 {11}{}{}{}{}{}{}
-{12}{Eh bien, cela me dÈsole que vous voyez les choses sous cet angle-l‡, monsieur. Si vous changez d'avis, revenez me voir avant d'entamer les nÈgociations...}{Eh bien, cela me dÈsole que vous voyez les choses sous cet angle-l‡, madame. Si vous changez d'avis, revenez me voir avant d'entamer les nÈgociations...}{}{}{}{}
+{12}{Eh bien, cela me d√©sole que vous voyez les choses sous cet angle-l√†, monsieur. Si vous changez d'avis, revenez me voir avant d'entamer les n√©gociations...}{Eh bien, cela me d√©sole que vous voyez les choses sous cet angle-l√†, madame. Si vous changez d'avis, revenez me voir avant d'entamer les n√©gociations...}{}{}{}{}
 {13}{}{}{}{}{}{}
 {14}{}{}{}{}{}{}
-{15}{Comme vous devez le savoir, Tarante et la plupart des villes du Royaume-UnifiÈ dÈpendent de l'agriculture de Caladon pour ce qui est du grain et des autres produits alimentaires. Gr‚ce ‡ cela, nos fermiers ont un excellent niveau de vie et notre Èconomie est trËs stable. Nos exportations de produits alimentaires nous rapportent beaucoup d'argent par le biais de taxes et de droits de douane. Nous souhaitons que cette situation perdure...}{Comme vous devez le savoir, Tarante et la plupart des villes du Royaume-UnifiÈ dÈpendent de l'agriculture de Caladon pour ce qui est du grain et des autres produits alimentaires. Gr‚ce ‡ cela, nos fermiers ont un excellent niveau de vie et notre Èconomie est trËs stable. Nos exportations de produits alimentaires nous rapportent beaucoup d'argent par le biais de taxes et de droits de douane. Nous souhaitons que cette situation perdure...}{}{}{}{gf2247 1}
-{16}{Comment pouvons-nous en Ítre s˚rs ?}{}{5}{}{18}{}
+{15}{Comme vous devez le savoir, Tarante et la plupart des villes du Royaume-Unifi√© d√©pendent de l'agriculture de Caladon pour ce qui est du grain et des autres produits alimentaires. Gr√¢ce √† cela, nos fermiers ont un excellent niveau de vie et notre √©conomie est tr√®s stable. Nos exportations de produits alimentaires nous rapportent beaucoup d'argent par le biais de taxes et de droits de douane. Nous souhaitons que cette situation perdure...}{Comme vous devez le savoir, Tarante et la plupart des villes du Royaume-Unifi√© d√©pendent de l'agriculture de Caladon pour ce qui est du grain et des autres produits alimentaires. Gr√¢ce √† cela, nos fermiers ont un excellent niveau de vie et notre √©conomie est tr√®s stable. Nos exportations de produits alimentaires nous rapportent beaucoup d'argent par le biais de taxes et de droits de douane. Nous souhaitons que cette situation perdure...}{}{}{}{gf2247 1}
+{16}{Comment pouvons-nous en √™tre s√ªrs ?}{}{5}{}{18}{}
 {17}{}{}{}{}{}{}
-{18}{Si vous pouvez nous assurer que les taxes sur le grain resteront inchangÈes, mÍme en cas d'adhÈsion, alors je vous assure que nous pourrions faire un geste en votre faveur. Disons... 600 piËces d'or ?}{Si vous pouvez nous assurer que les taxes sur le grain resteront inchangÈes, mÍme en cas d'adhÈsion, alors je vous assure que nous pourrions faire un geste en votre faveur. Disons... 600 piËces d'or ?}{}{}{}{}
-{19}{Hum. Cela pourrait m'intÈresser, en effet...}{}{5}{}{}{lf1 1, fl 21}
+{18}{Si vous pouvez nous assurer que les taxes sur le grain resteront inchang√©es, m√™me en cas d'adh√©sion, alors je vous assure que nous pourrions faire un geste en votre faveur. Disons... 600 pi√®ces d'or ?}{Si vous pouvez nous assurer que les taxes sur le grain resteront inchang√©es, m√™me en cas d'adh√©sion, alors je vous assure que nous pourrions faire un geste en votre faveur. Disons... 600 pi√®ces d'or ?}{}{}{}{}
+{19}{Hum. Cela pourrait m'int√©resser, en effet...}{}{5}{}{}{lf1 1, fl 21}
 {20}{}{}{}{}{}{}
-{21}{Revenez me voir lorsque les nÈgociations seront terminÈes...}{Revenez me voir lorsque les nÈgociations seront terminÈes...}{}{}{}{}
+{21}{Revenez me voir lorsque les n√©gociations seront termin√©es...}{Revenez me voir lorsque les n√©gociations seront termin√©es...}{}{}{}{}
 {22}{}{}{}{}{}{}
-{23}{FÈlicitations, monsieur ! Vous avez accompli un exploit aujourd'hui ! Voil‡ pour vous... [Il vous tend de l'argent.] 600, c'est Áa ? Tout est l‡...}{FÈlicitations, madame ! Vous avez accompli un exploit aujourd'hui ! Voil‡ pour vous... [Il vous tend de l'argent.] 600, c'est Áa ? Tout est l‡...}{}{}{}{$$600}
-{24}{Merci et bonne journÈe...}{}{5}{}{0}{lf2 1}
+{23}{F√©licitations, monsieur ! Vous avez accompli un exploit aujourd'hui ! Voil√† pour vous... [Il vous tend de l'argent.] 600, c'est √ßa ? Tout est l√†...}{F√©licitations, madame ! Vous avez accompli un exploit aujourd'hui ! Voil√† pour vous... [Il vous tend de l'argent.] 600, c'est √ßa ? Tout est l√†...}{}{}{}{$$600}
+{24}{Merci et bonne journ√©e...}{}{5}{}{0}{lf2 1}
 {25}{}{}{}{}{}{}
 {26}{Les fermiers de Caladon se souviendront toujours de votre geste, monsieur.}{Les fermiers de Caladon se souviendront toujours de votre geste, madame.}{}{}{}{}
 

@@ -5,32 +5,32 @@
 
 {499}{Action}
 
-{500}{Plume d'écrivain}
+{500}{Plume d'Ã©crivain}
 {501}{Vue de la carte} // WorldMap View 
 {502}{Vue du continent} // Zoom View 
 {503}{Vue du plan} // Town View 
-{510}{Faire défiler la carte}
-{511}{Supprimer l'itinéraire actuel}
-{512}{Suivre le chemin tracé}
-{520}{Afficher/masquer les repères généraux}
-{521}{Afficher/masquer les repères Têtes de mort}
-{522}{Afficher/masquer les repères Coffres}
-{523}{Afficher/masquer les repères Points d'interrogation}
+{510}{Faire dÃ©filer la carte}
+{511}{Supprimer l'itinÃ©raire actuel}
+{512}{Suivre le chemin tracÃ©}
+{520}{Afficher/masquer les repÃ¨res gÃ©nÃ©raux}
+{521}{Afficher/masquer les repÃ¨res TÃªtes de mort}
+{522}{Afficher/masquer les repÃ¨res Coffres}
+{523}{Afficher/masquer les repÃ¨res Points d'interrogation}
 
-{600}{Impossible d'accéder à la carte du continent pendant le combat.}
-{601}{Votre chemin est obstrué. Vous devez trouver un pont, un col ou un moyen de transport pour vous rendre à cette destination.}
+{600}{Impossible d'accÃ©der Ã  la carte du continent pendant le combat.}
+{601}{Votre chemin est obstruÃ©. Vous devez trouver un pont, un col ou un moyen de transport pour vous rendre Ã  cette destination.}
 
-{602}{Impossible d'accéder à la carte du continent pendant une rencontre.}
+{602}{Impossible d'accÃ©der Ã  la carte du continent pendant une rencontre.}
 
 {605}{Carte du continent indisponible.}
 
 // Used by TownMap Waypoint-UI 
-{610}{Votre chemin est obstrué. Essayez de cliquer le plus près possible du repère d'itinéraire précédent.}
-{611}{Vous avez atteint le nombre maximum de repères d'itinéraire autorisés et ne pouvez pas en ajouter d'autres.}
+{610}{Votre chemin est obstruÃ©. Essayez de cliquer le plus prÃ¨s possible du repÃ¨re d'itinÃ©raire prÃ©cÃ©dent.}
+{611}{Vous avez atteint le nombre maximum de repÃ¨res d'itinÃ©raire autorisÃ©s et ne pouvez pas en ajouter d'autres.}
 
 
 // Used for Teleport-blocked regions 
-{640}{Vous ne pouvez pas vous téléporter jusqu'à cet endroit. Quelque chose vous en empêche.}
+{640}{Vous ne pouvez pas vous tÃ©lÃ©porter jusqu'Ã  cet endroit. Quelque chose vous en empÃªche.}
 
 
 {650}{Votre sort semble n'avoir aucun effet.}

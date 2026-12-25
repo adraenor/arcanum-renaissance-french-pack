@@ -1,6 +1,6 @@
 // messages used by the trap.c module 
 
-{0}{Vous avez détecté un piège !}
-{1}{Piège !}
-{2}{Impossible de placer un piège ici !}
-{3}{Il y a déjà un piège.}
+{0}{Vous avez dÃ©tectÃ© un piÃ¨ge !}
+{1}{PiÃ¨ge !}
+{2}{Impossible de placer un piÃ¨ge ici !}
+{3}{Il y a dÃ©jÃ  un piÃ¨ge.}

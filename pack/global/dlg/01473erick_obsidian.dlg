@@ -1,110 +1,110 @@
 {1}{G:}{G:}{}{}{}{}
-{2}{Mes salutations, monsieur. Et à qui ai-je l'honneur ?}{}{5}{me 0, re 41}{27}{}
+{2}{Mes salutations, monsieur. Et Ã  qui ai-je l'honneur ?}{}{5}{me 0, re 41}{27}{}
 {3}{Bonjour, Eric. Vous avez un moment ?}{}{5}{me 1, re 41}{104}{}
-{4}{Excusez-moi, monsieur ! Qu'ai-je donc fait pour mériter un tel traitement ?}{}{5}{me 0, re -40}{11}{}
+{4}{Excusez-moi, monsieur ! Qu'ai-je donc fait pour mÃ©riter un tel traitement ?}{}{5}{me 0, re -40}{11}{}
 {5}{Eric ! Pourquoi m'insultez-vous de la sorte ?}{}{5}{me 1, re -40}{11}{}
-{7}{'jour ! Vous être qui ?}{}{-4}{me 0}{27}{}
+{7}{'jour ! Vous Ãªtre qui ?}{}{-4}{me 0}{27}{}
 {8}{'jour Eric ! Vous parler avec moi ?}{}{-4}{me 1}{104}{}
 {9}{E:}{}{1}{}{0}{}
-{11}{[Le nain qui se trouve devant vous ne laisse passer aucune émotion, mais ses paroles semblent sombres et menaçantes. Ses yeux sont presque noirs.] Je vous conseille de partir, l'ami. Je ne souhaite pas parler avec les individus de votre espèce.}{[Le nain qui se trouve devant vous ne laisse passer aucune émotion, mais ses paroles semblent sombres et menaçantes. Ses yeux sont presque noirs.] Je vous conseille de partir, l'ami. Je ne souhaite pas parler avec les individus de votre espèce.}{}{}{}{}
-{12}{J'aurais donc fait une erreur ? J'ai toujours cru que les nains étaient des êtres patients et sages...}{}{5}{me 0}{23}{re +10}
+{11}{[Le nain qui se trouve devant vous ne laisse passer aucune Ã©motion, mais ses paroles semblent sombres et menaÃ§antes. Ses yeux sont presque noirs.] Je vous conseille de partir, l'ami. Je ne souhaite pas parler avec les individus de votre espÃ¨ce.}{[Le nain qui se trouve devant vous ne laisse passer aucune Ã©motion, mais ses paroles semblent sombres et menaÃ§antes. Ses yeux sont presque noirs.] Je vous conseille de partir, l'ami. Je ne souhaite pas parler avec les individus de votre espÃ¨ce.}{}{}{}{}
+{12}{J'aurais donc fait une erreur ? J'ai toujours cru que les nains Ã©taient des Ãªtres patients et sages...}{}{5}{me 0}{23}{re +10}
 {13}{Eric... Que faut-il faire pour que les choses reviennent dans l'ordre entre nous ?}{}{5}{me 1}{23}{re +10}
-{14}{Parler ne servira à rien. Les nains morts ne parlent pas...}{}{5}{}{16}{re -5}
+{14}{Parler ne servira Ã  rien. Les nains morts ne parlent pas...}{}{5}{}{16}{re -5}
 {15}{E:}{}{5}{}{0}{}
-{16}{[Son visage reste de marbre.] Je ne suis pas un guerrier assoiffé de sang, mais si vous souhaitez mesurer votre courage au mien, je serais enchanté de vous rendre ce service...}{[Son visage reste de marbre.] Je ne suis pas un guerrier assoiffé de sang, mais si vous souhaitez mesurer votre courage au mien, je serais enchanté de vous rendre ce service...}{}{}{}{}
-{17}{Arrêtons de parler de ce genre de choses. Je vous prie d'accepter mes excuses...}{}{5}{}{23}{re +10}
-{18}{Vous allez regretter cette journée, nain. Préparez-vous à mourir...}{}{5}{ra -2}{}{co, fl 21}
-{19}{J'ai honte que nous soyons de la même race. Préparez-vous à mourir...}{}{5}{ra 2}{}{co, fl 21}
+{16}{[Son visage reste de marbre.] Je ne suis pas un guerrier assoiffÃ© de sang, mais si vous souhaitez mesurer votre courage au mien, je serais enchantÃ© de vous rendre ce service...}{[Son visage reste de marbre.] Je ne suis pas un guerrier assoiffÃ© de sang, mais si vous souhaitez mesurer votre courage au mien, je serais enchantÃ© de vous rendre ce service...}{}{}{}{}
+{17}{ArrÃªtons de parler de ce genre de choses. Je vous prie d'accepter mes excuses...}{}{5}{}{23}{re +10}
+{18}{Vous allez regretter cette journÃ©e, nain. PrÃ©parez-vous Ã  mourir...}{}{5}{ra -2}{}{co, fl 21}
+{19}{J'ai honte que nous soyons de la mÃªme race. PrÃ©parez-vous Ã  mourir...}{}{5}{ra 2}{}{co, fl 21}
 {20}{E:}{}{5}{}{0}{}
-{21}{Dommage qu'il faille en arriver là. La mort est notre lot à tous...}{Dommage qu'il faille en arriver là. La mort est notre lot à tous...}{}{}{}{}
-{23}{[Une fois de plus, aucun signe d'émotion. Mais ses yeux noirs semblent briller.] Non... acceptez les miennes. Vous êtes notre invité ici. Je vous en prie, parlons...}{[Une fois de plus, aucun signe d'émotion. Mais ses yeux noirs semblent briller.] Non... acceptez les miennes. Vous êtes notre invité ici. Je vous en prie, parlons...}{}{}{}{}
-{24}{Cela me ferait plaisir. Puis-je vous demander qui vous êtes ?}{}{5}{me 0}{27}{re +5}
-{25}{Excellente idée, Eric. Avez-vous un peu de temps à me consacrer ?}{}{5}{me 1}{104}{}
+{21}{Dommage qu'il faille en arriver lÃ . La mort est notre lot Ã  tous...}{Dommage qu'il faille en arriver lÃ . La mort est notre lot Ã  tous...}{}{}{}{}
+{23}{[Une fois de plus, aucun signe d'Ã©motion. Mais ses yeux noirs semblent briller.] Non... acceptez les miennes. Vous Ãªtes notre invitÃ© ici. Je vous en prie, parlons...}{[Une fois de plus, aucun signe d'Ã©motion. Mais ses yeux noirs semblent briller.] Non... acceptez les miennes. Vous Ãªtes notre invitÃ© ici. Je vous en prie, parlons...}{}{}{}{}
+{24}{Cela me ferait plaisir. Puis-je vous demander qui vous Ãªtes ?}{}{5}{me 0}{27}{re +5}
+{25}{Excellente idÃ©e, Eric. Avez-vous un peu de temps Ã  me consacrer ?}{}{5}{me 1}{104}{}
 {26}{E:}{}{5}{}{0}{}
-{27}{Je m'appelle Eric Obsidienne... Enchanté de faire votre connaissance...}{Je m'appelle Eric Obsidienne... Enchanté de faire votre connaissance...}{}{}{}{}
-{28}{Moi de même, Eric. J'ai quelques questions si vous voulez bien...}{}{5}{}{104}{}
+{27}{Je m'appelle Eric Obsidienne... EnchantÃ© de faire votre connaissance...}{Je m'appelle Eric Obsidienne... EnchantÃ© de faire votre connaissance...}{}{}{}{}
+{28}{Moi de mÃªme, Eric. J'ai quelques questions si vous voulez bien...}{}{5}{}{104}{}
 {30}{'jour Eric ! Moi demander questions ?}{}{-4}{}{104}{}
 {31}{E:}{}{1}{}{0}{}
-{33}{Moi ? Je suis historien... J'étudie l'histoire des nains, je réfléchis aux voies que nous avons choisies et je collectionne des objets historiques. [Il esquisse un sourire.] Quand j'en ai l'occasion, j'essaie de conter notre histoire dans son authenticité... Je m'efforce d'être le reflet de l'âme des nains...}{Moi ? Je suis historien... J'étudie l'histoire des nains, je réfléchis aux voies que nous avons choisies et je collectionne des objets historiques. [Il esquisse un sourire.] Quand j'en ai l'occasion, j'essaie de conter notre histoire dans son authenticité... Je m'efforce d'être le reflet de l'âme des nains...}{}{}{}{}
-{34}{Qu'étudiez-vous en ce moment, Eric ?}{}{5}{}{40}{}
-{37}{Euh... Accord. Vous quoi étudier en ce moment ?}{}{-4}{}{40}{}
+{33}{Moi ? Je suis historien... J'Ã©tudie l'histoire des nains, je rÃ©flÃ©chis aux voies que nous avons choisies et je collectionne des objets historiques. [Il esquisse un sourire.] Quand j'en ai l'occasion, j'essaie de conter notre histoire dans son authenticitÃ©... Je m'efforce d'Ãªtre le reflet de l'Ã¢me des nains...}{Moi ? Je suis historien... J'Ã©tudie l'histoire des nains, je rÃ©flÃ©chis aux voies que nous avons choisies et je collectionne des objets historiques. [Il esquisse un sourire.] Quand j'en ai l'occasion, j'essaie de conter notre histoire dans son authenticitÃ©... Je m'efforce d'Ãªtre le reflet de l'Ã¢me des nains...}{}{}{}{}
+{34}{Qu'Ã©tudiez-vous en ce moment, Eric ?}{}{5}{}{40}{}
+{37}{Euh... Accord. Vous quoi Ã©tudier en ce moment ?}{}{-4}{}{40}{}
 {39}{E:}{}{1}{}{0}{}
-{40}{Pour le moment, j'étudie les légendes et la mythologie des nains. Et j'ai récemment découvert quelque chose de très intéressant... vraiment très intéressant... [Il semble perdu dans ses pensées.]}{Pour le moment, j'étudie les légendes et la mythologie des nains. Et j'ai récemment découvert quelque chose de très intéressant... vraiment très intéressant... [Il semble perdu dans ses pensées.]}{}{}{}{}
-{41}{Quoi Eric ? Qu'est-ce que vous avez trouvé ?}{}{5}{}{46}{}
+{40}{Pour le moment, j'Ã©tudie les lÃ©gendes et la mythologie des nains. Et j'ai rÃ©cemment dÃ©couvert quelque chose de trÃ¨s intÃ©ressant... vraiment trÃ¨s intÃ©ressant... [Il semble perdu dans ses pensÃ©es.]}{Pour le moment, j'Ã©tudie les lÃ©gendes et la mythologie des nains. Et j'ai rÃ©cemment dÃ©couvert quelque chose de trÃ¨s intÃ©ressant... vraiment trÃ¨s intÃ©ressant... [Il semble perdu dans ses pensÃ©es.]}{}{}{}{}
+{41}{Quoi Eric ? Qu'est-ce que vous avez trouvÃ© ?}{}{5}{}{46}{}
 {43}{Quoi Eric ? Quoi vous trouver ?}{}{-4}{}{46}{}
 {44}{E:}{}{1}{}{0}{}
-{46}{[Il secoue la tête.] Désolé... Les possibilités sont si captivantes... Je devrais peut-être être plus ouvert. La mythologie naine évoque une race ancienne de nains, dont la civilisation était d'une richesse inégalée. On les appelait le Clan des Forgerons...}{[Il secoue la tête.] Désolé... Les possibilités sont si captivantes... Je devrais peut-être être plus ouvert. La mythologie naine évoque une race ancienne de nains, dont la civilisation était d'une richesse inégalée. On les appelait le Clan des Forgerons...}{}{}{}{lf1 1}
-{47}{Le Clan des Forgerons ? Ils ont vraiment existé ? Que leur est-il arrivé ?}{}{5}{}{54}{}
-{49}{Euh... Où Clan des Forgerons ?}{}{-4}{}{54}{}
+{46}{[Il secoue la tÃªte.] DÃ©solÃ©... Les possibilitÃ©s sont si captivantes... Je devrais peut-Ãªtre Ãªtre plus ouvert. La mythologie naine Ã©voque une race ancienne de nains, dont la civilisation Ã©tait d'une richesse inÃ©galÃ©e. On les appelait le Clan des Forgerons...}{[Il secoue la tÃªte.] DÃ©solÃ©... Les possibilitÃ©s sont si captivantes... Je devrais peut-Ãªtre Ãªtre plus ouvert. La mythologie naine Ã©voque une race ancienne de nains, dont la civilisation Ã©tait d'une richesse inÃ©galÃ©e. On les appelait le Clan des Forgerons...}{}{}{}{lf1 1}
+{47}{Le Clan des Forgerons ? Ils ont vraiment existÃ© ? Que leur est-il arrivÃ© ?}{}{5}{}{54}{}
+{49}{Euh... OÃ¹ Clan des Forgerons ?}{}{-4}{}{54}{}
 {50}{E:}{}{1}{}{0}{}
-{54}{Eh bien, personne ne sait s'ils ont vraiment existé ou ce qui leur est arrivé, car nous n'avons trouvé aucune trace de leur existence. Mais ! Un de nos mineurs a déterré une vieille masse de nain il y a quelques semaines... Le manche de cette hache était creux et il contenait ceci... [Il vous montre ce qui ressemble à un vieux schématique.]}{Eh bien, personne ne sait s'ils ont vraiment existé ou ce qui leur est arrivé, car nous n'avons trouvé aucune trace de leur existence. Mais ! Un de nos mineurs a déterré une vieille masse de nain il y a quelques semaines... Le manche de cette hache était creux et il contenait ceci... [Il vous montre ce qui ressemble à un vieux schématique.]}{}{}{}{}
+{54}{Eh bien, personne ne sait s'ils ont vraiment existÃ© ou ce qui leur est arrivÃ©, car nous n'avons trouvÃ© aucune trace de leur existence. Mais ! Un de nos mineurs a dÃ©terrÃ© une vieille masse de nain il y a quelques semaines... Le manche de cette hache Ã©tait creux et il contenait ceci... [Il vous montre ce qui ressemble Ã  un vieux schÃ©matique.]}{Eh bien, personne ne sait s'ils ont vraiment existÃ© ou ce qui leur est arrivÃ©, car nous n'avons trouvÃ© aucune trace de leur existence. Mais ! Un de nos mineurs a dÃ©terrÃ© une vieille masse de nain il y a quelques semaines... Le manche de cette hache Ã©tait creux et il contenait ceci... [Il vous montre ce qui ressemble Ã  un vieux schÃ©matique.]}{}{}{}{}
 {55}{De quoi s'agit-il, Eric ?}{}{5}{}{60}{}
 {57}{Euh... C'est quoi ?}{}{-4}{}{60}{}
 {58}{E:}{}{1}{}{0}{}
-{60}{On dirait le schématique d'une clé. Il y a une inscription dessus qui semble indiquer qu'il s'agit de la première clé d'un trousseau important. Ces clés ouvriraient l'" endroit de fer où repose la Pierre "... Savez-vous ce que cela peut bien signifier ?}{On dirait le schématique d'une clé. Il y a une inscription dessus qui semble indiquer qu'il s'agit de la première clé d'un trousseau important. Ces clés ouvriraient l'" endroit de fer où repose la Pierre "... Savez-vous ce que cela peut bien signifier ?}{}{}{}{}
-{61}{Non. Que... Qu'est-ce que ça veut dire ?}{}{5}{}{64}{}
+{60}{On dirait le schÃ©matique d'une clÃ©. Il y a une inscription dessus qui semble indiquer qu'il s'agit de la premiÃ¨re clÃ© d'un trousseau important. Ces clÃ©s ouvriraient l'" endroit de fer oÃ¹ repose la Pierre "... Savez-vous ce que cela peut bien signifier ?}{On dirait le schÃ©matique d'une clÃ©. Il y a une inscription dessus qui semble indiquer qu'il s'agit de la premiÃ¨re clÃ© d'un trousseau important. Ces clÃ©s ouvriraient l'" endroit de fer oÃ¹ repose la Pierre "... Savez-vous ce que cela peut bien signifier ?}{}{}{}{}
+{61}{Non. Que... Qu'est-ce que Ã§a veut dire ?}{}{5}{}{64}{}
 {62}{Euh... Vous dire quoi ?}{}{-4}{}{64}{}
-{64}{La " Pierre " à laquelle il fait allusion pourrait être la célèbre Pierre de Durin, sur laquelle serait gravée la philosophie naine de la Pierre et la Forme ! La découverte d'un tel objet serait inestimable pour la race naine, une découverte inégalée, symbole de notre culture et de notre histoire...}{La " Pierre " à laquelle il fait allusion pourrait être la célèbre Pierre de Durin, sur laquelle serait gravée la philosophie naine de la Pierre et la Forme ! La découverte d'un tel objet serait inestimable pour la race naine, une découverte inégalée, symbole de notre culture et de notre histoire...}{}{}{}{lf3 1}
+{64}{La " Pierre " Ã  laquelle il fait allusion pourrait Ãªtre la cÃ©lÃ¨bre Pierre de Durin, sur laquelle serait gravÃ©e la philosophie naine de la Pierre et la Forme ! La dÃ©couverte d'un tel objet serait inestimable pour la race naine, une dÃ©couverte inÃ©galÃ©e, symbole de notre culture et de notre histoire...}{La " Pierre " Ã  laquelle il fait allusion pourrait Ãªtre la cÃ©lÃ¨bre Pierre de Durin, sur laquelle serait gravÃ©e la philosophie naine de la Pierre et la Forme ! La dÃ©couverte d'un tel objet serait inestimable pour la race naine, une dÃ©couverte inÃ©galÃ©e, symbole de notre culture et de notre histoire...}{}{}{}{lf3 1}
 {65}{Qu'entendez-vous par " la Pierre et la Forme " ?}{}{5}{ra 2}{72}{}
 {66}{Qu'entendez-vous par " la Pierre et la Forme " ?}{}{5}{ra -2}{78}{}
-{67}{Pourquoi ne vous êtes-vous pas lancé à sa recherche ?}{}{5}{}{84}{}
+{67}{Pourquoi ne vous Ãªtes-vous pas lancÃ© Ã  sa recherche ?}{}{5}{}{84}{}
 {69}{Euh... Pourquoi vous pas chercher Clan des Forgerons ?}{}{-4}{}{84}{}
 {70}{E:}{}{1}{}{0}{}
-{72}{Vous ne le savez pas, vous qui êtes nain ? [Il vous observe d'un regard étrange.] Ce n'est pas à moi de vous le dire. La philosophie de la Pierre et la Forme est l'essence même de la vie des nains... Vous l'apprendrez peut-être un jour ou l'autre.}{Vous ne le savez pas, vous qui êtes nain ? [Il vous observe d'un regard étrange.] Ce n'est pas à moi de vous le dire. La philosophie de la Pierre et la Forme est l'essence même de la vie des nains... Vous l'apprendrez peut-être un jour ou l'autre.}{}{}{}{}
-{73}{Je vois. Et pourquoi ne pas être parti à la recherche du Clan des Forgerons ?}{}{5}{qb1093 1}{84}{}
+{72}{Vous ne le savez pas, vous qui Ãªtes nain ? [Il vous observe d'un regard Ã©trange.] Ce n'est pas Ã  moi de vous le dire. La philosophie de la Pierre et la Forme est l'essence mÃªme de la vie des nains... Vous l'apprendrez peut-Ãªtre un jour ou l'autre.}{Vous ne le savez pas, vous qui Ãªtes nain ? [Il vous observe d'un regard Ã©trange.] Ce n'est pas Ã  moi de vous le dire. La philosophie de la Pierre et la Forme est l'essence mÃªme de la vie des nains... Vous l'apprendrez peut-Ãªtre un jour ou l'autre.}{}{}{}{}
+{73}{Je vois. Et pourquoi ne pas Ãªtre parti Ã  la recherche du Clan des Forgerons ?}{}{5}{qb1093 1}{84}{}
 {74}{K:}{}{5}{lf3 1}{104}{}
 {75}{E:}{}{5}{}{0}{}
-{78}{Désolé, l'ami, mais la philosophie de la Pierre et la Forme est réservée aux âmes naines. Ce n'est pas à moi de vous le dire...}{Désolé, l'ami, mais la philosophie de la Pierre et la Forme est réservée aux âmes naines. Ce n'est pas à moi de vous le dire...}{}{}{}{}
-{79}{Je vois. Et pourquoi ne pas être parti à la recherche du Clan des Forgerons ?}{}{5}{qb1093 1}{84}{}
+{78}{DÃ©solÃ©, l'ami, mais la philosophie de la Pierre et la Forme est rÃ©servÃ©e aux Ã¢mes naines. Ce n'est pas Ã  moi de vous le dire...}{DÃ©solÃ©, l'ami, mais la philosophie de la Pierre et la Forme est rÃ©servÃ©e aux Ã¢mes naines. Ce n'est pas Ã  moi de vous le dire...}{}{}{}{}
+{79}{Je vois. Et pourquoi ne pas Ãªtre parti Ã  la recherche du Clan des Forgerons ?}{}{5}{qb1093 1}{84}{}
 {80}{K:}{}{5}{lf3 1}{104}{}
 {81}{E:}{}{5}{}{0}{}
-{84}{[Pendant quelques instants, Eric paraît presque triste.] Je n'ai pas le temps, l'ami. Il y a tant de choses réelles et connues dont il faut s'occuper ici que je ne peux pas courir après des fantômes dans tout Arcanum. Je trouverai peut-être un jour le temps de fabriquer cette clé et de voir où elle me mène...}{[Pendant quelques instants, Eric paraît presque triste.] Je n'ai pas le temps, l'ami. Il y a tant de choses réelles et connues dont il faut s'occuper ici que je ne peux pas courir après des fantômes dans tout Arcanum. Je trouverai peut-être un jour le temps de fabriquer cette clé et de voir où elle me mène...}{}{}{}{lf4 1}
+{84}{[Pendant quelques instants, Eric paraÃ®t presque triste.] Je n'ai pas le temps, l'ami. Il y a tant de choses rÃ©elles et connues dont il faut s'occuper ici que je ne peux pas courir aprÃ¨s des fantÃ´mes dans tout Arcanum. Je trouverai peut-Ãªtre un jour le temps de fabriquer cette clÃ© et de voir oÃ¹ elle me mÃ¨ne...}{[Pendant quelques instants, Eric paraÃ®t presque triste.] Je n'ai pas le temps, l'ami. Il y a tant de choses rÃ©elles et connues dont il faut s'occuper ici que je ne peux pas courir aprÃ¨s des fantÃ´mes dans tout Arcanum. Je trouverai peut-Ãªtre un jour le temps de fabriquer cette clÃ© et de voir oÃ¹ elle me mÃ¨ne...}{}{}{}{lf4 1}
 {85}{Qu'entendez-vous par " la Pierre et la Forme " ?}{}{5}{ra 2}{72}{}
 {86}{Qu'entendez-vous par " la Pierre et la Forme " ?}{}{5}{ra -2}{78}{}
-{87}{Je pourrais peut-être essayer de le trouver pour vous...}{}{5}{}{94}{}
-{90}{Moi p'têt trouver Clan des Forgerons !}{}{-4}{}{94}{}
+{87}{Je pourrais peut-Ãªtre essayer de le trouver pour vous...}{}{5}{}{94}{}
+{90}{Moi p'tÃªt trouver Clan des Forgerons !}{}{-4}{}{94}{}
 {92}{E:}{}{1}{}{0}{}
-{94}{Oui... Après tout, pourquoi pas ? J'ai un exemplaire du schématique, ce qui veut dire que si vous ne réussissez pas à trouver l'" endroit de fer ", je pourrais toujours le chercher moi-même. Et si vous le trouvez et que vous trouvez la Pierre de Durin, revenez me voir... Elle n'a aucune valeur pour les autres races, mais elle me sera extrêmement précieuse. Je n'ai que ma gratitude à vous offrir... Je crains qu'un historien ait bien peu d'objets temporels en sa possession...}{Oui... Après tout, pourquoi pas ? J'ai un exemplaire du schématique, ce qui veut dire que si vous ne réussissez pas à trouver l'" endroit de fer ", je pourrais toujours le chercher moi-même. Et si vous le trouvez et que vous trouvez la Pierre de Durin, revenez me voir... Elle n'a aucune valeur pour les autres races, mais elle me sera extrêmement précieuse. Je n'ai que ma gratitude à vous offrir... Je crains qu'un historien ait bien peu d'objets temporels en sa possession...}{}{}{}{qu1093 1}
-{95}{Ce serait un grand honneur pour moi de partir dans cette quête, qu'il y ait paiement ou non à la clé...}{}{5}{}{100}{qu1093 2}
-{96}{Je vais y réfléchir. Bonne journée.}{}{5}{}{0}{}
+{94}{Oui... AprÃ¨s tout, pourquoi pas ? J'ai un exemplaire du schÃ©matique, ce qui veut dire que si vous ne rÃ©ussissez pas Ã  trouver l'" endroit de fer ", je pourrais toujours le chercher moi-mÃªme. Et si vous le trouvez et que vous trouvez la Pierre de Durin, revenez me voir... Elle n'a aucune valeur pour les autres races, mais elle me sera extrÃªmement prÃ©cieuse. Je n'ai que ma gratitude Ã  vous offrir... Je crains qu'un historien ait bien peu d'objets temporels en sa possession...}{Oui... AprÃ¨s tout, pourquoi pas ? J'ai un exemplaire du schÃ©matique, ce qui veut dire que si vous ne rÃ©ussissez pas Ã  trouver l'" endroit de fer ", je pourrais toujours le chercher moi-mÃªme. Et si vous le trouvez et que vous trouvez la Pierre de Durin, revenez me voir... Elle n'a aucune valeur pour les autres races, mais elle me sera extrÃªmement prÃ©cieuse. Je n'ai que ma gratitude Ã  vous offrir... Je crains qu'un historien ait bien peu d'objets temporels en sa possession...}{}{}{}{qu1093 1}
+{95}{Ce serait un grand honneur pour moi de partir dans cette quÃªte, qu'il y ait paiement ou non Ã  la clÃ©...}{}{5}{}{100}{qu1093 2}
+{96}{Je vais y rÃ©flÃ©chir. Bonne journÃ©e.}{}{5}{}{0}{}
 {97}{Ouais ! Moi le faire gratuit !}{}{-4}{}{100}{qu1093 2}
 {98}{Euh... Nous en reparler...}{}{-4}{}{0}{}
-{100}{Merveilleux ! [Il sourit légèrement.] Voici le schématique... Je vous souhaite bonne chance.}{Merveilleux ! [Il sourit légèrement.] Voici le schématique... Je vous souhaite bonne chance.}{}{}{}{in -5225}
+{100}{Merveilleux ! [Il sourit lÃ©gÃ¨rement.] Voici le schÃ©matique... Je vous souhaite bonne chance.}{Merveilleux ! [Il sourit lÃ©gÃ¨rement.] Voici le schÃ©matique... Je vous souhaite bonne chance.}{}{}{}{in -5225}
 {101}{E:}{}{1}{}{0}{}
 {104}{Que puis-je faire pour vous ?}{Que puis-je faire pour vous ?}{}{}{}{}
 {105}{Que faites-vous ici au Clan de la Roue, Eric ?}{}{5}{qu1093 0, ni 5649}{33}{}
 {106}{Parlez-moi du Clan des Forgerons...}{}{5}{ni 5649, lf1 1, qb1032 1}{132}{}
 {107}{Qu'est-ce que la Pierre de Durin ?}{}{5}{ni 5649, lf3 1}{144}{}
-{108}{Je devrais peut-être chercher des traces du Clan des Forgerons ?}{}{5}{qu1093 1, ni 5649}{94}{}
+{108}{Je devrais peut-Ãªtre chercher des traces du Clan des Forgerons ?}{}{5}{qu1093 1, ni 5649}{94}{}
 {109}{Je cherche toujours le Clan des Forgerons et la Pierre de Durin...}{}{5}{qu1093 2, ni 5649}{120}{}
-{110}{J'ai trouvé le Clan des Forgerons... Voici la Pierre de Durin...}{}{5}{qu1093 2, in 5649}{125}{in 5649}
-{112}{Pourquoi êtes-vous ici, Eric ?}{}{-4}{qu1093 0, ni 5649}{33}{}
+{110}{J'ai trouvÃ© le Clan des Forgerons... Voici la Pierre de Durin...}{}{5}{qu1093 2, in 5649}{125}{in 5649}
+{112}{Pourquoi Ãªtes-vous ici, Eric ?}{}{-4}{qu1093 0, ni 5649}{33}{}
 {113}{Vous quoi dire sur Clan des Forgerons...}{}{-4}{ni 5649, lf1 1}{132}{}
 {114}{Euh... Quoi Pierre de Per-sis-tan-ce ?}{}{-4}{ni 5649, lf3 1}{144}{}
-{115}{Moi p'têt chercher Clan des Forgerons !}{}{-4}{qu1093 1, ni 5649}{94}{}
-{116}{Euh... Toujours pas trouvé Clan des Forgerons et Pierre de D-durin...}{}{-4}{qu1093 2, ni 5649}{120}{}
-{117}{Moi trouver Clan des Forgerons... Voilà Pierre de D-durin...}{}{-4}{qu1093 2, in 5649}{125}{in 5649}
+{115}{Moi p'tÃªt chercher Clan des Forgerons !}{}{-4}{qu1093 1, ni 5649}{94}{}
+{116}{Euh... Toujours pas trouvÃ© Clan des Forgerons et Pierre de D-durin...}{}{-4}{qu1093 2, ni 5649}{120}{}
+{117}{Moi trouver Clan des Forgerons... VoilÃ  Pierre de D-durin...}{}{-4}{qu1093 2, in 5649}{125}{in 5649}
 {118}{E:}{}{1}{}{0}{}
-{120}{Revenez vite, si vous les trouvez... Ce que vous aurez à me dire sera d'un grand intérêt pour moi...}{Revenez vite, si vous les trouvez... Ce que vous aurez à me dire sera d'un grand intérêt pour moi...}{}{}{}{}
+{120}{Revenez vite, si vous les trouvez... Ce que vous aurez Ã  me dire sera d'un grand intÃ©rÃªt pour moi...}{Revenez vite, si vous les trouvez... Ce que vous aurez Ã  me dire sera d'un grand intÃ©rÃªt pour moi...}{}{}{}{}
 {121}{K:}{}{1}{}{104}{}
 {122}{E:}{}{1}{}{0}{}
-{125}{Vraiment ? Grand dieu ! Ce n'était pas un rêve, c'est bien vrai, ils existaient bien... La Pierre... Elle est magnifique. [Il reste silencieux un long moment, faisant rouler la pierre dans ses mains.] Et le Clan des Forgerons ? Qu'avez-vous vu ?}{Vraiment ? Grand dieu ! Ce n'était pas un rêve, c'est bien vrai, ils existaient bien... La Pierre... Elle est magnifique. [Il reste silencieux un long moment, faisant rouler la pierre dans ses mains.] Et le Clan des Forgerons ? Qu'avez-vous vu ?}{}{}{}{qu1093 4}
+{125}{Vraiment ? Grand dieu ! Ce n'Ã©tait pas un rÃªve, c'est bien vrai, ils existaient bien... La Pierre... Elle est magnifique. [Il reste silencieux un long moment, faisant rouler la pierre dans ses mains.] Et le Clan des Forgerons ? Qu'avez-vous vu ?}{Vraiment ? Grand dieu ! Ce n'Ã©tait pas un rÃªve, c'est bien vrai, ils existaient bien... La Pierre... Elle est magnifique. [Il reste silencieux un long moment, faisant rouler la pierre dans ses mains.] Et le Clan des Forgerons ? Qu'avez-vous vu ?}{}{}{}{qu1093 4}
 {126}{[Vous lui racontez.]}{}{1}{}{128}{}
-{128}{Je n'en espérais pas tant. On dirait que ce peuple était vraiment avancé, bien plus qu'on ne pouvait l'imaginer. Comme j'ai hâte de visiter les cavernes du Clan des Forgerons et de découvrir leurs mystères... Je vous remercie, mon ami. Vous n'avez pas idée du cadeau que vous nous faites...}{Je n'en espérais pas tant. On dirait que ce peuple était vraiment avancé, bien plus qu'on ne pouvait l'imaginer. Comme j'ai hâte de visiter les cavernes du Clan des Forgerons et de découvrir leurs mystères... Je vous remercie, mon ami. Vous n'avez pas idée du cadeau que vous nous faites...}{}{}{}{}
+{128}{Je n'en espÃ©rais pas tant. On dirait que ce peuple Ã©tait vraiment avancÃ©, bien plus qu'on ne pouvait l'imaginer. Comme j'ai hÃ¢te de visiter les cavernes du Clan des Forgerons et de dÃ©couvrir leurs mystÃ¨res... Je vous remercie, mon ami. Vous n'avez pas idÃ©e du cadeau que vous nous faites...}{Je n'en espÃ©rais pas tant. On dirait que ce peuple Ã©tait vraiment avancÃ©, bien plus qu'on ne pouvait l'imaginer. Comme j'ai hÃ¢te de visiter les cavernes du Clan des Forgerons et de dÃ©couvrir leurs mystÃ¨res... Je vous remercie, mon ami. Vous n'avez pas idÃ©e du cadeau que vous nous faites...}{}{}{}{}
 {129}{E:}{}{1}{}{0}{lf5 1}
-{132}{Le Clan des Forgerons ? Cette race de nains a vécu il y a plusieurs milliers d'années. Pour certains nains, ce n'est qu'un mythe. On pense que leur civilisation était très avancée et qu'elle créait de merveilleux objets à la fois beaux et puissants. Malheureusement, nous n'avons aucune trace de leur existence, ce qui signifie que tout fait les concernant n'est que pure hypothèse...}{Le Clan des Forgerons ? Cette race de nains a vécu il y a plusieurs milliers d'années. Pour certains nains, ce n'est qu'un mythe. On pense que leur civilisation était très avancée et qu'elle créait de merveilleux objets à la fois beaux et puissants. Malheureusement, nous n'avons aucune trace de leur existence, ce qui signifie que tout fait les concernant n'est que pure hypothèse...}{}{}{}{}
-{133}{Est-ce qu'ils ont vraiment existé ? Et vous avez dit que vous aviez trouvé quelque chose...}{}{5}{lf1 1, lf3 0, qb1093 1}{54}{}
-{134}{Pourquoi ne vous êtes-vous pas lancé à leur recherche, Eric ?}{}{5}{lf3 1, lf4 0, qb1093 1}{84}{}
-{135}{Je vois. Je pourrais peut-être vous aider à retrouver le Clan des Forgerons ?}{}{5}{lf4 1, qb1093 1}{94}{}
-{138}{Où Clan des Forgerons ? Vous dire trouver quelque chose ?}{}{-4}{lf1 1, lf3 0, qb1093 1}{54}{}
+{132}{Le Clan des Forgerons ? Cette race de nains a vÃ©cu il y a plusieurs milliers d'annÃ©es. Pour certains nains, ce n'est qu'un mythe. On pense que leur civilisation Ã©tait trÃ¨s avancÃ©e et qu'elle crÃ©ait de merveilleux objets Ã  la fois beaux et puissants. Malheureusement, nous n'avons aucune trace de leur existence, ce qui signifie que tout fait les concernant n'est que pure hypothÃ¨se...}{Le Clan des Forgerons ? Cette race de nains a vÃ©cu il y a plusieurs milliers d'annÃ©es. Pour certains nains, ce n'est qu'un mythe. On pense que leur civilisation Ã©tait trÃ¨s avancÃ©e et qu'elle crÃ©ait de merveilleux objets Ã  la fois beaux et puissants. Malheureusement, nous n'avons aucune trace de leur existence, ce qui signifie que tout fait les concernant n'est que pure hypothÃ¨se...}{}{}{}{}
+{133}{Est-ce qu'ils ont vraiment existÃ© ? Et vous avez dit que vous aviez trouvÃ© quelque chose...}{}{5}{lf1 1, lf3 0, qb1093 1}{54}{}
+{134}{Pourquoi ne vous Ãªtes-vous pas lancÃ© Ã  leur recherche, Eric ?}{}{5}{lf3 1, lf4 0, qb1093 1}{84}{}
+{135}{Je vois. Je pourrais peut-Ãªtre vous aider Ã  retrouver le Clan des Forgerons ?}{}{5}{lf4 1, qb1093 1}{94}{}
+{138}{OÃ¹ Clan des Forgerons ? Vous dire trouver quelque chose ?}{}{-4}{lf1 1, lf3 0, qb1093 1}{54}{}
 {139}{Pourquoi vous pas chercher Clan des Forgerons, Eric ?}{}{-4}{lf3 1, lf4 0, qb1093 1}{84}{}
-{140}{P'têt moi vous aider à trouver Clan des Forgerons ?}{}{-4}{lf4 1, qb1093 1}{94}{}
+{140}{P'tÃªt moi vous aider Ã  trouver Clan des Forgerons ?}{}{-4}{lf4 1, qb1093 1}{94}{}
 {141}{K:}{}{1}{}{104}{}
 {142}{E:}{}{1}{}{0}{}
-{144}{La Pierre de Durin ? C'est un artefact ancien, sur lequel est gravée une forme de philosophie naine, la Pierre et la Forme. D'après le schématique que j'ai trouvé, la Pierre de Durin repose à l'" endroit de fer ", qui correspondrait peut-être au cimetière du Clan des Forgerons...}{La Pierre de Durin ? C'est un artefact ancien, sur lequel est gravée une forme de philosophie naine, la Pierre et la Forme. D'après le schématique que j'ai trouvé, la Pierre de Durin repose à l'" endroit de fer ", qui correspondrait peut-être au cimetière du Clan des Forgerons...}{}{}{}{}
+{144}{La Pierre de Durin ? C'est un artefact ancien, sur lequel est gravÃ©e une forme de philosophie naine, la Pierre et la Forme. D'aprÃ¨s le schÃ©matique que j'ai trouvÃ©, la Pierre de Durin repose Ã  l'" endroit de fer ", qui correspondrait peut-Ãªtre au cimetiÃ¨re du Clan des Forgerons...}{La Pierre de Durin ? C'est un artefact ancien, sur lequel est gravÃ©e une forme de philosophie naine, la Pierre et la Forme. D'aprÃ¨s le schÃ©matique que j'ai trouvÃ©, la Pierre de Durin repose Ã  l'" endroit de fer ", qui correspondrait peut-Ãªtre au cimetiÃ¨re du Clan des Forgerons...}{}{}{}{}
 {145}{Qu'entendez-vous par " la Pierre et la Forme " ?}{}{5}{ra 2}{72}{}
 {146}{Qu'entendez-vous par " la Pierre et la Forme " ?}{}{5}{ra -2}{78}{}
 {147}{K:}{}{1}{}{104}{}
 {148}{E:}{}{1}{}{0}{}
-{152}{Merci encore, mon ami. Nous vous serons à jamais redevables...}{Merci encore, mon ami. Nous vous serons à jamais redevables...}{}{}{}{}
+{152}{Merci encore, mon ami. Nous vous serons Ã  jamais redevables...}{Merci encore, mon ami. Nous vous serons Ã  jamais redevables...}{}{}{}{}
 
