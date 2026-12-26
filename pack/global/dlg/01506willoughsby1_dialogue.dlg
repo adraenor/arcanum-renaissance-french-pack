@@ -1,22 +1,22 @@
 {1}{G:}{G:}{}{}{}{}
-{2}{Puis-je vous demander qui vous êtes, monsieur ?}{}{5}{re 41, me 0}{38}{}
-{3}{Je vous demande pardon ? Est-ce une façon de traiter les inconnus ?}{}{5}{re -40, me 0}{17}{}
-{4}{Je meurs d'envie de vous fendre le crâne. Je vous conseille de me présenter vos excuses.}{}{5}{re -40}{29}{}
+{2}{Puis-je vous demander qui vous Ãªtes, monsieur ?}{}{5}{re 41, me 0}{38}{}
+{3}{Je vous demande pardon ? Est-ce une faÃ§on de traiter les inconnus ?}{}{5}{re -40, me 0}{17}{}
+{4}{Je meurs d'envie de vous fendre le crÃ¢ne. Je vous conseille de me prÃ©senter vos excuses.}{}{5}{re -40}{29}{}
 {5}{Bonjour ! Moi pas avoir beaucoup intelligence. Vous qui ?}{}{-4}{me 0}{38}{}
-{17}{Hmmph ! Je suis certes tolérant, mais il y a des limites... Votre simple présence me révulse ! Un homme de ma classe ne saurait tolérer ce genre de choses ! Allez-vous-en !...}{Hmmph ! Je suis certes tolérant, mais il y a des limites... Votre simple présence me révulse ! Un homme de ma classe ne saurait tolérer ce genre de choses ! Allez-vous-en !...}{}{}{}{}
-{18}{Je croyais que les gnomes de Tarante étaient sympathiques...}{}{5}{}{22}{re +10}
-{19}{Ni votre argent ni votre titre ne vous permettront d'échapper à une bonne correction...}{}{5}{}{29}{re -10}
-{22}{[Il semble légèrement embarrassé.] Je vous prie d'excuser ma brusquerie, monsieur. Je suis très préoccupé en ce moment, mais ce n'est certes pas une excuse pour être impoli. Nous pourrions peut-être discuter un moment ?}{[Il semble légèrement embarrassé.] Je vous prie d'excuser ma brusquerie, madame. Je suis très préoccupé en ce moment, mais ce n'est certes pas une excuse pour être impoli. Nous pourrions peut-être discuter un moment ?}{}{}{}{}
-{23}{Oui, avec plaisir. Puis-je vous demander qui vous êtes, monsieur ?}{}{5}{}{38}{}
-{29}{[Le gnome vous lance un regard dédaigneux.] Monsieur, je vous conseille fortement de déguerpir. Si vous continuez à m'ennuyer, je me verrai dans l'obligation de demander à mon serviteur de vous chasser. [Il glisse un oeil vers le demi-ogre qui le suit.]}{[Le gnome vous lance un regard dédaigneux.] Madame, je vous conseille fortement de déguerpir. Si vous continuez à m'ennuyer, je me verrai dans l'obligation de demander à mon serviteur de vous chasser. [Il glisse un oeil vers le demi-ogre qui le suit.]}{}{}{}{}
-{30}{Je ne pense pas que ce soit nécessaire. Je vous prie d'accepter mes excuses...}{}{5}{}{22}{re +10}
+{17}{Hmmph ! Je suis certes tolÃ©rant, mais il y a des limites... Votre simple prÃ©sence me rÃ©vulse ! Un homme de ma classe ne saurait tolÃ©rer ce genre de choses ! Allez-vous-en !...}{Hmmph ! Je suis certes tolÃ©rant, mais il y a des limites... Votre simple prÃ©sence me rÃ©vulse ! Un homme de ma classe ne saurait tolÃ©rer ce genre de choses ! Allez-vous-en !...}{}{}{}{}
+{18}{Je croyais que les gnomes de Tarante Ã©taient sympathiques...}{}{5}{}{22}{re +10}
+{19}{Ni votre argent ni votre titre ne vous permettront d'Ã©chapper Ã  une bonne correction...}{}{5}{}{29}{re -10}
+{22}{[Il semble lÃ©gÃ¨rement embarrassÃ©.] Je vous prie d'excuser ma brusquerie, monsieur. Je suis trÃ¨s prÃ©occupÃ© en ce moment, mais ce n'est certes pas une excuse pour Ãªtre impoli. Nous pourrions peut-Ãªtre discuter un moment ?}{[Il semble lÃ©gÃ¨rement embarrassÃ©.] Je vous prie d'excuser ma brusquerie, madame. Je suis trÃ¨s prÃ©occupÃ© en ce moment, mais ce n'est certes pas une excuse pour Ãªtre impoli. Nous pourrions peut-Ãªtre discuter un moment ?}{}{}{}{}
+{23}{Oui, avec plaisir. Puis-je vous demander qui vous Ãªtes, monsieur ?}{}{5}{}{38}{}
+{29}{[Le gnome vous lance un regard dÃ©daigneux.] Monsieur, je vous conseille fortement de dÃ©guerpir. Si vous continuez Ã  m'ennuyer, je me verrai dans l'obligation de demander Ã  mon serviteur de vous chasser. [Il glisse un oeil vers le demi-ogre qui le suit.]}{[Le gnome vous lance un regard dÃ©daigneux.] Madame, je vous conseille fortement de dÃ©guerpir. Si vous continuez Ã  m'ennuyer, je me verrai dans l'obligation de demander Ã  mon serviteur de vous chasser. [Il glisse un oeil vers le demi-ogre qui le suit.]}{}{}{}{}
+{30}{Je ne pense pas que ce soit nÃ©cessaire. Je vous prie d'accepter mes excuses...}{}{5}{}{22}{re +10}
 {31}{Je vais vous enterrer tous les deux, sale gnome...}{}{5}{}{}{co, fl 34}
 {33}{Lorham, occupez-vous donc de cette ordure...}{Lorham, occupez-vous donc de cette ordure...}{}{}{}{}
-{38}{Salutations. Je suis Edouard Saule, homme d'affaires et président du Conseil industriel de Tarante. En quoi puis-je vous aider ?}{Salutations. Je suis Edouard Saule, homme d'affaires et président du Conseil industriel de Tarante. En quoi puis-je vous aider ?}{}{}{}{}
+{38}{Salutations. Je suis Edouard Saule, homme d'affaires et prÃ©sident du Conseil industriel de Tarante. En quoi puis-je vous aider ?}{Salutations. Je suis Edouard Saule, homme d'affaires et prÃ©sident du Conseil industriel de Tarante. En quoi puis-je vous aider ?}{}{}{}{}
 {39}{C'est un plaisir, Monsieur Saule. Puis-je vous poser quelques questions... ?}{}{5}{}{45}{}
 {40}{'jour Saule ! Questions !}{}{-4}{}{45}{}
-{45}{Je serais ravi de pouvoir discuter avec vous, jeune homme. Je fais grand cas des réflexions et de l'avis de mes électeurs. Malheureusement, une affaire urgente m'attend. Pourriez-vous me rendre visite dans mes bureaux de l'Hôtel de ville dans une heure environ, afin que nous puissions reprendre cette conversation ?...}{Je serais ravi de pouvoir discuter avec vous, jeune demoiselle. Je fais grand cas des réflexions et de l'avis de mes électeurs. Malheureusement, une affaire urgente m'attend. Pourriez-vous me rendre visite dans mes bureaux de l'Hôtel de ville dans une heure environ, afin que nous puissions reprendre cette conversation ?...}{}{}{}{}
-{46}{C'est entendu. Bonne journée...}{}{5}{}{-5}{}
-{47}{Euh... p'têt' moi venir voir vous. Ar'voir !}{}{-4}{}{-5}{}
-{50}{Je regrette, mais il faut vraiment que j'y aille... Venez me rendre visite dans mes bureaux de l'Hôtel de ville dans une heure environ...}{Je regrette, mais il faut vraiment que j'y aille... Venez me rendre visite dans mes bureaux de l'Hôtel de ville dans une heure environ...}{}{}{}{}
+{45}{Je serais ravi de pouvoir discuter avec vous, jeune homme. Je fais grand cas des rÃ©flexions et de l'avis de mes Ã©lecteurs. Malheureusement, une affaire urgente m'attend. Pourriez-vous me rendre visite dans mes bureaux de l'HÃ´tel de ville dans une heure environ, afin que nous puissions reprendre cette conversation ?...}{Je serais ravi de pouvoir discuter avec vous, jeune demoiselle. Je fais grand cas des rÃ©flexions et de l'avis de mes Ã©lecteurs. Malheureusement, une affaire urgente m'attend. Pourriez-vous me rendre visite dans mes bureaux de l'HÃ´tel de ville dans une heure environ, afin que nous puissions reprendre cette conversation ?...}{}{}{}{}
+{46}{C'est entendu. Bonne journÃ©e...}{}{5}{}{-5}{}
+{47}{Euh... p'tÃªt' moi venir voir vous. Ar'voir !}{}{-4}{}{-5}{}
+{50}{Je regrette, mais il faut vraiment que j'y aille... Venez me rendre visite dans mes bureaux de l'HÃ´tel de ville dans une heure environ...}{Je regrette, mais il faut vraiment que j'y aille... Venez me rendre visite dans mes bureaux de l'HÃ´tel de ville dans une heure environ...}{}{}{}{}
 

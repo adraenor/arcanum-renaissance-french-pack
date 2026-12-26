@@ -1,12 +1,12 @@
-{1}{Merci de m'avoir ramené à la vie !}{Merci de m'avoir ramené à la vie !}{}{}{}{lf1 1}
-{2}{Voulez-vous vous joindre à moi de nouveau ?}{}{1}{}{13}{jo 0 9}
-{3}{Aucun problème. Salut...}{}{1}{}{0}{}
+{1}{Merci de m'avoir ramenÃ© Ã  la vie !}{Merci de m'avoir ramenÃ© Ã  la vie !}{}{}{}{lf1 1}
+{2}{Voulez-vous vous joindre Ã  moi de nouveau ?}{}{1}{}{13}{jo 0 9}
+{3}{Aucun problÃ¨me. Salut...}{}{1}{}{0}{}
 {4}{}{}{}{}{}{}
-{5}{Hé ! Ca fait plaisir de vous revoir !}{Hé ! Ca fait plaisir de vous revoir !}{}{}{}{}
-{6}{Voulez-vous vous joindre à moi de nouveau ?}{}{1}{}{13}{jo 0 9}
+{5}{HÃ© ! Ca fait plaisir de vous revoir !}{HÃ© ! Ca fait plaisir de vous revoir !}{}{}{}{}
+{6}{Voulez-vous vous joindre Ã  moi de nouveau ?}{}{1}{}{13}{jo 0 9}
 {7}{E:}{}{1}{}{0}{}
 {8}{}{}{}{}{}{}
-{9}{Bien sûr ! Fichons le camp d'ici !}{Bien sûr ! Fichons le camp d'ici !}{}{}{}{}
+{9}{Bien sÃ»r ! Fichons le camp d'ici !}{Bien sÃ»r ! Fichons le camp d'ici !}{}{}{}{}
 {10}{E:}{}{1}{}{0}{}
 {11}{}{}{}{}{}{}
 {12}{}{}{}{}{}{}
@@ -14,6 +14,6 @@
 {14}{E:}{}{1}{}{0}{}
 {15}{}{}{}{}{}{}
 {16}{}{}{}{}{}{}
-{17}{Ah ! Je suis mort... S'il vous plaît ! Fichons le camp d'ici !}{Ahh ! Je suis mort... S'il vous plaît ! Fichons le camp d'ici !}{}{}{}{}
-{18}{Attendez un instant, Virgile ! Je vous sortirai de là dès que possible...}{}{1}{}{0}{}
+{17}{Ah ! Je suis mort... S'il vous plaÃ®t ! Fichons le camp d'ici !}{Ahh ! Je suis mort... S'il vous plaÃ®t ! Fichons le camp d'ici !}{}{}{}{}
+{18}{Attendez un instant, Virgile ! Je vous sortirai de lÃ  dÃ¨s que possible...}{}{1}{}{0}{}
 

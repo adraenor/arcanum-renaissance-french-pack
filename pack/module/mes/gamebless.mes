@@ -4,77 +4,77 @@
 // The second line is the effect number that should be applied when the Bless activates. This line is mandatory.
 // The third line is the message that appears when the Bless activates. This line is optional.
 
-{500}{Bénédiction d'Imineemee}
+{500}{BÃ©nÃ©diction d'Imineemee}
 {501}{4}
 
-{510}{Lorsque vous possédez le calice sacré, vous êtes béni(e).}
+{510}{Lorsque vous possÃ©dez le calice sacrÃ©, vous Ãªtes bÃ©ni(e).}
 {511}{8}
-{512}{Bénédiction du calice sacré}
+{512}{BÃ©nÃ©diction du calice sacrÃ©}
 
-{520}{Pour avoir aidé Madame Toussaude, vous avez reçu une bénédiction gitane.}
+{520}{Pour avoir aidÃ© Madame Toussaude, vous avez reÃ§u une bÃ©nÃ©diction gitane.}
 {521}{115}
-{522}{Madame Toussaude agite les mains devant vous et vous ressentez de légers fourmillements dans votre corps.}
+{522}{Madame Toussaude agite les mains devant vous et vous ressentez de lÃ©gers fourmillements dans votre corps.}
 
-{530}{La prêtresse Brigitte vous a béni(e) pour avoir ramené l'idole de Geshtianna.}
+{530}{La prÃªtresse Brigitte vous a bÃ©ni(e) pour avoir ramenÃ© l'idole de Geshtianna.}
 {531}{126}
-{532}{Vous sentez la joie envahir votre corps lorsque Brigitte vous bénit.}
+{532}{Vous sentez la joie envahir votre corps lorsque Brigitte vous bÃ©nit.}
 
-{540}{Ceux qui portent le joyau de Hebe seront admirés de presque tous.}
+{540}{Ceux qui portent le joyau de Hebe seront admirÃ©s de presque tous.}
 {541}{164}
 {542}{Vous vous sentez soudainement bien dans votre peau.}
 
-{550}{Comme vous avez fait une offrande au dieu Ter'el, vous recevez sa bénédiction.}
+{550}{Comme vous avez fait une offrande au dieu Ter'el, vous recevez sa bÃ©nÃ©diction.}
 {551}{191}
-{552}{La bénédiction de Ter'el !}
+{552}{La bÃ©nÃ©diction de Ter'el !}
 
-{560}{Comme vous avez fait une offrande au dieu Makaal, vous recevez sa bénédiction.}
+{560}{Comme vous avez fait une offrande au dieu Makaal, vous recevez sa bÃ©nÃ©diction.}
 {561}{192}
-{562}{La bénédiction de Makaal !}
+{562}{La bÃ©nÃ©diction de Makaal !}
 
-{570}{Comme vous avez fait une offrande au dieu Alberich, vous recevez sa bénédiction.}
+{570}{Comme vous avez fait une offrande au dieu Alberich, vous recevez sa bÃ©nÃ©diction.}
 {571}{193}
-{572}{La bénédiction d'Alberich !}
+{572}{La bÃ©nÃ©diction d'Alberich !}
 
-{580}{Comme vous avez fait une offrande à la déesse Geshtianna, vous recevez sa bénédiction.}
+{580}{Comme vous avez fait une offrande Ã  la dÃ©esse Geshtianna, vous recevez sa bÃ©nÃ©diction.}
 {581}{194}
-{582}{La bénédiction de Geshtianna !}
+{582}{La bÃ©nÃ©diction de Geshtianna !}
 
-{590}{Vous avez complété le premier cercle, celui de la Bonté. Vous recevez donc la bénédiction d'Halcyon, dieu de la vérité.}
+{590}{Vous avez complÃ©tÃ© le premier cercle, celui de la BontÃ©. Vous recevez donc la bÃ©nÃ©diction d'Halcyon, dieu de la vÃ©ritÃ©.}
 {591}{195}
-{592}{La bénédiction d'Halcyon !}
+{592}{La bÃ©nÃ©diction d'Halcyon !}
 
-{600}{Comme vous avez fait une offrande au dieu Torg, vous recevez sa bénédiction.}
+{600}{Comme vous avez fait une offrande au dieu Torg, vous recevez sa bÃ©nÃ©diction.}
 {601}{196}
-{602}{La bénédiction de Torg}
+{602}{La bÃ©nÃ©diction de Torg}
 
-{610}{Comme vous avez fait une offrande au dieu Bolo, vous recevez sa bénédiction.}
+{610}{Comme vous avez fait une offrande au dieu Bolo, vous recevez sa bÃ©nÃ©diction.}
 {611}{197}
-{612}{La bénédiction de Bolo !}
+{612}{La bÃ©nÃ©diction de Bolo !}
 
-{620}{Comme vous avez fait une offrande au dieu Kerlin, vous recevez sa bénédiction.}
+{620}{Comme vous avez fait une offrande au dieu Kerlin, vous recevez sa bÃ©nÃ©diction.}
 {621}{198}
-{622}{La bénédiction de Kerlin !}
+{622}{La bÃ©nÃ©diction de Kerlin !}
 
-{630}{Comme vous avez fait une offrande au dieu Shakar, vous recevez sa bénédiction.}
+{630}{Comme vous avez fait une offrande au dieu Shakar, vous recevez sa bÃ©nÃ©diction.}
 {631}{199}
-{632}{La bénédiction de Shakar !}
+{632}{La bÃ©nÃ©diction de Shakar !}
 
-{640}{Vous avez complété le deuxième cercle, celui du Mal. Vous recevez donc la bénédiction de Moorindal, dieu des ténèbres.}
+{640}{Vous avez complÃ©tÃ© le deuxiÃ¨me cercle, celui du Mal. Vous recevez donc la bÃ©nÃ©diction de Moorindal, dieu des tÃ©nÃ¨bres.}
 {641}{200}
-{642}{La bénédiction de Moorindal !}
+{642}{La bÃ©nÃ©diction de Moorindal !}
 
-{650}{Vous avez complété le troisième cercle, celui de la neutralité. Vous recevez donc la bénédiction de Kai'tan, déesse de l'équilibre.}
+{650}{Vous avez complÃ©tÃ© le troisiÃ¨me cercle, celui de la neutralitÃ©. Vous recevez donc la bÃ©nÃ©diction de Kai'tan, dÃ©esse de l'Ã©quilibre.}
 {651}{201}
-{652}{La bénédiction de Kai'tan !}
+{652}{La bÃ©nÃ©diction de Kai'tan !}
 
-{660}{Vous avez complété les trois cercles et offert votre vie à Vélorien, Le Patriarche. Vous recevez donc la bénédiction du pouvoir ultime !}
+{660}{Vous avez complÃ©tÃ© les trois cercles et offert votre vie Ã  VÃ©lorien, Le Patriarche. Vous recevez donc la bÃ©nÃ©diction du pouvoir ultime !}
 {661}{202}
-{662}{La bénédiction du pouvoir ultime de Vélorien !}
+{662}{La bÃ©nÃ©diction du pouvoir ultime de VÃ©lorien !}
 
-{670}{Pour avoir rapporté à Arbalah son objet sacré, il vous a béni(e).}
+{670}{Pour avoir rapportÃ© Ã  Arbalah son objet sacrÃ©, il vous a bÃ©ni(e).}
 {671}{327}
-{672}{Arbalah vous bénit et vous éprouvez des sensations chaudes et plaisantes.}
+{672}{Arbalah vous bÃ©nit et vous Ã©prouvez des sensations chaudes et plaisantes.}
 
 // Messages used by the bless module
 
-{1000}{Vous avez reçu une bénédiction !}
+{1000}{Vous avez reÃ§u une bÃ©nÃ©diction !}

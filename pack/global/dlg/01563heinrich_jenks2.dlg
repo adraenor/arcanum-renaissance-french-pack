@@ -1,11 +1,11 @@
-{1}{Ah... Vous voilà enfin. Content de vous revoir, mon ami...}{Ah... Vous voilà enfin. Content de vous revoir, madame...}{}{}{}{}
-{2}{Bonjour, Heinrich. Je viens récupérer mon argent...}{}{5}{}{5}{}
+{1}{Ah... Vous voilÃ  enfin. Content de vous revoir, mon ami...}{Ah... Vous voilÃ  enfin. Content de vous revoir, madame...}{}{}{}{}
+{2}{Bonjour, Heinrich. Je viens rÃ©cupÃ©rer mon argent...}{}{5}{}{5}{}
 {3}{'jour, Jenks ! Moi venir chercher argent !}{}{-4}{}{5}{}
-{5}{Bien sûr, bien sûr.  Vous avez fait du bon travail, monsieur. Et vous avez rendu un grand service à Tarante. Nombreux sont les braves, mais peu d'entre eux sont aussi héroïques que vous, monsieur. [Il vous salue.]}{Bien sûr, bien sûr.  Vous avez fait du bon travail, madame. Et vous avez rendu un grand service à Tarante. Nombreux sont les braves, mais peu d'entre eux sont aussi héroïques que vous, madame. [Il vous salue.]}{}{}{}{}
+{5}{Bien sÃ»r, bien sÃ»r.  Vous avez fait du bon travail, monsieur. Et vous avez rendu un grand service Ã  Tarante. Nombreux sont les braves, mais peu d'entre eux sont aussi hÃ©roÃ¯ques que vous, monsieur. [Il vous salue.]}{Bien sÃ»r, bien sÃ»r.  Vous avez fait du bon travail, madame. Et vous avez rendu un grand service Ã  Tarante. Nombreux sont les braves, mais peu d'entre eux sont aussi hÃ©roÃ¯ques que vous, madame. [Il vous salue.]}{}{}{}{}
 {6}{Oui, oui. Donnez-moi simplement mon argent...}{}{5}{}{9}{}
 {7}{Euh, d'accord ! Maintenant, je veux mon argent !}{}{-4}{}{9}{}
-{9}{D'accord, d'accord. [Il vous tend furtivement un gros sac de pièces d'or.] Encore merci. Je me souviendrai de vous, monsieur !}{D'accord, d'accord. [Il vous tend furtivement un gros sac de pièces d'or.] Encore merci. Je me souviendrai de vous, madame !}{}{}{}{}
+{9}{D'accord, d'accord. [Il vous tend furtivement un gros sac de piÃ¨ces d'or.] Encore merci. Je me souviendrai de vous, monsieur !}{D'accord, d'accord. [Il vous tend furtivement un gros sac de piÃ¨ces d'or.] Encore merci. Je me souviendrai de vous, madame !}{}{}{}{}
 {10}{E:}{}{5}{}{0}{qu1104 4, $$20000, lf1 1, fp}
 {11}{E:}{}{-4}{}{0}{qu1104 4, $$5000, lf1 1, fp}
-{13}{Vous êtes un héros, monsieur. Un véritable héros...}{Vous êtes une héroïne, madame. Une véritable héroïne...}{}{}{}{}
+{13}{Vous Ãªtes un hÃ©ros, monsieur. Un vÃ©ritable hÃ©ros...}{Vous Ãªtes une hÃ©roÃ¯ne, madame. Une vÃ©ritable hÃ©roÃ¯ne...}{}{}{}{}
 

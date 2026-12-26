@@ -1,5 +1,5 @@
 {0}{noble}
-{1}{ecclésiastique}
+{1}{ecclÃ©siastique}
 {2}{mage}
 {3}{technologiste}
 {4}{camelot}
@@ -12,18 +12,18 @@
 
 // Encumbrance messages 
 {11}{Plus rien ne vous encombre.}
-{12}{Un léger encombrement ralentit vos mouvements.}
+{12}{Un lÃ©ger encombrement ralentit vos mouvements.}
 {13}{Un encombrement modeste ralentit vos mouvements.}
 {14}{Un encombrement moyen ralentit vos mouvements.}
-{15}{Un sérieux encombrement ralentit vos mouvements et vous fatigue.}
+{15}{Un sÃ©rieux encombrement ralentit vos mouvements et vous fatigue.}
 {16}{Un lourd encombrement ralentit vos mouvements et vous fatigue.}
-{17}{Un encombrement extrême ralentit vos mouvements et vous fatigue.}
+{17}{Un encombrement extrÃªme ralentit vos mouvements et vous fatigue.}
 
 // Encumbrance levels 
 {18}{nul}
-{19}{léger}
+{19}{lÃ©ger}
 {20}{modeste}
 {21}{moyen}
-{22}{sérieux}
+{22}{sÃ©rieux}
 {23}{lourd}
-{24}{extrême}
+{24}{extrÃªme}

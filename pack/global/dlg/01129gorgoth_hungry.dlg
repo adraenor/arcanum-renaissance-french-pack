@@ -1,6 +1,6 @@
 {1}{Besoin manger plus ! Maintenant !}{Besoin manger plus ! Maintenant !}{}{}{}{}
 {2}{Tenez...}{}{1}{in 5620}{0}{in -5620, lf10 0, gf2086 0}
-{3}{Excusez-moi... Je vais vous rapporter à manger très bientôt...}{}{1}{}{}{gf2086 1, fl 5}
+{3}{Excusez-moi... Je vais vous rapporter Ã  manger trÃ¨s bientÃ´t...}{}{1}{}{}{gf2086 1, fl 5}
 {4}{}{}{}{}{}{}
 {5}{D'accord, mais vite ! Si toi attendre trop, moi abandonner le groupe...}{D'accord, mais vite ! Si toi attendre trop, moi abandonner le groupe...}{}{}{}{}
 {6}{}{}{}{}{}{}

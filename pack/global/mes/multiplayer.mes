@@ -11,16 +11,16 @@
 // 3000-3099 : Multiplayer Internet Messages 
 
 // Used with verification of packet info/etc.
-{10}{Réussite}
+{10}{RÃ©ussite}
 {11}{Echec}
 
 // Used with (Multiplayer) Preferences Interface 
-{50}{Activé}
-{51}{Désactivé}
+{50}{ActivÃ©}
+{51}{DÃ©sactivÃ©}
 
 // Used with (Multiplayer) UI 
 {60}{Ouvert}
-{61}{Fermé}
+{61}{FermÃ©}
 
 {65}{Perte de la connexion}
 
@@ -29,15 +29,15 @@
 {75}{Aucun(e)}
 {76}{Choisir connexion}
 {77}{Choisir partie}
-{78}{Préférences du joueur}
-{79}{Préférences du serveur}
+{78}{PrÃ©fÃ©rences du joueur}
+{79}{PrÃ©fÃ©rences du serveur}
 {80}{Connexion}
-{81}{Démarrage du serveur}
+{81}{DÃ©marrage du serveur}
 
 // Choose Connection UI Buttons 
 {100}{Jouer en LAN}
 {101}{Jouer via Internet}
-{102}{Héberger partie}
+{102}{HÃ©berger partie}
 {103}{Configuration du joueur}
 {104}{Options du serveur}
 {105}{Annuler}
@@ -50,21 +50,21 @@
 {170}{Nom du serveur}
 {171}{Ping}
 {172}{Nombre de joueurs}
-{173}{Scénario}
+{173}{ScÃ©nario}
 {174}{Etat}
 
 
 // Starting Server UI Column Headings 
 {180}{Nom du serveur}
 {181}{Nombre de joueurs}
-{182}{Scénario}
+{182}{ScÃ©nario}
 {183}{Etat}
 
 {185}{Nom du joueur}
 {186}{Ping}
 
 // Starting Server UI Buttons 
-{190}{Démarrer}
+{190}{DÃ©marrer}
 {191}{Annuler}
 
 
@@ -75,28 +75,28 @@
 //
 {200}{Connexion...}
 {201}{Connexion impossible}
-{202}{Serveur saturé}
-{203}{Vous n'avez pas le droit d'accéder au serveur}
+{202}{Serveur saturÃ©}
+{203}{Vous n'avez pas le droit d'accÃ©der au serveur}
 
-{240}{Décalage}
+{240}{DÃ©calage}
 {241}{Connexion au serveur interrompue}
 
 // Joined, transferring startup data 
 {300}{En attente des informations de la partie...}
-{301}{En attente des informations du scénario...}
+{301}{En attente des informations du scÃ©nario...}
 {302}{En attente des informations de l'objet...}
-{303}{Démarrage en cours...}
+{303}{DÃ©marrage en cours...}
 
 // Debug information -- Statistical Information 
 {350}{Ping : %d}
 {351}{Perte de paquets : %d}
 // Debug Information -- Specific Errors 
-{360}{Décalage serveur/client : %d}
-{361}{Décalage Rnd : %d}
+{360}{DÃ©calage serveur/client : %d}
+{361}{DÃ©calage Rnd : %d}
 
 // (Multiplayer) Server Preferences Interface 
 {500}{Changer de nom}
-{501}{Dégâts sur les autres joueurs}
+{501}{DÃ©gÃ¢ts sur les autres joueurs}
 {502}{Nombre maximal de joueurs}
 {503}{Continuer}
 
@@ -105,26 +105,26 @@
 {601}{Continuer}
 
 // 0900-0999 : Multiplayer Server Starting Messages 
-{900}{Module %s.dat introuvable. Les clients se connectant à votre serveur peuvent rencontrer des problèmes si vos données sont différentes.}
-{901}{Impossible de charger le module spécifié '%s'. Impossible de continuer.}
-{902}{Configuration de départ introuvable pour ce module.}
-{903}{Données du personnage introuvables. Votre personnage n'est pas conforme. Création d'un personnage par défaut.}
+{900}{Module %s.dat introuvable. Les clients se connectant Ã  votre serveur peuvent rencontrer des problÃ¨mes si vos donnÃ©es sont diffÃ©rentes.}
+{901}{Impossible de charger le module spÃ©cifiÃ© '%s'. Impossible de continuer.}
+{902}{Configuration de dÃ©part introuvable pour ce module.}
+{903}{DonnÃ©es du personnage introuvables. Votre personnage n'est pas conforme. CrÃ©ation d'un personnage par dÃ©faut.}
 
 // 1000-1099 : Multiplayer Control UI Messages 
 {1000}{Etat : %s}
-{1001}{Terminé}
+{1001}{TerminÃ©}
 {1002}{En attente}
 {1003}{Chargement en cours}
-{1090}{Déconnecter}
+{1090}{DÃ©connecter}
 {1091}{Bannir}
 
 // 1100-1199 : Multiplayer Notice  Messages 
-{1100}{Le joueur %s(%d) a quitté la partie.}
-{1101}{Le joueur %s(%d) a été éliminé de la partie.}
-{1102}{Le joueur %s(%d) ayant été exclu, la connexion depuis cet hôte est impossible.}
-{1103}{Serveur déconnecté, cette partie est peut-être indisponible.}
+{1100}{Le joueur %s(%d) a quittÃ© la partie.}
+{1101}{Le joueur %s(%d) a Ã©tÃ© Ã©liminÃ© de la partie.}
+{1102}{Le joueur %s(%d) ayant Ã©tÃ© exclu, la connexion depuis cet hÃ´te est impossible.}
+{1103}{Serveur dÃ©connectÃ©, cette partie est peut-Ãªtre indisponible.}
 {1104}{Un nouveau joueur a rejoint la partie.}
-{1105}{Joueur connecté, reprise de la partie.}
+{1105}{Joueur connectÃ©, reprise de la partie.}
 {1106}{Veuillez patienter, joueur en cours de connexion.}
 
 // 1200-1299 : Multiplayer Chat Messages 
@@ -139,23 +139,23 @@
 {1901}{n}
 {1902}{Souhaitez-vous enregistrer votre personnage ?}
 {1903}{Souhaitez-vous exporter votre personnage en mode multijoueur ?}
-{1904}{Le personnage %s existe déjà. Souhaitez-vous remplacer le fichier ?}
+{1904}{Le personnage %s existe dÃ©jÃ . Souhaitez-vous remplacer le fichier ?}
 
 // 2000-2099 : Multiplayer Party Messages 
 {2000}{%s a rejoint le groupe.}
-{2001}{Vous faites désormais partie du groupe de %s.}
-{2002}{%s a quitté le groupe.}
-{2003}{Vous avez quitté le groupe : %s}
+{2001}{Vous faites dÃ©sormais partie du groupe de %s.}
+{2002}{%s a quittÃ© le groupe.}
+{2003}{Vous avez quittÃ© le groupe : %s}
 
 {2005}{Connexion impossible : %s.}
-{2006}{Connexion impossible : %s ne peut se joindre à vous.}
-{2007}{Connexion impossible : %s fait déjà partie d'un groupe.}
+{2006}{Connexion impossible : %s ne peut se joindre Ã  vous.}
+{2007}{Connexion impossible : %s fait dÃ©jÃ  partie d'un groupe.}
 
 {2010}{Dispersion impossible : %s.}
 {2011}{Dispersion impossible : %s ne fait partie d'aucun groupe.}
 {2012}{Dispersion impossible : %s ne fait pas partie de votre groupe.}
 
-{3000}{Attente de la réponse des serveurs WON.}
+{3000}{Attente de la rÃ©ponse des serveurs WON.}
 {3001}{Attente du message du jour.}
-{3002}{Recherche de mises à jour d'Arcanum.}
-{3003}{Une version plus récente d'Arcanum est disponible (et peut être nécessaire si vous voulez jouer sur Internet), souhaitez-vous la charger ?}
+{3002}{Recherche de mises Ã  jour d'Arcanum.}
+{3003}{Une version plus rÃ©cente d'Arcanum est disponible (et peut Ãªtre nÃ©cessaire si vous voulez jouer sur Internet), souhaitez-vous la charger ?}

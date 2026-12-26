@@ -1,6 +1,6 @@
-{1}{Etes-vous prêt à retourner à Caladon, monsieur ?}{Etes-vous prête à retourner à Caladon, madame ?}{}{}{}{ }
+{1}{Etes-vous prÃªt Ã  retourner Ã  Caladon, monsieur ?}{Etes-vous prÃªte Ã  retourner Ã  Caladon, madame ?}{}{}{}{ }
 {2}{Oui.}{}{5}{}{-2}{ }
-{3}{Ouais !}{}{-4}{}{-2}{ }
+{3}{OuaisÂ !}{}{-4}{}{-2}{ }
 {19}{N:}{}{1}{}{0}{fl 20}
-{20}{Bien, bien. Prévenez-moi lorsque vous aurez décidé de vous mettre en route.}{Bien, bien. Prévenez-moi lorsque vous aurez décidé de vous mettre en route.}{}{}{}{ }
+{20}{Bien, bien. PrÃ©venez-moi lorsque vous aurez dÃ©cidÃ© de vous mettre en route.}{Bien, bien. PrÃ©venez-moi lorsque vous aurez dÃ©cidÃ© de vous mettre en route.}{}{}{}{ }
 

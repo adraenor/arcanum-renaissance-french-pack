@@ -1,15 +1,15 @@
-{1}{Bienvenue sur les lignes Bracquenton. Nos trains vous permettent de voyager sur l'ensemble du Royaume-Unifié. Où désirez-vous aller aujourd'hui ?}{Bienvenue sur les lignes Bracquenton. Nos trains vous permettent de voyager sur l'ensemble du Royaume-Unifié. Où désirez-vous aller aujourd'hui ?}{}{}{}{}
+{1}{Bienvenue sur les lignes Bracquenton. Nos trains vous permettent de voyager sur l'ensemble du Royaume-UnifiÃ©. OÃ¹ dÃ©sirez-vous aller aujourd'hui ?}{Bienvenue sur les lignes Bracquenton. Nos trains vous permettent de voyager sur l'ensemble du Royaume-UnifiÃ©. OÃ¹ dÃ©sirez-vous aller aujourd'hui ?}{}{}{}{}
 {2}{Cendrebourg.}{}{5}{lf 5 0}{-14}{}
 {3}{Racine Noire.}{}{5}{lf 6 0}{-20}{}
 {4}{Tarante.}{}{5}{lf 7 0}{-26}{}
 {5}{Je souhaite me faire rembourser.}{}{5}{}{12}{}
 {6}{E:}{}{5}{}{0}{}
-{7}{Moi aller à Cendeubourg !}{}{-4}{lf 5 0}{-14}{}
-{8}{Moi aller à Racinoua.}{}{-4}{lf 6 0}{-20}{}
-{9}{Moi aller à Talante.}{}{-4}{lf 7 0}{-26}{}
+{7}{Moi aller Ã  Cendeubourg !}{}{-4}{lf 5 0}{-14}{}
+{8}{Moi aller Ã  Racinoua.}{}{-4}{lf 6 0}{-20}{}
+{9}{Moi aller Ã  Talante.}{}{-4}{lf 7 0}{-26}{}
 {10}{Moi vouloir remboursement.}{}{-4}{}{12}{}
 {11}{E:}{}{-4}{}{0}{}
-{12}{[soupir.] Vraiment ? Il existe des frais non remboursables de 25 pièces par réservation, ceci pour la plupart des billets. Quelle était votre destination ?}{[soupir.] Vraiment ? Il existe des frais non remboursables de 25 pièces par réservation, ceci pour la plupart des billets. Quelle était votre destination ?}{}{}{}{}
+{12}{[soupir.] Vraiment ? Il existe des frais non remboursables de 25 piÃ¨ces par rÃ©servation, ceci pour la plupart des billets. Quelle Ã©tait votre destination ?}{[soupir.] Vraiment ? Il existe des frais non remboursables de 25 piÃ¨ces par rÃ©servation, ceci pour la plupart des billets. Quelle Ã©tait votre destination ?}{}{}{}{}
 {13}{Cendrebourg.}{}{5}{lf 5 0}{-17}{}
 {14}{Racine Noire.}{}{5}{lf 6 0}{-23}{}
 {15}{Tarante.}{}{5}{lf 7 0}{-29}{}

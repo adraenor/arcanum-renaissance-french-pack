@@ -2,7 +2,7 @@
 
 // Asking for money messages start at 1000. 
 
-{1000}{Moi vouloir %d pièces. Accord ?}
+{1000}{Moi vouloir %d piÃ¨ces. Accord ?}
 
 
 // Not enough money messages start at 2000. 
@@ -13,7 +13,7 @@
 
 // Offers to train a beginner cannot 3000. 
 
-{3000}{Quoi vouloir comme entraîn'ment ?}
+{3000}{Quoi vouloir comme entraÃ®n'ment ?}
 
 
 
@@ -31,7 +31,7 @@
 
 // Did training messages start at 6000. 
 
-{6000}{Vous être 'ppentie !}
+{6000}{Vous Ãªtre 'ppentie !}
 
 
 
@@ -89,7 +89,7 @@
 
 // Greeting a PC in underwear messages start at 16000. 
 
-{16000}{Hé cam'rade, vous pas avoir habits !}
+{16000}{HÃ© cam'rade, vous pas avoir habits !}
 
 
 
@@ -103,7 +103,7 @@
 
 // Fear of associates messages start at 18000. 
 
-{18000}{Camarades à vous puer.}
+{18000}{Camarades Ã  vous puer.}
 
 
 

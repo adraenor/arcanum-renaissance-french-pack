@@ -1,6 +1,6 @@
 {1}{Arf !}{Arf !}{}{}{}{ }
 {2}{Eloigne-toi.}{}{1}{wa 0}{0}{so }
-{3}{Au pied ! [L'animal reste à proximité.]}{}{1}{wa 0}{0}{sc }
+{3}{Au pied ! [L'animal reste Ã  proximitÃ©.]}{}{1}{wa 0}{0}{sc }
 {4}{Assis. [L'animal attend.]}{}{1}{wa 0}{0}{wa }
 {5}{Ici ! [L'animal rejoint le groupe.]}{}{1}{wa 1}{25}{jo1 20 }
 {6}{Va-t-en. [L'animal quitte le groupe.]}{}{1}{wa 0}{0}{lv, lf1 1 }

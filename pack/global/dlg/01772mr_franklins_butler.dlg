@@ -6,13 +6,13 @@
 {6}{'jour, m'sieur l'jordome.}{0}{-4}{qb 1129 2}{9}{}
 {7}{'jour, m'sieur l'jordome.}{0}{-4}{qa 1129 3}{18}{}
 {8}{E:}{}{1}{}{0}{}
-{9}{}{Puis-je vous être utile, mademoiselle ?}{}{}{}{}
+{9}{}{Puis-je vous Ãªtre utile, mademoiselle ?}{}{}{}{}
 {10}{Euh... Oui. Je viens de la part de Madame Lily...}{}{5}{qu1129 2}{15}{}
 {11}{Oui. Je viens voir monsieur Charles, de la part de Madame Lily.}{}{5}{qu1129 2}{15}{}
 {12}{Euh... M'dame Lily envoyer moi...}{}{-4}{qu1129 2}{15}{}
 {13}{Ouais. Moi venir voir m'sieur Charles...}{}{-4}{qu1129 2}{15}{}
 {14}{E:}{}{1}{}{0}{}
-{15}{}{Oui. Il vous attend. Vous le trouverez dans sa chambre à coucher.}{}{}{}{}
+{15}{}{Oui. Il vous attend. Vous le trouverez dans sa chambre Ã  coucher.}{}{}{}{}
 {16}{Merci.}{}{5}{}{0}{}
 {17}{Marsi.}{}{-4}{}{0}{}
 {18}{}{Monsieur Charles en a fini avec vous. Partez, je vous prie.}{}{}{}{}

@@ -1,119 +1,119 @@
 {1}{G:}{}{}{}{}{}
-{2}{Salutations, monsieur. Puis-je vous demander quels arcanes ont fait de vous un maître ?}{}{5}{lf1 0, re 41}{28}{}
-{3}{Dans quels arcanes êtes-vous devenu maître, grand mage ?}{}{5}{lf1 0, re 41}{28}{}
-{4}{En quoi êtes-vous maître, mage ?}{}{5}{lf1 0, re 41}{28}{}
+{2}{Salutations, monsieur. Puis-je vous demander quels arcanes ont fait de vous un maÃ®tre ?}{}{5}{lf1 0, re 41}{28}{}
+{3}{Dans quels arcanes Ãªtes-vous devenu maÃ®tre, grand mage ?}{}{5}{lf1 0, re 41}{28}{}
+{4}{En quoi Ãªtes-vous maÃ®tre, mage ?}{}{5}{lf1 0, re 41}{28}{}
 {5}{Excusez-moi de vous importuner, grand mage. Puis-je vous demander votre nom ?}{}{5}{lf1 0, re -40}{28}{re+5}
 {6}{Euh... Puis-je vous demander votre nom, monsieur ?}{}{5}{lf1 0, re -40}{28}{re+2}
-{7}{Plutôt discourtois pour un " maître ". Et d'abord, à qui ai-je l'honneur ?}{}{5}{lf1 0, re -40}{28}{}
-{8}{J'ai une question à vous poser, monsieur.}{}{5}{lf1 1, re 41}{36}{}
-{9}{Maître Bilko ? Puis-je vous poser une question ?}{}{5}{lf1 1, re 41}{36}{}
-{10}{Pourriez-vous me consacrer un peu de temps, maître Bilko ?}{}{5}{lf1 1, re 41}{36}{}
-{11}{Pff ! J'ai une question... " Maître ".}{}{5}{lf1 1, re -40}{36}{}
-{12}{Veuillez excuser mon intrusion maître Bilko. Puis-je vous poser une question ?}{}{5}{lf1 1, re -40}{36}{re+2}
-{13}{S'il vous plaît, pourriez-vous me consacrer un peu de temps, maître Bilko ?}{}{5}{lf1 1, re -40}{36}{re+1}
-{14}{Euh... Quoi être votre nom ?}{}{-4}{lf1 0, re 41}{28}{}
-{15}{Euh... Quoi être votre nom, méchant ?}{}{-4}{lf1 0, re -40}{28}{}
-{16}{Euh... Moi pouvoir demander kék'chose ?}{}{-4}{lf1 1, re 41}{36}{}
-{17}{Euh... Moi pouvoir demander kék'chose, méchant ?}{}{-4}{lf1 1, re -40}{36}{}
-{18}{J'ai amélioré mes compétences en matière de Nécromancie Blanche, maître Bilko.}{}{5}{lf4 1, sc12 5, lf5 0}{78}{}
-{19}{J'ai renforcé mon aura magique, maître Bilko.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
-{20}{J'aimerais bien devenir maître de la Nécromancie Blanche.}{}{5}{gf2411 0, ma30, lf1 1, sc12 5}{101}{}
-{21}{Je n'ai pas encore passé les épreuves pour devenir maître, maître Bilko.}{}{5}{LF7 1, gf2424 0}{115}{}
-{22}{Monsieur, je n'ai pas encore passé les épreuves pour devenir maître de la Nécromancie Blanche !}{}{5}{gf2424 1, lf9 0}{119}{}
+{7}{PlutÃ´t discourtois pour un " maÃ®tre ". Et d'abord, Ã  qui ai-je l'honneur ?}{}{5}{lf1 0, re -40}{28}{}
+{8}{J'ai une question Ã  vous poser, monsieur.}{}{5}{lf1 1, re 41}{36}{}
+{9}{MaÃ®tre Bilko ? Puis-je vous poser une question ?}{}{5}{lf1 1, re 41}{36}{}
+{10}{Pourriez-vous me consacrer un peu de temps, maÃ®tre Bilko ?}{}{5}{lf1 1, re 41}{36}{}
+{11}{Pff ! J'ai une question... " MaÃ®tre ".}{}{5}{lf1 1, re -40}{36}{}
+{12}{Veuillez excuser mon intrusion maÃ®tre Bilko. Puis-je vous poser une question ?}{}{5}{lf1 1, re -40}{36}{re+2}
+{13}{S'il vous plaÃ®t, pourriez-vous me consacrer un peu de temps, maÃ®tre Bilko ?}{}{5}{lf1 1, re -40}{36}{re+1}
+{14}{Euh... Quoi Ãªtre votre nom ?}{}{-4}{lf1 0, re 41}{28}{}
+{15}{Euh... Quoi Ãªtre votre nom, mÃ©chant ?}{}{-4}{lf1 0, re -40}{28}{}
+{16}{Euh... Moi pouvoir demander kÃ©k'chose ?}{}{-4}{lf1 1, re 41}{36}{}
+{17}{Euh... Moi pouvoir demander kÃ©k'chose, mÃ©chant ?}{}{-4}{lf1 1, re -40}{36}{}
+{18}{J'ai amÃ©liorÃ© mes compÃ©tences en matiÃ¨re de NÃ©cromancie Blanche, maÃ®tre Bilko.}{}{5}{lf4 1, sc12 5, lf5 0}{78}{}
+{19}{J'ai renforcÃ© mon aura magique, maÃ®tre Bilko.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{20}{J'aimerais bien devenir maÃ®tre de la NÃ©cromancie Blanche.}{}{5}{gf2411 0, ma30, lf1 1, sc12 5}{101}{}
+{21}{Je n'ai pas encore passÃ© les Ã©preuves pour devenir maÃ®tre, maÃ®tre Bilko.}{}{5}{LF7 1, gf2424 0}{115}{}
+{22}{Monsieur, je n'ai pas encore passÃ© les Ã©preuves pour devenir maÃ®tre de la NÃ©cromancie Blanche !}{}{5}{gf2424 1, lf9 0}{119}{}
 {27}{E:}{}{1}{}{0}{}
-{28}{Je suis Bilko Bilko, maître de la Nécromancie Blanche. Comment puis-je vous aider ?}{Je suis Bilko Bilko, maître de la Nécromancie Blanche. Comment puis-je vous aider ?}{}{}{}{lf1 1}
+{28}{Je suis Bilko Bilko, maÃ®tre de la NÃ©cromancie Blanche. Comment puis-je vous aider ?}{Je suis Bilko Bilko, maÃ®tre de la NÃ©cromancie Blanche. Comment puis-je vous aider ?}{}{}{}{lf1 1}
 {29}{C'est un honneur de vous rencontrer, monsieur.}{}{5}{sc12 1, sc12 -4, lf4 0}{73}{}
 {30}{C'est un honneur de vous rencontrer, cher monsieur.}{}{5}{sc12 5, lf5 0}{78}{}
-{31}{Pensez-vous que la technologie représente une menace pour la magie ?}{}{5}{sc12 0, lf3 0}{65}{}
-{32}{Pourriez-vous m'expliquer ce qu'est la Nécromancie Blanche ?}{}{5}{sc12 0, lf2 0}{57}{}
-{33}{Ca être quoi nec romance si blanche ?}{}{-4}{sc12 0, lf2 0}{57}{}
+{31}{Pensez-vous que la technologie reprÃ©sente une menace pour la magie ?}{}{5}{sc12 0, lf3 0}{65}{}
+{32}{Pourriez-vous m'expliquer ce qu'est la NÃ©cromancie Blanche ?}{}{5}{sc12 0, lf2 0}{57}{}
+{33}{Ca Ãªtre quoi nec romance si blanche ?}{}{-4}{sc12 0, lf2 0}{57}{}
 {34}{Vous penser teshnologie pas bien pour magie ?}{}{-4}{sc12 0, lf3 0}{65}{}
 {35}{E:}{}{1}{sc12 0}{0}{}
 {36}{Que puis-je faire pour vous, @pcname@ ?}{Que puis-je faire pour vous, @pcname@ ?}{}{}{}{}
-{37}{J'ai amélioré mes compétences en matière de Nécromancie Blanche, maître Bilko.}{}{5}{lf4 1, sc12 5, lf5 0}{78}{}
-{38}{J'ai renforcé mon aura magique, maître Bilko.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
-{39}{J'aimerais bien devenir maître de la Nécromancie Blanche.}{}{5}{gf2411 0, ma30, sc12 5}{101}{}
-{40}{Pensez-vous que la technologie représente une menace pour la magie ?}{}{5}{lf3 0}{65}{}
-{41}{Pourriez-vous m'expliquer ce qu'est la Nécromancie Blanche, maître Bilko ?}{}{5}{lf2 0}{57}{}
-{42}{Ca être quoi nec romance si blanche ?}{}{-4}{lf2 0}{57}{}
+{37}{J'ai amÃ©liorÃ© mes compÃ©tences en matiÃ¨re de NÃ©cromancie Blanche, maÃ®tre Bilko.}{}{5}{lf4 1, sc12 5, lf5 0}{78}{}
+{38}{J'ai renforcÃ© mon aura magique, maÃ®tre Bilko.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{39}{J'aimerais bien devenir maÃ®tre de la NÃ©cromancie Blanche.}{}{5}{gf2411 0, ma30, sc12 5}{101}{}
+{40}{Pensez-vous que la technologie reprÃ©sente une menace pour la magie ?}{}{5}{lf3 0}{65}{}
+{41}{Pourriez-vous m'expliquer ce qu'est la NÃ©cromancie Blanche, maÃ®tre Bilko ?}{}{5}{lf2 0}{57}{}
+{42}{Ca Ãªtre quoi nec romance si blanche ?}{}{-4}{lf2 0}{57}{}
 {43}{Vous penser teshnologie pas bien pour magie ?}{}{-4}{lf3 0}{65}{}
 {44}{F:}{}{1}{}{0}{}
 {45}{E:}{}{1}{}{0}{}
-{46}{Vous désirez autre chose, @pcname@ ?}{Vous désirez autre chose, @pcname@ ?}{}{}{}{}
-{47}{J'ai amélioré mes compétences en matière de Nécromancie Blanche, maître Bilko.}{}{5}{lf4 1, sc12 5, lf5 0}{78}{}
-{48}{J'ai renforcé mon aura magique, maître Bilko.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
-{49}{J'aimerais bien devenir maître de la Nécromancie Blanche.}{}{5}{gf2411 0, ma30, sc12 5}{101}{}
-{50}{Pensez-vous que la technologie représente une menace pour la magie ?}{}{5}{lf3 0}{65}{}
-{51}{Pourriez-vous m'expliquer ce qu'est la Nécromancie Blanche, maître Bilko ?}{}{5}{lf2 0}{57}{}
-{52}{Non, monsieur. Merci de m'avoir consacré un peu de votre temps.}{}{5}{}{0}{}
-{53}{Ca être quoi nec romance si blanche ?}{}{-4}{lf2 0}{57}{}
+{46}{Vous dÃ©sirez autre chose, @pcname@ ?}{Vous dÃ©sirez autre chose, @pcname@ ?}{}{}{}{}
+{47}{J'ai amÃ©liorÃ© mes compÃ©tences en matiÃ¨re de NÃ©cromancie Blanche, maÃ®tre Bilko.}{}{5}{lf4 1, sc12 5, lf5 0}{78}{}
+{48}{J'ai renforcÃ© mon aura magique, maÃ®tre Bilko.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{49}{J'aimerais bien devenir maÃ®tre de la NÃ©cromancie Blanche.}{}{5}{gf2411 0, ma30, sc12 5}{101}{}
+{50}{Pensez-vous que la technologie reprÃ©sente une menace pour la magie ?}{}{5}{lf3 0}{65}{}
+{51}{Pourriez-vous m'expliquer ce qu'est la NÃ©cromancie Blanche, maÃ®tre Bilko ?}{}{5}{lf2 0}{57}{}
+{52}{Non, monsieur. Merci de m'avoir consacrÃ© un peu de votre temps.}{}{5}{}{0}{}
+{53}{Ca Ãªtre quoi nec romance si blanche ?}{}{-4}{lf2 0}{57}{}
 {54}{Vous penser teshnologie pas bien pour magie ?}{}{-4}{lf3 0}{65}{}
 {55}{Euh, nan.}{}{-4}{}{0}{}
 {56}{E:}{}{1}{}{0}{}
-{57}{Les arcanes de la Nécromancie Blanche se servent de la magie pour apporter une guérison instantanée. Cette magie offre une puissance inégalée car elle permet de surmonter la fragilité des mortels et même de vaincre la mort.}{Les arcanes de la Nécromancie Blanche se servent de la magie pour apporter une guérison instantanée. Cette magie offre une puissance inégalée car elle permet de surmonter la fragilité des mortels et même de vaincre la mort.}{}{}{}{lf2 1}
+{57}{Les arcanes de la NÃ©cromancie Blanche se servent de la magie pour apporter une guÃ©rison instantanÃ©e. Cette magie offre une puissance inÃ©galÃ©e car elle permet de surmonter la fragilitÃ© des mortels et mÃªme de vaincre la mort.}{Les arcanes de la NÃ©cromancie Blanche se servent de la magie pour apporter une guÃ©rison instantanÃ©e. Cette magie offre une puissance inÃ©galÃ©e car elle permet de surmonter la fragilitÃ© des mortels et mÃªme de vaincre la mort.}{}{}{}{lf2 1}
 {58}{C'est un pouvoir surprenant ! C'est de loin la meilleure des magies, monsieur.}{}{5}{}{46}{re+2}
-{59}{Très intéressant...}{}{5}{}{46}{}
-{60}{Ah ! Je n'ai pas besoin de magie pour guérir... Vous avez entendu parler de la médecine ?}{}{5}{ma-29}{46}{re-2}
-{61}{Pensez-vous que la technologie représente une menace pour la magie ?}{}{5}{lf3 0}{65}{}
+{59}{TrÃ¨s intÃ©ressant...}{}{5}{}{46}{}
+{60}{Ah ! Je n'ai pas besoin de magie pour guÃ©rir... Vous avez entendu parler de la mÃ©decine ?}{}{5}{ma-29}{46}{re-2}
+{61}{Pensez-vous que la technologie reprÃ©sente une menace pour la magie ?}{}{5}{lf3 0}{65}{}
 {62}{Vous penser teshnologie pas bien pour magie ?}{}{-4}{lf3 0}{65}{}
 {63}{Euh... d'accord. Marsi.}{}{-4}{}{0}{}
 {64}{E:}{}{1}{}{0}{}
-{65}{Pas du tout, @pcname@. Bien qu'intéressante, la technologie ne pourra jamais guérir le corps autant que la magie... Lorsque les gens auront enfin compris cela, ils délaisseront la technologie pour revenir à la seule et unique méthode de guérison : la magie.}{Pas du tout, @pcname@. Bien qu'intéressante, la technologie ne pourra jamais guérir le corps autant que la magie... Lorsque les gens auront enfin compris cela, ils délaisseront la technologie pour revenir à la seule et unique méthode de guérison : la magie.}{}{}{}{lf3 1}
-{66}{Oui. Je suis entièrement d'accord avec vous, maître Bilko.}{}{5}{}{46}{re+3}
-{67}{Vous vous méprenez et je vous conseille de reconsidérer le problème.}{}{5}{ma-29}{46}{re-3}
-{68}{Hum... C'est une opinion intéressante. Merci de m'en faire part.}{}{5}{}{46}{}
-{69}{Pourriez-vous m'expliquer ce qu'est la Nécromancie Blanche ?}{}{5}{lf2 0}{57}{}
-{70}{Ca être quoi nec romance si blanche ?}{}{-4}{lf2 0}{57}{}
+{65}{Pas du tout, @pcname@. Bien qu'intÃ©ressante, la technologie ne pourra jamais guÃ©rir le corps autant que la magie... Lorsque les gens auront enfin compris cela, ils dÃ©laisseront la technologie pour revenir Ã  la seule et unique mÃ©thode de guÃ©rison : la magie.}{Pas du tout, @pcname@. Bien qu'intÃ©ressante, la technologie ne pourra jamais guÃ©rir le corps autant que la magie... Lorsque les gens auront enfin compris cela, ils dÃ©laisseront la technologie pour revenir Ã  la seule et unique mÃ©thode de guÃ©rison : la magie.}{}{}{}{lf3 1}
+{66}{Oui. Je suis entiÃ¨rement d'accord avec vous, maÃ®tre Bilko.}{}{5}{}{46}{re+3}
+{67}{Vous vous mÃ©prenez et je vous conseille de reconsidÃ©rer le problÃ¨me.}{}{5}{ma-29}{46}{re-3}
+{68}{Hum... C'est une opinion intÃ©ressante. Merci de m'en faire part.}{}{5}{}{46}{}
+{69}{Pourriez-vous m'expliquer ce qu'est la NÃ©cromancie Blanche ?}{}{5}{lf2 0}{57}{}
+{70}{Ca Ãªtre quoi nec romance si blanche ?}{}{-4}{lf2 0}{57}{}
 {71}{Euh... d'accord. Marsi.}{}{-4}{}{0}{}
 {72}{E:}{}{1}{}{0}{}
-{73}{Je constate avec plaisir que vous étudiez la Nécromancie Blanche. C'est de loin la forme de magie la plus utile. C'est également un honneur de vous rencontrer, @pcname@.}{Je constate avec plaisir que vous étudiez la Nécromancie Blanche. C'est de loin la forme de magie la plus utile. C'est également un honneur de vous rencontrer, @pcname@.}{}{}{}{lf4 1}
-{74}{Merci... Pensez-vous que la technologie représente une menace pour la magie ?}{}{5}{lf3 0}{65}{}
-{75}{Merci monsieur. Pourriez-vous m'expliquer ce qu'est la Nécromancie Blanche ?}{}{5}{lf2 0}{57}{}
-{76}{Merci, maître Bilko.}{}{5}{}{0}{}
+{73}{Je constate avec plaisir que vous Ã©tudiez la NÃ©cromancie Blanche. C'est de loin la forme de magie la plus utile. C'est Ã©galement un honneur de vous rencontrer, @pcname@.}{Je constate avec plaisir que vous Ã©tudiez la NÃ©cromancie Blanche. C'est de loin la forme de magie la plus utile. C'est Ã©galement un honneur de vous rencontrer, @pcname@.}{}{}{}{lf4 1}
+{74}{Merci... Pensez-vous que la technologie reprÃ©sente une menace pour la magie ?}{}{5}{lf3 0}{65}{}
+{75}{Merci monsieur. Pourriez-vous m'expliquer ce qu'est la NÃ©cromancie Blanche ?}{}{5}{lf2 0}{57}{}
+{76}{Merci, maÃ®tre Bilko.}{}{5}{}{0}{}
 {77}{E:}{}{1}{}{0}{}
-{78}{Je constate avec plaisir que vous maîtrisez tous les sorts de la Nécromancie Blanche. Je tiens à vous féliciter pour cet exploit. Vos pouvoirs de guérison doivent être très demandés. Avez-vous rencontré des difficultés à maîtriser le sort de résurrection ?}{Je constate avec plaisir que vous maîtrisez tous les sorts de la Nécromancie Blanche. Je tiens à vous féliciter pour cet exploit. Vos pouvoirs de guérison doivent être très demandés. Avez-vous rencontré des difficultés à maîtriser le sort de résurrection ?}{}{}{}{lf5 1}
-{79}{C'était d'une facilité déconcertante, monsieur.}{}{5}{gf2411 0, ma 30}{95}{}
+{78}{Je constate avec plaisir que vous maÃ®trisez tous les sorts de la NÃ©cromancie Blanche. Je tiens Ã  vous fÃ©liciter pour cet exploit. Vos pouvoirs de guÃ©rison doivent Ãªtre trÃ¨s demandÃ©s. Avez-vous rencontrÃ© des difficultÃ©s Ã  maÃ®triser le sort de rÃ©surrection ?}{Je constate avec plaisir que vous maÃ®trisez tous les sorts de la NÃ©cromancie Blanche. Je tiens Ã  vous fÃ©liciter pour cet exploit. Vos pouvoirs de guÃ©rison doivent Ãªtre trÃ¨s demandÃ©s. Avez-vous rencontrÃ© des difficultÃ©s Ã  maÃ®triser le sort de rÃ©surrection ?}{}{}{}{lf5 1}
+{79}{C'Ã©tait d'une facilitÃ© dÃ©concertante, monsieur.}{}{5}{gf2411 0, ma 30}{95}{}
 {80}{Il m'a fallu du temps, mais le jeu en valait la chandelle.}{}{5}{gf2411 0, ma 30}{95}{}
-{81}{Enormément, monsieur. Cependant, je crois que mes efforts ont été récompensés.}{}{5}{gf2411 0, ma 30}{95}{}
-{82}{C'était d'une facilité déconcertante, monsieur.}{}{5}{gf2411 0, ma -29}{89}{}
+{81}{EnormÃ©ment, monsieur. Cependant, je crois que mes efforts ont Ã©tÃ© rÃ©compensÃ©s.}{}{5}{gf2411 0, ma 30}{95}{}
+{82}{C'Ã©tait d'une facilitÃ© dÃ©concertante, monsieur.}{}{5}{gf2411 0, ma -29}{89}{}
 {83}{Il m'a fallu du temps, mais je crois que le jeu en valait la chandelle.}{}{5}{gf2411 0, ma -29}{89}{}
-{84}{Enormément, monsieur. Cependant, mes efforts ont été récompensés.}{}{5}{gf2411 0, ma -29}{89}{}
-{85}{Oh, c'était d'une facilité déconcertante, monsieur.}{}{5}{gf2411 1}{46}{}
+{84}{EnormÃ©ment, monsieur. Cependant, mes efforts ont Ã©tÃ© rÃ©compensÃ©s.}{}{5}{gf2411 0, ma -29}{89}{}
+{85}{Oh, c'Ã©tait d'une facilitÃ© dÃ©concertante, monsieur.}{}{5}{gf2411 1}{46}{}
 {86}{Il m'a fallu du temps, mais je pense que le jeu en valait la chandelle.}{}{5}{gf2411 1}{46}{}
-{87}{Enormément, monsieur. Cependant, il semble que mes efforts ont été récompensés.}{}{5}{gf2411 1}{46}{}
+{87}{EnormÃ©ment, monsieur. Cependant, il semble que mes efforts ont Ã©tÃ© rÃ©compensÃ©s.}{}{5}{gf2411 1}{46}{}
 {88}{E:}{}{1}{}{0}{}
-{89}{Bien que vous maîtrisiez tous les sorts de la Nécromancie Blanche, votre aura magique semble faible. Je suppose que vous avez également étudié la technologie. [Il semble légèrement déçu.] Si vous décidez d'améliorer vos compétences en magie, revenez me voir. Vous avez encore beaucoup à apprendre.}{Bien que vous maîtrisiez tous les sorts de la Nécromancie Blanche, votre aura magique semble faible. Je suppose que vous avez également étudié la technologie. [Il semble légèrement déçu.] Si vous décidez d'améliorer vos compétences en magie, revenez me voir. Vous avez encore beaucoup à apprendre.}{}{}{}{lf8 1}
-{90}{Pensez-vous que la technologie représente une menace pour la magie ?}{}{5}{lf3 0}{65}{}
-{91}{Je préfère ne pas choisir entre les deux, maître Bilko.}{}{5}{}{46}{re-2}
+{89}{Bien que vous maÃ®trisiez tous les sorts de la NÃ©cromancie Blanche, votre aura magique semble faible. Je suppose que vous avez Ã©galement Ã©tudiÃ© la technologie. [Il semble lÃ©gÃ¨rement dÃ©Ã§u.] Si vous dÃ©cidez d'amÃ©liorer vos compÃ©tences en magie, revenez me voir. Vous avez encore beaucoup Ã  apprendre.}{Bien que vous maÃ®trisiez tous les sorts de la NÃ©cromancie Blanche, votre aura magique semble faible. Je suppose que vous avez Ã©galement Ã©tudiÃ© la technologie. [Il semble lÃ©gÃ¨rement dÃ©Ã§u.] Si vous dÃ©cidez d'amÃ©liorer vos compÃ©tences en magie, revenez me voir. Vous avez encore beaucoup Ã  apprendre.}{}{}{}{lf8 1}
+{90}{Pensez-vous que la technologie reprÃ©sente une menace pour la magie ?}{}{5}{lf3 0}{65}{}
+{91}{Je prÃ©fÃ¨re ne pas choisir entre les deux, maÃ®tre Bilko.}{}{5}{}{46}{re-2}
 {92}{Monsieur, je pense que la technologie finira par prendre le dessus, avec le temps.}{}{5}{}{46}{re-5}
-{93}{J'essaie d'améliorer mes compétences en matière de magie, monsieur.}{}{5}{}{46}{re+5}
+{93}{J'essaie d'amÃ©liorer mes compÃ©tences en matiÃ¨re de magie, monsieur.}{}{5}{}{46}{re+5}
 {94}{E:}{}{1}{}{0}{}
-{95}{Je vois que votre magie est puissante, @pcname@... Voulez-vous devenir maître de la Nécromancie Blanche ?}{Je vois que votre magie est puissante, @pcname@... Voulez-vous devenir maître de la Nécromancie Blanche ?}{}{}{}{lf6 1}
-{96}{Maître ? Que dois-je faire pour accéder à un tel titre ?}{}{5}{}{101}{}
+{95}{Je vois que votre magie est puissante, @pcname@... Voulez-vous devenir maÃ®tre de la NÃ©cromancie Blanche ?}{Je vois que votre magie est puissante, @pcname@... Voulez-vous devenir maÃ®tre de la NÃ©cromancie Blanche ?}{}{}{}{lf6 1}
+{96}{MaÃ®tre ? Que dois-je faire pour accÃ©der Ã  un tel titre ?}{}{5}{}{101}{}
 {97}{Que dois-je faire ?}{}{5}{}{101}{}
-{98}{Je ne m'en sens pas encore capable, maître Bilko.}{}{5}{}{46}{}
+{98}{Je ne m'en sens pas encore capable, maÃ®tre Bilko.}{}{5}{}{46}{}
 {99}{F:}{}{1}{}{0}{re-2}
 {100}{E:}{}{1}{}{0}{}
-{101}{Pour devenir maître, il vous faudra d'abord surmonter une épreuve très difficile. Si vous réussissez, vous aurez le pouvoir de jeter un sort de Nécromancie Blanche en utilisant seulement la moitié de l'énergie normalement requise. Cette épreuve vous tente-t-elle, @pcname@?}{Pour devenir maître, il vous faudra d'abord surmonter une épreuve très difficile. Si vous réussissez, vous aurez le pouvoir de jeter un sort de Nécromancie Blanche en utilisant seulement la moitié de l'énergie normalement requise. Cette épreuve vous tente-t-elle, @pcname@?}{}{}{}{}
-{102}{Tout à fait, monsieur.}{}{5}{}{106}{}
+{101}{Pour devenir maÃ®tre, il vous faudra d'abord surmonter une Ã©preuve trÃ¨s difficile. Si vous rÃ©ussissez, vous aurez le pouvoir de jeter un sort de NÃ©cromancie Blanche en utilisant seulement la moitiÃ© de l'Ã©nergie normalement requise. Cette Ã©preuve vous tente-t-elle, @pcname@?}{Pour devenir maÃ®tre, il vous faudra d'abord surmonter une Ã©preuve trÃ¨s difficile. Si vous rÃ©ussissez, vous aurez le pouvoir de jeter un sort de NÃ©cromancie Blanche en utilisant seulement la moitiÃ© de l'Ã©nergie normalement requise. Cette Ã©preuve vous tente-t-elle, @pcname@?}{}{}{}{}
+{102}{Tout Ã  fait, monsieur.}{}{5}{}{106}{}
 {103}{Ouais !}{}{5}{}{106}{}
 {104}{Je ne pense pas, monsieur.}{}{5}{}{46}{}
 {105}{E:}{}{1}{}{0}{}
-{106}{Je dois toutefois vous avertir... Vous ne pouvez prétendre au titre de maître que dans une seule catégorie d'arcanes. Voulez-vous vraiment vous consacrer pleinement aux arcanes de la Nécromancie Blanche au détriment des autres domaines ?}{Je dois toutefois vous avertir... Vous ne pouvez prétendre au titre de maître que dans une seule catégorie d'arcanes. Voulez-vous vraiment vous consacrer pleinement aux arcanes de la Nécromancie Blanche au détriment des autres domaines ?}{}{}{}{}
+{106}{Je dois toutefois vous avertir... Vous ne pouvez prÃ©tendre au titre de maÃ®tre que dans une seule catÃ©gorie d'arcanes. Voulez-vous vraiment vous consacrer pleinement aux arcanes de la NÃ©cromancie Blanche au dÃ©triment des autres domaines ?}{Je dois toutefois vous avertir... Vous ne pouvez prÃ©tendre au titre de maÃ®tre que dans une seule catÃ©gorie d'arcanes. Voulez-vous vraiment vous consacrer pleinement aux arcanes de la NÃ©cromancie Blanche au dÃ©triment des autres domaines ?}{}{}{}{}
 {107}{Oui, monsieur, j'aimerais bien.}{}{5}{}{111}{}
-{108}{Il faut que j'y réfléchisse, monsieur.}{}{5}{}{46}{}
+{108}{Il faut que j'y rÃ©flÃ©chisse, monsieur.}{}{5}{}{46}{}
 {109}{Non merci, monsieur.}{}{5}{}{46}{}
 {110}{E:}{}{1}{}{0}{}
-{111}{Excellent choix. Voilà. [Il enlève le médaillon qu'il porte autour du cou.] Prenez ce médaillon. Lorsque vous aurez bien réfléchi, portez-le et dirigez-vous vers le portail situé au milieu de ce couloir. Votre épreuve commencera alors. Je vous souhaite bonne chance, @pcname@.}{Excellent choix. Voilà. [Il enlève le médaillon qu'il porte autour du cou.] Prenez ce médaillon. Lorsque vous aurez bien réfléchi, portez-le et dirigez-vous vers le portail situé au milieu de ce couloir. Votre épreuve commencera alors. Je vous souhaite bonne chance, @pcname@.}{}{}{}{in-2844, lf7 1, gf2411 1}
-{112}{Merci, maître Bilko.}{}{5}{}{0}{}
+{111}{Excellent choix. VoilÃ . [Il enlÃ¨ve le mÃ©daillon qu'il porte autour du cou.] Prenez ce mÃ©daillon. Lorsque vous aurez bien rÃ©flÃ©chi, portez-le et dirigez-vous vers le portail situÃ© au milieu de ce couloir. Votre Ã©preuve commencera alors. Je vous souhaite bonne chance, @pcname@.}{Excellent choix. VoilÃ . [Il enlÃ¨ve le mÃ©daillon qu'il porte autour du cou.] Prenez ce mÃ©daillon. Lorsque vous aurez bien rÃ©flÃ©chi, portez-le et dirigez-vous vers le portail situÃ© au milieu de ce couloir. Votre Ã©preuve commencera alors. Je vous souhaite bonne chance, @pcname@.}{}{}{}{in-2844, lf7 1, gf2411 1}
+{112}{Merci, maÃ®tre Bilko.}{}{5}{}{0}{}
 {113}{A:}{}{5}{}{0}{}
 {114}{E:}{}{5}{}{0}{}
-{115}{Oui... Il est parfois difficile de se préparer à une telle épreuve. Lorsque vous aurez bien réfléchi, passez sous les arches situées au coeur de Tulla. N'oubliez pas que vous devez porter le médaillon que j'ai créé pour vous. }{Oui... Il est parfois difficile de se préparer à une telle épreuve. Lorsque vous aurez bien réfléchi, passez sous les arches situées au coeur de Tulla. N'oubliez pas que vous devez porter le médaillon que j'ai créé pour vous. }{}{}{}{}
-{116}{Je vais finir de me préparer, puis je passerai l'épreuve. Merci.}{}{5}{}{0}{}
-{117}{D'accord, je vais me préparer. Au revoir !}{}{5}{}{0}{}
+{115}{Oui... Il est parfois difficile de se prÃ©parer Ã  une telle Ã©preuve. Lorsque vous aurez bien rÃ©flÃ©chi, passez sous les arches situÃ©es au coeur de Tulla. N'oubliez pas que vous devez porter le mÃ©daillon que j'ai crÃ©Ã© pour vous. }{Oui... Il est parfois difficile de se prÃ©parer Ã  une telle Ã©preuve. Lorsque vous aurez bien rÃ©flÃ©chi, passez sous les arches situÃ©es au coeur de Tulla. N'oubliez pas que vous devez porter le mÃ©daillon que j'ai crÃ©Ã© pour vous. }{}{}{}{}
+{116}{Je vais finir de me prÃ©parer, puis je passerai l'Ã©preuve. Merci.}{}{5}{}{0}{}
+{117}{D'accord, je vais me prÃ©parer. Au revoir !}{}{5}{}{0}{}
 {118}{E:}{}{5}{}{0}{}
-{119}{Joli travail ! Très bien joué, @pcname@ ! Rares ont été ceux que j'ai eu le plaisir de féliciter d'un tel exploit. Vous constaterez que votre compétence a doublé dans ces arcanes. Que votre magie vous protège et vous apporte joie et santé jusqu'à la fin de vos jours !}{Joli travail ! Très bien joué, @pcname@ ! Rares ont été ceux que j'ai eu le plaisir de féliciter d'un tel exploit. Vous constaterez que votre compétence a doublé dans ces arcanes. Que votre magie vous protège et vous apporte joie et santé jusqu'à la fin de vos jours !}{}{}{}{lf9 1}
-{120}{Merci, maître Bilko.}{}{5}{}{0}{}
-{121}{Merci, maître Bilko. Puis-je vous demander autre chose ?}{}{5}{}{46}{}
+{119}{Joli travail ! TrÃ¨s bien jouÃ©, @pcname@ ! Rares ont Ã©tÃ© ceux que j'ai eu le plaisir de fÃ©liciter d'un tel exploit. Vous constaterez que votre compÃ©tence a doublÃ© dans ces arcanes. Que votre magie vous protÃ¨ge et vous apporte joie et santÃ© jusqu'Ã  la fin de vos jours !}{Joli travail ! TrÃ¨s bien jouÃ©, @pcname@ ! Rares ont Ã©tÃ© ceux que j'ai eu le plaisir de fÃ©liciter d'un tel exploit. Vous constaterez que votre compÃ©tence a doublÃ© dans ces arcanes. Que votre magie vous protÃ¨ge et vous apporte joie et santÃ© jusqu'Ã  la fin de vos jours !}{}{}{}{lf9 1}
+{120}{Merci, maÃ®tre Bilko.}{}{5}{}{0}{}
+{121}{Merci, maÃ®tre Bilko. Puis-je vous demander autre chose ?}{}{5}{}{46}{}
 {122}{E:}{}{5}{}{0}{}
 

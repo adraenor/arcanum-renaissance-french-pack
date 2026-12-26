@@ -1,22 +1,22 @@
 {0}{Force}
-{1}{DextÈritÈ}
+{1}{Dext√©rit√©}
 {2}{Constitution}
-{3}{BeautÈ}
+{3}{Beaut√©}
 {4}{Intelligence}
 {5}{Perception}
-{6}{VolontÈ}
+{6}{Volont√©}
 {7}{Charisme}
 {8}{Charge}
-{9}{Bonus aux dÈg‚ts}
+{9}{Bonus aux d√©g√¢ts}
 {10}{Ajustement CA}
 {11}{Vitesse}
-{12}{Vitesse de guÈrison}
+{12}{Vitesse de gu√©rison}
 {13}{Purgation des toxines}
-{14}{RÈaction mondaine}
+{14}{R√©action mondaine}
 {15}{Compagnons possibles}
-{16}{Aptitude ‡ la magie ou ‡ la technologie}
+{16}{Aptitude √† la magie ou √† la technologie}
 {17}{Niveau}
-{18}{Points d'expÈrience}
+{18}{Points d'exp√©rience}
 {19}{Alignement}
 {20}{Points de destin}
 {21}{Points disponibles}
@@ -41,7 +41,7 @@
 {40}{Orque}
 
 
-{200}{Vous subissez des dÈg‚ts liÈs ‡ l'empoisonnement.}
+{200}{Vous subissez des d√©g√¢ts li√©s √† l'empoisonnement.}
 
 
 // Short Names (Note that not all are shortened)  -- Used for character creation
@@ -54,16 +54,16 @@
 {506}{VO}
 {507}{CH}
 {508}{Charge}
-{509}{Bonus aux dÈg‚ts}
+{509}{Bonus aux d√©g√¢ts}
 {510}{Ajustement CA}
 {511}{Vitesse}
-{512}{Vitesse de guÈrison}
+{512}{Vitesse de gu√©rison}
 {513}{Purgation des toxines}
-{514}{RÈaction mondaine}
+{514}{R√©action mondaine}
 {515}{Compagnons possibles}
-{516}{Aptitude ‡ la magie ou ‡ la technologie}
+{516}{Aptitude √† la magie ou √† la technologie}
 {517}{Niveau}
-{518}{Points d'expÈrience}
+{518}{Points d'exp√©rience}
 {519}{Alignement}
 {520}{Points de destin}
 {521}{Points disponibles}

@@ -1,11 +1,11 @@
-{1}{Gorgoth pas aimer être mort !}{Gorgoth pas aimer être mort !}{}{}{}{re 60}
-{2}{Je le sais, Gorgoth. Voulez-vous vous joindre à moi de nouveau ?}{}{5}{}{11}{lf30 1, jo 0 5}
+{1}{Gorgoth pas aimer Ãªtre mort !}{Gorgoth pas aimer Ãªtre mort !}{}{}{}{re 60}
+{2}{Je le sais, Gorgoth. Voulez-vous vous joindre Ã  moi de nouveau ?}{}{5}{}{11}{lf30 1, jo 0 5}
 {3}{Vous couloir venir ?}{}{-4}{}{11}{lf30 1, jo 0 5}
 {4}{E:}{}{1}{}{0}{}
 {5}{Oui ! Gorgoth tuer ! Mais Gorgoth encore faim !}{Oui ! Gorgoth tuer ! Mais Gorgoth encore faim !}{}{}{}{}
 {6}{E:}{}{1}{}{-10}{}
 {7}{Hein ?}{Hein ?}{}{}{}{}
-{8}{Accepteriez-vous de vous joindre de nouveau à moi, Gorgoth ?}{}{5}{}{11}{lf30 1, jo 0 5}
+{8}{Accepteriez-vous de vous joindre de nouveau Ã  moi, Gorgoth ?}{}{5}{}{11}{lf30 1, jo 0 5}
 {9}{Vous couloir venir ?}{}{-4}{}{11}{lf30 1, jo 0 5}
 {10}{E:}{}{1}{}{0}{}
 {11}{Grrrrr...}{Grrrrr...}{}{}{}{}

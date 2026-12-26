@@ -1,15 +1,15 @@
-{1}{Ben dis donc, j'ai vraiment cru [hic !] que j'allais y laisser ma peau ! Merci [burp !] ‡ vous !...}{Ben dis donc, j'ai vraiment cru [hic !] que j'allais y laisser ma peau ! Merci [burp !] ‡ vous !...}{}{}{}{}
-{2}{Je vous en prie, Sogg. Voulez-vous vous joindre ‡ moi de nouveau ?}{}{5}{}{11}{lf30 1, jo 0 5}
+{1}{Ben dis donc, j'ai vraiment cru [hic !] que j'allais y laisser ma peau ! Merci [burp !] √† vous !...}{Ben dis donc, j'ai vraiment cru [hic !] que j'allais y laisser ma peau ! Merci [burp !] √† vous !...}{}{}{}{}
+{2}{Je vous en prie, Sogg. Voulez-vous vous joindre √† moi de nouveau ?}{}{5}{}{11}{lf30 1, jo 0 5}
 {3}{Vous vouloir venir ?}{}{-4}{}{11}{lf30 1, jo 0 5}
 {4}{E:}{}{1}{}{0}{}
-{5}{Pas de problËme ! DÈcampons [hic !] d'ici !...}{Pour s˚r ! DÈcampons [hic !] d'ici !...}{}{}{}{}
+{5}{Pas de probl√®me ! D√©campons [hic !] d'ici !...}{Pour s√ªr ! D√©campons [hic !] d'ici !...}{}{}{}{}
 {6}{E:}{}{1}{}{-10}{}
-{7}{HÈ, c'est-y pas mon [burp !] fidËle camarade que v'l‡ ? Comment qu'on peut vous aider ?}{HÈ, c'est-y pas ma [burp !] fidËle camarade que v'l‡ ? Comment qu'on peut vous aider ?}{}{}{}{}
-{8}{Je me demandais si vous accepteriez de vous joindre de nouveau ‡ moi, Sogg...}{}{5}{}{11}{lf30 1, jo 0 5}
+{7}{H√©, c'est-y pas mon [burp !] fid√®le camarade que v'l√† ? Comment qu'on peut vous aider ?}{H√©, c'est-y pas ma [burp !] fid√®le camarade que v'l√† ? Comment qu'on peut vous aider ?}{}{}{}{}
+{8}{Je me demandais si vous accepteriez de vous joindre de nouveau √† moi, Sogg...}{}{5}{}{11}{lf30 1, jo 0 5}
 {9}{Vous vouloir venir ?}{}{-4}{}{11}{lf30 1, jo 0 5}
 {10}{E:}{}{1}{}{0}{}
 {11}{Z'avez besoin [hic !] d'autre chose ?}{Z'avez besoin [hic !] d'autre chose ?}{}{}{}{}
 {12}{N:}{}{1}{}{0}{}
-{16}{Euh ? Hein ? Oh non ! Je meurs ! Et j'suis coincÈ l‡ sans rien [hic !] ‡ boire ! Sortez-moi de l‡ !}{Euh ? Hein ? Oh non ! Je meurs ! Et j'suis coincÈ l‡ sans rien [hic !] ‡ boire ! Sortez-moi de l‡ !}{}{}{}{}
-{17}{Merci [hic !] de m'avoir ramenÈ ‡ la vie ! [burp !] Vous mÈriteriez que j'porte un toast ‡ votre santÈ...}{Merci [hic !] de m'avoir ramenÈ ‡ la vie ! [burp !] Vous mÈriteriez que j'porte un toast ‡ votre santÈ...}{}{}{}{}
+{16}{Euh ? Hein ? Oh non ! Je meurs ! Et j'suis coinc√© l√† sans rien [hic !] √† boire ! Sortez-moi de l√† !}{Euh ? Hein ? Oh non ! Je meurs ! Et j'suis coinc√© l√† sans rien [hic !] √† boire ! Sortez-moi de l√† !}{}{}{}{}
+{17}{Merci [hic !] de m'avoir ramen√© √† la vie ! [burp !] Vous m√©riteriez que j'porte un toast √† votre sant√©...}{Merci [hic !] de m'avoir ramen√© √† la vie ! [burp !] Vous m√©riteriez que j'porte un toast √† votre sant√©...}{}{}{}{}
 

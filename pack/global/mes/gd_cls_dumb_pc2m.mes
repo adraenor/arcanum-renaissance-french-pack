@@ -44,22 +44,22 @@
 {2000}{Vous raconter moi rumeur ?}
 
 // priest 
-{2050}{Vous raconter nouvelles à moi ?}
+{2050}{Vous raconter nouvelles Ã  moi ?}
 
 // wizard 
 {2100}{Quoi rumeur raconter ?}
 
 // technologist 
-{2150}{Quoi être nouvelles, m'sieur ?}
+{2150}{Quoi Ãªtre nouvelles, m'sieur ?}
 
 // shopkeeper 
-{2200}{Quoi être nouvelle rumeur ?}
+{2200}{Quoi Ãªtre nouvelle rumeur ?}
 
 // guard 
 {2250}{Quoi rhume ou nouvelles ?}
 
 // city_dweller 
-{2300}{Cette cité grande ! Beaucoup évènements ! Vous connaître rumeur ?}
+{2300}{Cette citÃ© grande ! Beaucoup Ã©vÃ¨nements ! Vous connaÃ®tre rumeur ?}
 
 // villager 
 {2350}{Raconter moi rumeur ?}
@@ -68,10 +68,10 @@
 {2400}{Raconter moi rumeur ?}
 
 // thief 
-{2450}{Vous raconter rumeur à moi maintenant.}
+{2450}{Vous raconter rumeur Ã  moi maintenant.}
 
 // bandit 
-{2500}{Vous raconter rumeur à moi maintenant ?}
+{2500}{Vous raconter rumeur Ã  moi maintenant ?}
 
 
 // Insult messages start at 3000. Each class gets 50 messages starting 
@@ -87,19 +87,19 @@
 {3100}{Vous face bouffie !}
 
 // technologist 
-{3150}{Vous bête.}
+{3150}{Vous bÃªte.}
 
 // shopkeeper 
 {3200}{Vous stupide pas beau.}
 
 // guard 
-{3250}{Vous stupide méchant !}
+{3250}{Vous stupide mÃ©chant !}
 
 // city_dweller 
 {3300}{Moi pas aimer vous, vous stupide !}
 
 // villager 
-{3350}{Vous imbécile stupide !}
+{3350}{Vous imbÃ©cile stupide !}
 
 // beggar 
 {3400}{Vous pas sentir bon, stupide !}
