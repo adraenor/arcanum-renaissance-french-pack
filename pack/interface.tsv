@@ -1058,6 +1058,33 @@ Up/down: row · Left/right: adjust · LB/RB: tabs	Haut/bas : ligne · Gauche/dro
 %s: assign a quick slot. %s: use or transfer. L3: take all loot or end turn. R3: next target. Map: left stick. %s / %s / Start: skip a movie.	%s : affecter un raccourci. %s : utiliser ou transférer. L3 : tout récupérer ou finir le tour. R3 : cible suivante. Carte : stick gauche. %s / %s / Start : passer une vidéo.
 Press Escape and open Options. Under Graphics, set Camera mode to Free or Follow Camera, then return to the game.	Appuyez sur Échap et ouvrez les Options. Dans Graphismes, choisissez Libre ou Vue suivie sous Mode de caméra, puis revenez au jeu.
 Close the panel [B]. Press Start and open Options. Under Graphics, set Camera mode to Free or Follow Camera, then return to the game [B].	Fermez le panneau [B]. Appuyez sur Start et ouvrez les Options. Dans Graphismes, choisissez Libre ou Vue suivie sous Mode de caméra, puis revenez au jeu [B].
+Welcome to Arcanum Renaissance. Move with [LS] and point with [RS]. Confirm with [A] and go back with [B]. Press [View] to skip optional lessons.	Bienvenue dans Arcanum Renaissance. Déplacez-vous avec [LS] et pointez avec [RS]. Validez avec [A] et revenez avec [B]. Appuyez sur [View] pour passer les étapes facultatives.
+Face the guard and interact [A]. Choose a reply with [D-pad] and confirm [A] to invite him along.	Placez-vous face au garde et parlez-lui [A]. Choisissez une réponse avec [D-pad] et validez [A] pour le recruter.
+Tilt [LS] to walk with the guard. Push it all the way to run. His portrait shows his health and fatigue.	Inclinez [LS] pour marcher avec le garde, à fond pour courir. Son portrait indique sa vie et sa fatigue.
+Zoom in with [RT] and out with [LT].	Zoomez avec [RT] et dézoomez avec [LT].
+Press [Down] to open your inventory. Use [D-pad] to move between items.	Appuyez [Down] pour ouvrir l’inventaire. Parcourez les objets avec [D-pad].
+Select the search box [A]. On Steam Deck, press [Steam] + [DeckX] together to type. Clear the search afterwards.	Sélectionnez la recherche [A]. Sur Steam Deck, appuyez sur [Steam] + [DeckX] pour écrire. Effacez ensuite la recherche.
+Point at Weapons with [RS] and confirm [A] to filter your pack.	Pointez sur Armes avec [RS] et validez [A] pour filtrer le sac.
+Select All [A], then point at an item with [RS] to read its details.	Sélectionnez Tous [A], puis pointez sur un objet avec [RS] pour lire sa fiche.
+Close your pack [B]. Hold [LB], then squeeze [LT] to see the second set of quick slots.	Fermez le sac [B]. Maintenez [LB] puis appuyez sur [LT] pour voir la deuxième série de raccourcis.
+Point at the small link on the guard’s portrait with [RS] and confirm [A] to detach him.	Pointez sur le petit lien du portrait du garde avec [RS] et validez [A] pour le détacher.
+Press L3 to switch to the guard, then move him towards the fireplace with [LS].	Appuyez sur L3 pour contrôler le garde, puis déplacez-le vers la cheminée avec [LS].
+Press [Right] to open the island map.	Appuyez [Right] pour ouvrir la carte de l’île.
+Use [LT] / [RT] to zoom on the map. Pan with [LS] and point with [RS].	Zoomez sur la carte avec [LT] / [RT]. Déplacez la carte avec [LS] et le pointeur avec [RS].
+Close the map [B]. Press [Up] to open the journal.	Fermez la carte [B]. Appuyez [Up] pour ouvrir le journal.
+Open Quests [A]. Point at In progress with [RS] and confirm [A] to filter the list.	Ouvrez Quêtes [A]. Pointez sur En cours avec [RS] et validez [A] pour filtrer la liste.
+Close the journal [B]. Press [Left] to open your character sheet. Switch sections with [LB] / [RB].	Fermez le journal [B]. Appuyez [Left] pour ouvrir la fiche. Changez de section avec [LB] / [RB].
+Close your sheet [B]. Hold [RB], point at Magic and release. Highlight Agility of Fire, open quick slots [X], choose slot two and confirm [A].	Fermez la fiche [B]. Maintenez [RB], visez Magie et relâchez. Sur Agilité du Feu, ouvrez les raccourcis [X], choisissez la case 2 et validez [A].
+Go back [B] and open Skills with [RB] wheel. Highlight Pick Pocket, open quick slots [X] and confirm slot three [A].	Revenez en arrière [B] et ouvrez Compétences avec la roue [RB]. Sur Vol à la tire, ouvrez les raccourcis [X] et validez la case 3 [A].
+Close the panel [B]. Hold [RB], point at Schematics and release to see crafting components.	Fermez le panneau [B]. Maintenez [RB], pointez sur Schémas et relâchez pour voir les composants.
+Go back [B] and choose Rest from [RB] wheel to see how long you can rest.	Revenez en arrière [B] et choisissez Repos dans la roue [RB] pour voir les durées possibles.
+The exits are open. Press [Right]. Mark a route east with [RS] and confirm [A]. Select Follow the plotted route [A].	Les sorties sont ouvertes. Appuyez [Right]. Tracez une route vers l’est avec [RS] et validez [A]. Sélectionnez Suivre le chemin tracé [A].
+Move east with [LS] to find the three wolves. Use the top face button [Y] to enter combat. Stay in turn-based mode.	Allez à l’est avec [LS] pour trouver les trois loups. Entrez en combat avec le bouton du haut [Y]. Restez en tour par tour.
+Click [R3] to cycle targets. Attack [A], then click [L3] to end your turn.	Appuyez sur [R3] pour changer de cible. Attaquez [A] puis appuyez sur [L3] pour terminer le tour.
+Point at the highlighted companion control with [RS] and confirm [A] to switch between manual and automatic turns.	Pointez sur la commande du compagnon en surbrillance avec [RS] et validez [A] pour alterner entre contrôle manuel et automatique.
+Point at the combat log with [RS] and open it [A] to review attacks. Defeat all three wolves.	Pointez sur le journal de combat avec [RS] et ouvrez-le [A] pour lire les attaques. Battez les trois loups.
+[LS]: pan · LT / RT: zoom	[LS] : déplacer · LT / RT : zoom
+%s: quick slot. %s: use or transfer. L3: take all, end turn or switch member. R3: next target. Inventory: LT/RT filter. Map: [LS]. %s / %s / Start: skip a movie.	%s : raccourci. %s : utiliser ou transférer. L3 : tout prendre, finir le tour ou changer de perso. R3 : cible suivante. Inventaire : LT/RT filtre. Carte : [LS]. %s / %s / Start : passer une vidéo.
 Next character (Tab)	Personnage suivant (Tab)
 LT + left (-) / right (+) · LB/RB (member) · RT (section)	LT + gauche (-) / droite (+) · LB/RB (perso) · RT (zone)
 LT + left (-) / right (+) · LB/RB (section)	LT + gauche (-) / droite (+) · LB/RB (zone)
