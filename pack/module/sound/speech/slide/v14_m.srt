@@ -1,0 +1,15 @@
+1
+00:00:00,440 --> 00:00:03,420
+Sous le règne du roi Praetor,
+
+2
+00:00:03,420 --> 00:00:05,620
+la Cumbria sombra dans le chaos.
+
+3
+00:00:05,620 --> 00:00:09,120
+À sa mort, Dernholm tomba dans l’oubli
+
+4
+00:00:09,120 --> 00:00:12,860
+et le Royaume Unifié finit par absorber la Cumbria.

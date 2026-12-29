@@ -1,0 +1,19 @@
+1
+00:00:00,440 --> 00:00:02,320
+Sans roi fort, le clan se divisa.
+
+2
+00:00:02,320 --> 00:00:05,240
+Une guerre sanglante éclata.
+
+3
+00:00:05,240 --> 00:00:09,820
+Le conflit finit par s’apaiser,
+
+4
+00:00:09,820 --> 00:00:12,400
+mais les nains en sortirent changés à jamais.
+
+5
+00:00:12,400 --> 00:00:15,660
+Ils se coupèrent du monde extérieur.

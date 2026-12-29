@@ -1,0 +1,19 @@
+1
+00:00:00,420 --> 00:00:05,500
+Tous les nains d’Arcanum pleurèrent la mort du roi Loghaire Pierrefoudre.
+
+2
+00:00:05,500 --> 00:00:11,040
+On chanta le courage avec lequel il avait défendu son peuple et son monde.
+
+3
+00:00:11,040 --> 00:00:14,120
+Suivant l’exemple de son père,
+
+4
+00:00:14,120 --> 00:00:16,320
+Randver devint à son tour un grand roi,
+
+5
+00:00:16,320 --> 00:00:19,860
+vénéré pour sa sagesse et sa bonté.

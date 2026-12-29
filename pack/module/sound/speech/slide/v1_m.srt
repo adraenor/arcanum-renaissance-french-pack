@@ -1,0 +1,15 @@
+1
+00:00:00,460 --> 00:00:03,200
+Vous aviez livré l’ingrédient secret à Jongle Dunne.
+
+2
+00:00:03,200 --> 00:00:06,140
+Il perfectionna son procédé alchimique
+
+3
+00:00:06,140 --> 00:00:09,960
+et parvint à transformer le plomb en or.
+
+4
+00:00:09,960 --> 00:00:14,840
+Inutile de préciser qu’il devint l’homme le plus riche d’Arcanum.

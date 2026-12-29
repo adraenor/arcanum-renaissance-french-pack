@@ -1,0 +1,23 @@
+1
+00:00:00,440 --> 00:00:03,520
+Loghaire Pierrefoudre ne revint jamais parmi les siens.
+
+2
+00:00:03,520 --> 00:00:09,300
+La mort de son fils Randver déclencha une guerre sanglante entre les clans nains.
+
+3
+00:00:09,300 --> 00:00:13,020
+Magnus Poing d’Argile, chef du nouveau clan des Forgerons,
+
+4
+00:00:13,020 --> 00:00:17,500
+leva une armée et mit rapidement fin au conflit.
+
+5
+00:00:17,500 --> 00:00:19,500
+Devenu roi des nains,
+
+6
+00:00:19,500 --> 00:00:22,260
+il les mena vers un nouvel âge d’or.
