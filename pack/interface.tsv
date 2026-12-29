@@ -1169,3 +1169,24 @@ Convert to HD	Convertir en HD
 HD map ready	Carte HD prête
 Previous party member	Membre précédent du groupe
 Next party member	Membre suivant du groupe
+Item menu · LB/RB: member · LT/RT: filter	Actions · LB/RB : perso · LT/RT : filtre
+Item menu · LT/RT: filter	Actions · LT/RT : filtre
+Give to %s	Donner à %s
+small	petite
+medium	moyenne
+large	grande
+Requires %s %s (%s has %s).	Requiert : %s %s (%s : %s).
+Not during combat.	Impossible en combat.
+%s cannot take this item.	%s ne peut pas prendre cet objet.
+Size: %s. Size worn by %s: %s.	Taille : %s. Taille portée par %s : %s.
+%s cannot use this item.	%s ne peut pas utiliser cet objet.
+Low strength	Force insuffisante
+%s: %d. The weapon needs %d. Each missing point takes 5 off the chance to hit. Damage and speed do not change.	%s : %d. L’arme en demande %d. Chaque point manquant retire 5 à la chance de toucher. Les dégâts et la vitesse ne changent pas.
+Equip	Équiper
+Take off	Retirer
+Read	Lire
+Use	Utiliser
+Send to	Envoyer à
+Drop	Déposer
+Return to your inventory. Highlight the potion and open its menu [X]. Choose Assign quick slot [A], then confirm the first slot [A].	Revenez à votre inventaire. Sélectionnez la potion et ouvrez son menu [X]. Choisissez Affecter un raccourci [A], puis validez la première case [A].
+%s: item menu or quick slot. %s: use or transfer. L3: take all, end turn or switch member. R3: next target. Inventory: LT/RT filter. Map: [LS]. %s / %s / Start: skip a movie.	%s : menu d’objet ou raccourci. %s : utiliser ou transférer. L3 : tout prendre, finir le tour ou changer de perso. R3 : cible suivante. Inventaire : LT/RT filtre. Carte : [LS]. %s / %s / Start : passer une vidéo.
