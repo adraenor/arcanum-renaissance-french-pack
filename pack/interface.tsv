@@ -1143,6 +1143,60 @@ Physical resistance	Résistance physique
 Poison resistance	Résistance au poison
 Positive reactions	Réactions positives
 Round	Tour
+%u MB	%u Mo
+%u.%u GB	%u,%u Go
+Not enough disk space.	Espace disque insuffisant.
+No connection. The downloaded part is kept.	Pas de connexion. La partie téléchargée est conservée.
+The downloaded file is damaged.	Le fichier téléchargé est endommagé.
+HD files cannot be installed safely on this type of drive.	Ce type de disque ne permet pas d’installer les fichiers HD sans risque.
+%s more space is needed.	Il manque %s.
+Free space could not be checked. Trying again…	L’espace libre n’a pas pu être vérifié. Nouvel essai…
+movies	vidéos
+portraits	portraits
+story slides	illustrations de l’histoire
+world map	carte du monde
+In HD: %s.	En haute définition : %s.
+Nothing can be downloaded: the system did not start ArcanumModern/hd/hd-media-helper. Allow it to run, then start the game again.	Le téléchargement est impossible : le système n’a pas lancé ArcanumModern/hd/hd-media-helper. Autorisez son exécution, puis relancez le jeu.
+Created on this computer, 5 to 10 min	Créées sur cet ordinateur, 5 à 10 min
+You can change this later in Options > Graphics.	Vous pourrez changer d’avis dans Options > Graphismes.
+Total %s  ·  Free %s	Total : %s  ·  Libre : %s
+Download	Télécharger
+The places you walk through keep their original graphics.	Les lieux que vous parcourez gardent leurs graphismes d’origine.
+Refusing or changing the size deletes %s already received.	Refuser ou changer de taille supprime %s déjà reçus.
+Refusing deletes %s already received.	Refuser supprime %s déjà reçus.
+Download. %s suits this screen	Téléchargement. %s convient à cet écran
+Download. Best for this screen: %s	Téléchargement. Conseillé pour cet écran : %s
+Movies	Vidéos
+The movies need %s more space. The pictures will be installed now.	Il manque %s pour les vidéos. Les images seront installées dès maintenant.
+D-pad: choose, change size  ·  %s: select  ·  %s: play	Croix : choisir, changer la taille  ·  %s : valider  ·  %s : jouer
+Ready	Prêtes
+Local maps	Cartes locales
+Downloading	Téléchargement
+Movies %s	Vidéos %s
+%s of %s	%s sur %s
+about %d min left	encore %d min environ
+You can play now: the download continues in the background.	Vous pouvez jouer : le téléchargement continue en arrière-plan.
+If you stop, the maps already made are kept.	Si vous arrêtez, les cartes déjà prêtes sont conservées.
+Try again	Réessayer
+Prepare %s	Préparer : %s
+Suits this screen	Convient à cet écran
+Already installed	Déjà installées
+Not installed	Non installées
+Downloading in the background	Téléchargement en arrière-plan
+Cancel %d%%	Annuler : %d %%
+No connection	Pas de connexion
+Download %s	Télécharger : %s
+Delete %s?	Supprimer %s ?
+Delete %s	Supprimer : %s
+Pictures	Images
+The files could not be deleted.	La suppression n’a pas pu se terminer.
+Deleting…	Suppression…
+Checking…	Vérification…
+Nothing is available for download yet.	Rien n’est encore proposé au téléchargement.
+Free %s	Libre : %s
+Improve graphics?	Améliorer les graphismes ?
+Preparing improved graphics	Préparation des graphismes améliorés
+Improved graphics files	Fichiers des graphismes améliorés
 The catalogue already contains 999 custom portraits.	Le catalogue contient déjà 999 portraits personnalisés.
 The catalogue changed or has gaps in its numbering. Check userport.mes and restart the game.	Le catalogue a changé ou ses numéros ne se suivent pas. Vérifiez userport.mes et redémarrez le jeu.
 Unreadable or oversized image. PNG, JPEG or BMP; up to 8,192 pixels per side, 24 megapixels and 64 MB.	Image illisible ou trop grande. PNG, JPEG ou BMP ; 8 192 pixels par côté, 24 mégapixels et 64 Mo maximum.
