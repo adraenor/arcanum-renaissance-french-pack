@@ -15,6 +15,7 @@
 3x3 fire curtain for 10 sec., damages everyone [Crafting]	Rideau de feu de 3×3 pendant 10 s ; blesse tout le monde. [Fabrication]
 3x3 smoke veil for 10 sec. stops ranged attacks [Crafting]	Écran de fumée de 3×3 pendant 10 s ; bloque les attaques à distance. [Fabrication]
 5 to 10 min depending on your PC  ·  About 8 GB on disk	5 à 10 min selon votre PC  ·  Environ 8 Go sur le disque
+5 to 10 min depending on your PC  ·  About 8 GB on disk, plus temporary space	5 à 10 min selon votre PC  ·  Environ 8 Go sur le disque, plus un espace temporaire
 < Previous	< Précédent
 < Transfer all	< Tout transférer
 @i43@:1-1 @i44@:1-3 @i28@ (free/occupied off hand):6/8 [Crafting]	@i43@:1-1 @i44@:1-3 @i28@ (main libre/occupée):6/8 [Fabrication]
@@ -450,6 +451,7 @@ Borderless fullscreen uses the desktop resolution.	Le plein écran sans bordure 
 Both sectors are safe. Explore the island or return to the menu to replay the tutorial.	Les deux secteurs sont sûrs. Vous pouvez explorer, ou revenir au menu pour rejouer le tutoriel.
 Both sizes are converted to 256 colors, compatible with the classic game.	Les deux formats sont convertis en 256 couleurs, compatibles avec le jeu classique.
 Button text	Texte des boutons
+Button label size	Taille du texte des boutons
 By click	Par clic
 By coordinates	Par coordonnées
 Camera mode	Mode de caméra
@@ -586,6 +588,7 @@ Graphics	Graphismes
 Grouped — click = to ungroup	Groupé — cliquer = pour détacher
 Guard’s mission: the exits are open. Cross to the east and fight the three wolves in turn-based combat.	Mission du garde : les sorties sont libres. Traversez vers l’est et combattez les trois loups en tour par tour.
 HD maps	Cartes HD
+Clearer local maps	Cartes locales plus nettes
 HD maps are already ready.	Les cartes HD sont déjà prêtes.
 HD maps are ready.	Les cartes HD sont prêtes.
 Halves fatigue consumption for 180 sec. [Crafting]	Divise par deux la consommation de fatigue pendant 180 s. [Fabrication]
@@ -654,6 +657,7 @@ Makes the target invisible to undead unless provoked.	Rend la cible invisible au
 Manage languages…	Gérer les langues…
 Manual allies	Alliés manuels
 Maps are generated from your installed game files.	Les cartes sont créées à partir de votre installation du jeu.
+Maps of towns and dungeons are made from your installed game files.	Les cartes des villes et des donjons sont créées à partir de votre installation du jeu.
 Menu wheel (hold)	Roue des menus (maintenir)
 Middle click	Clic molette
 Mind controls the targeted animal.	Prend le contrôle de l'animal ciblé.
@@ -749,6 +753,7 @@ Restores up to 30pts of Fatigue, MA scaled.	Rend jusqu'à 30 points de fatigue, 
 Restores up to 70pts of Fatigue, MA scaled.	Rend jusqu'à 70 points de fatigue, selon l'aptitude magique.
 Resume	Reprendre
 Resume from Options > Graphics > HD maps.	Reprise possible dans Options > Graphismes > Cartes HD.
+Resume from Options > Graphics > Clearer local maps.	Reprise possible dans Options > Graphismes > Cartes locales plus nettes.
 Return to All, then hover over an item. Read its card on the right and scroll through longer descriptions.	Revenez à Tous, puis survolez un objet. Lisez sa fiche à droite ; faites défiler les détails longs.
 Return to your inventory. Highlight the potion, open the quick slots [X] and confirm the first slot [A].	Revenez à votre inventaire. Sélectionnez la potion, ouvrez les raccourcis [X] et validez la première case [A].
 Revert	Rétablir
@@ -1053,6 +1058,7 @@ fallback	secours
 unknown	inconnues
 Confirm / Back	Valider / Retour
 Generate (about 8 GB)	Générer (environ 8 Go)
+Prepare (about 8 GB)	Préparer (environ 8 Go)
 Generate HD maps?	Générer les cartes HD ?
 Up/down: row · Left/right: adjust · LB/RB: tabs	Haut/bas : ligne · Gauche/droite : régler · LB/RB : onglets
 %s: assign a quick slot. %s: use or transfer. L3: take all loot or end turn. R3: next target. Map: left stick. %s / %s / Start: skip a movie.	%s : affecter un raccourci. %s : utiliser ou transférer. L3 : tout récupérer ou finir le tour. R3 : cible suivante. Carte : stick gauche. %s / %s / Start : passer une vidéo.
