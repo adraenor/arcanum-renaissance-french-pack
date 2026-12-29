@@ -1163,3 +1163,45 @@ Convert to HD	Convertir en HD
 HD map ready	Carte HD prête
 Previous party member	Membre précédent du groupe
 Next party member	Membre suivant du groupe
+Character portraits	Portraits des personnages
+Item icons	Icônes des objets
+Videos	Vidéos
+Use clearer portraits when installed.	Utiliser des portraits plus détaillés s’ils sont installés.
+Use clearer inventory icons when installed.	Icônes plus nettes si installées.
+Play improved videos when installed.	Lire les vidéos améliorées si elles sont installées.
+On	Activé
+Off	Désactivé
+Visual enhancements	Améliorations visuelles
+Improved graphics	Graphismes améliorés
+Turn off enhancements without losing your choices.	Désactivez les améliorations sans perdre vos choix.
+World textures	Textures du monde
+Use sharper world textures when the pack is installed.	Remplace les textures du décor lorsque le pack est installé.
+Story slides	Images du récit
+Use sharper pictures.	Utiliser des images plus nettes.
+World map	Carte du monde
+Use a sharper map.	Utiliser une carte plus nette.
+Detailed local maps	Cartes locales détaillées
+Show extra detail on prepared local maps.	Affiche les détails des cartes déjà préparées.
+Manage files…	Gérer les fichiers…
+Prepare maps, add or delete movies.	Préparez les cartes, ajoutez ou supprimez des vidéos.
+Movement keys move you.	Les touches vous déplacent.
+Movement keys pan the view.	Les touches déplacent la vue.
+HD	HD
+Original	Original
+HD (saved)	HD (mémorisé)
+Original (saved)	Original (mémorisé)
+HD (selected)	HD (choisi)
+Original (selected)	Original (choisi)
+Applying original textures…	Application des textures originales…
+Applying HD textures…	Application des textures HD…
+Using original textures while Improved graphics is off.	Textures originales utilisées : graphismes améliorés désactivés.
+Install a compatible texture pack to use HD.	Installez un pack de textures compatible pour utiliser le mode HD.
+This display mode does not support HD textures.	Cet affichage ne prend pas en charge les textures HD.
+Using original textures: this scene does not support HD.	Les textures originales sont utilisées : cette scène ne prend pas en charge le mode HD.
+Using original textures: not enough memory for HD.	Les textures originales sont utilisées : mémoire insuffisante pour le mode HD.
+Using original textures while the HD scene is prepared.	Les textures originales sont utilisées pendant la préparation de la scène HD.
+Using original textures: HD textures are unavailable.	Les textures originales sont utilisées : textures HD indisponibles.
+HD rendering will resume after the display resets.	Le rendu HD reprendra après la réinitialisation de l’affichage.
+HD textures are not available yet.	Les textures HD ne sont pas encore disponibles.
+Graphics: Classic / HD	Graphismes : classique / HD
+Turn on Improved graphics in Options to switch world textures.	Activez les graphismes améliorés dans les options pour passer en HD.
