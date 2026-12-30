@@ -1159,7 +1159,8 @@ No connection. The downloaded part is kept.	Pas de connexion. La partie téléch
 High demand, try again later	Forte demande, réessayez plus tard
 The downloaded part is kept.	La partie téléchargée est conservée.
 The downloaded file is damaged.	Le fichier téléchargé est endommagé.
-HD files cannot be installed safely on this type of drive.	Ce type de disque ne permet pas d’installer les fichiers HD sans risque.
+HD files cannot be installed safely on this type of drive.	Ce type de disque ne permet pas d’installer les textures HD sans risque.
+HD textures cannot be installed safely on this type of drive.	Ce type de disque ne permet pas d’installer les textures HD sans risque.
 %s more space is needed.	Il manque %s.
 Free space could not be checked. Trying again…	L’espace libre n’a pas pu être vérifié. Nouvel essai…
 movies	vidéos
@@ -1310,7 +1311,7 @@ Delete?	Supprimer ?
 Download all	Tout télécharger
 Everything is installed  ·  Free %s	Tout est installé  ·  Libre : %s
 HD artwork	Illustrations HD
-HD files	Fichiers HD
+HD textures	Textures HD
 HD movies	Vidéos HD
 HD world textures	Textures HD du monde
 Incomplete, %s	Incomplet : %s
@@ -1320,7 +1321,7 @@ Off brings back the original look.	Désactivé, le jeu retrouve son aspect d’o
 Portraits, story slides	Portraits, illustrations de l’histoire
 Press again to delete %s.	Appuyez encore pour supprimer %s.
 Ready, %s	Prêtes : %s
-The original look. HD files are kept.	Aspect d’origine. Les fichiers HD sont conservés.
+The original look. HD textures are kept.	Aspect d’origine. Les textures HD sont conservées.
 Turn on Improved graphics first.	Activez d’abord les graphismes améliorés.
 You can play during the download.	Vous pouvez jouer pendant le téléchargement.
 Installed	Installé
