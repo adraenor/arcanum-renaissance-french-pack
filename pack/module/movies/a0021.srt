@@ -108,7 +108,7 @@ Avez-vous déjà parlé aux morts ?
 
 28
 00:02:13,520 --> 00:02:15,380
-Les avez-vous appelés de ce côté-ci ?
+Les avez-vous appelés depuis ce côté-ci ?
 
 29
 00:02:15,860 --> 00:02:18,020
