@@ -1147,6 +1147,8 @@ Round	Tour
 %u.%u GB	%u,%u Go
 Not enough disk space.	Espace disque insuffisant.
 No connection. The downloaded part is kept.	Pas de connexion. La partie téléchargée est conservée.
+High demand, try again later	Forte demande, réessayez plus tard
+The downloaded part is kept.	La partie téléchargée est conservée.
 The downloaded file is damaged.	Le fichier téléchargé est endommagé.
 HD files cannot be installed safely on this type of drive.	Ce type de disque ne permet pas d’installer les fichiers HD sans risque.
 %s more space is needed.	Il manque %s.
