@@ -1294,13 +1294,13 @@ Applying original textures…	Application des textures originales…
 Applying HD textures…	Application des textures HD…
 Using original textures while Improved graphics is off.	Textures originales utilisées : graphismes améliorés désactivés.
 Install a compatible texture pack to use HD.	Installez un pack de textures compatible pour utiliser le mode HD.
-This display mode does not support HD textures.	Cet affichage ne prend pas en charge les textures HD.
+This display mode does not support the HD world.	Cet affichage ne prend pas en charge le monde HD.
 Using original textures: this scene does not support HD.	Les textures originales sont utilisées : cette scène ne prend pas en charge le mode HD.
 Using original textures: not enough memory for HD.	Les textures originales sont utilisées : mémoire insuffisante pour le mode HD.
 Using original textures while the HD scene is prepared.	Les textures originales sont utilisées pendant la préparation de la scène HD.
-Using original textures: HD textures are unavailable.	Les textures originales sont utilisées : textures HD indisponibles.
+Using original textures: the HD world is unavailable.	Les textures originales sont utilisées : monde HD indisponible.
 HD rendering will resume after the display resets.	Le rendu HD reprendra après la réinitialisation de l’affichage.
-HD textures are not available yet.	Les textures HD ne sont pas encore disponibles.
+The HD world is not available yet.	Le monde HD n’est pas encore disponible.
 Graphics: Classic / HD	Graphismes : classique / HD
 Turn on Improved graphics in Options to switch world textures.	Activez les graphismes améliorés dans les options pour passer en HD.
 Clearer portraits, item icons and movies replace the originals when they are installed.	Des portraits, icônes d’objets et vidéos plus nets remplacent les originaux s’ils sont installés.
@@ -1313,7 +1313,7 @@ Everything is installed  ·  Free %s	Tout est installé  ·  Libre : %s
 HD artwork	Illustrations HD
 HD textures	Textures HD
 HD movies	Vidéos HD
-HD world textures	Textures HD du monde
+HD world	Monde HD
 Incomplete, %s	Incomplet : %s
 Installed, %s	Installé : %s
 Not available yet	Pas encore proposé
