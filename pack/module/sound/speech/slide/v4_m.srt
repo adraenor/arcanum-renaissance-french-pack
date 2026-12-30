@@ -1,0 +1,15 @@
+1
+00:00:00,440 --> 00:00:05,660
+Vous aviez délivré les Tristes Collines de l’emprise de Lucain et de ses hommes.
+
+2
+00:00:05,660 --> 00:00:08,920
+Mais le fantôme d’Elisa Pionnier hantait encore la mine,
+
+3
+00:00:08,920 --> 00:00:12,200
+qui ne produisit plus de minerai de qualité.
+
+4
+00:00:12,200 --> 00:00:16,100
+La ville finit par dépérir et s’éteindre.

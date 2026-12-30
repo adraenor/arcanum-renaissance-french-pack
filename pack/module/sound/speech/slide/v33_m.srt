@@ -1,0 +1,19 @@
+1
+00:00:00,460 --> 00:00:03,720
+À votre retour, Arcanum vous acclama en héros.
+
+2
+00:00:03,720 --> 00:00:07,120
+On conta mille légendes sur vos aventures
+
+3
+00:00:07,120 --> 00:00:10,860
+et votre dernier combat contre Kerghan le Terrible.
+
+4
+00:00:10,860 --> 00:00:13,120
+Votre nom entra dans la légende,
+
+5
+00:00:13,120 --> 00:00:16,040
+aux côtés des héros de jadis.

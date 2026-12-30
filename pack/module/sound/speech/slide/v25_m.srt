@@ -1,0 +1,31 @@
+1
+00:00:00,420 --> 00:00:03,620
+Loghaire Pierrefoudre ne revint jamais parmi les siens.
+
+2
+00:00:03,620 --> 00:00:07,500
+Désemparé, Randver prit la tête du clan de la Roue.
+
+3
+00:00:07,500 --> 00:00:11,960
+Privé d’un roi fort, le clan se divisa.
+
+4
+00:00:11,960 --> 00:00:14,840
+Une guerre sanglante éclata.
+
+5
+00:00:14,840 --> 00:00:18,060
+Randver finit par rallier assez de partisans
+
+6
+00:00:18,060 --> 00:00:22,540
+pour mettre un terme au conflit.
+
+7
+00:00:22,540 --> 00:00:26,200
+Mais les nains ne furent plus jamais les mêmes.
+
+8
+00:00:26,200 --> 00:00:29,180
+Ils se coupèrent à jamais du monde extérieur.

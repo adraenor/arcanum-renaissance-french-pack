@@ -1,0 +1,15 @@
+1
+00:00:00,420 --> 00:00:05,560
+Vous aviez mal négocié l’entrée de Caladon dans le Royaume Unifié.
+
+2
+00:00:05,560 --> 00:00:08,620
+Les tensions montèrent entre Caladon et Tarante.
+
+3
+00:00:08,620 --> 00:00:12,760
+Quelques années plus tard, la guerre éclata entre les deux royaumes.
+
+4
+00:00:12,760 --> 00:00:17,120
+Comme tant d’autres, cette guerre n’eut pas de véritable vainqueur.

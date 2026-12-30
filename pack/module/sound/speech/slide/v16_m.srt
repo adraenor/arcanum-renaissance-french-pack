@@ -1,0 +1,19 @@
+1
+00:00:00,420 --> 00:00:05,420
+Vous aviez mal négocié l’entrée de Caladon dans le Royaume Unifié.
+
+2
+00:00:05,420 --> 00:00:08,700
+Les tensions montèrent entre Caladon et Tarante.
+
+3
+00:00:08,700 --> 00:00:12,620
+Quelques années plus tard, la guerre éclata entre les deux royaumes.
+
+4
+00:00:12,620 --> 00:00:17,820
+Grâce aux fonds qu’il avait reçus, Jérôme Maxime construisit une flotte de dirigeables.
+
+5
+00:00:17,820 --> 00:00:22,860
+Cette nouvelle technologie permit à Caladon de remporter la guerre.
