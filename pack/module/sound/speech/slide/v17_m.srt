@@ -1,6 +1,6 @@
 1
 00:00:00,460 --> 00:00:05,820
-Vous aviez admirablement négocié l’entrée de Caladon dans le Royaume Unifié.
+Vous aviez admirablement négocié l’entrée de Caladon dans le Royaume-Unifié.
 
 2
 00:00:05,820 --> 00:00:09,220

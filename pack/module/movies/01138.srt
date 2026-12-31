@@ -20,7 +20,7 @@ Trouvez le garçon.
 
 6
 00:00:22,527 --> 00:00:26,820
-Trouvez-le et rendez-lui sa bague.
+Trouvez-le et rendez-lui son anneau.
 
 7
 00:00:27,700 --> 00:00:30,980

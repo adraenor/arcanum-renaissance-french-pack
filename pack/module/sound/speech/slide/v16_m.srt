@@ -1,6 +1,6 @@
 1
 00:00:00,420 --> 00:00:05,420
-Vous aviez mal négocié l’entrée de Caladon dans le Royaume Unifié.
+Vous aviez mal négocié l’entrée de Caladon dans le Royaume-Unifié.
 
 2
 00:00:05,420 --> 00:00:08,700
