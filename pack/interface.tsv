@@ -1420,3 +1420,12 @@ Dialogue background	Fond des dialogues
 Wood	Bois
 Transparent	Transparent
 Show dialogue text without panels obscuring characters.	Affiche le texte sans panneau devant les personnages.
+Install and convert	Installer et convertir
+Without UAP	Sans UAP
+We strongly recommend installing UAP and converting your saves.	Nous recommandons vivement d’installer l’UAP et de convertir vos sauvegardes.
+Future releases will require UAP with Race Mod and Hotfixes. Playing without them is discouraged.	Les prochaines versions exigeront l’UAP avec Race Mod et Hotfixes. Jouer sans ces patchs est déconseillé.
+Saves found. Conversion is experimental. You may encounter blocked quests or a different ending. Originals are kept. A new campaign is safest. Allow 2 GB plus room for copies. Rebuild HD maps afterwards.	Parties détectées. Conversion expérimentale, avec risque de quêtes bloquées ou de fin différente. Originaux conservés. Une nouvelle campagne reste plus sûre. Prévoyez 2 Go plus les copies. Cartes HD à recréer.
+Converting saved games	Conversion des sauvegardes
+Load a copy marked UAP. Your original saves are unchanged.	Chargez une copie marquée UAP. Vos sauvegardes originales sont intactes.
+Some saves need review or could not be converted. Check report.json in save-backups.	Certaines parties sont à vérifier ou n’ont pas pu être converties. Consultez report.json dans save-backups.
+Installation or conversion failed. Keep your original saves and try again.	Échec de l’installation ou de la conversion. Conservez vos sauvegardes originales et réessayez.
